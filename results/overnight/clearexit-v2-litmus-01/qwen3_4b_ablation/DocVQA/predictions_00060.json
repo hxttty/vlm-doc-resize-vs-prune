@@ -1,0 +1,192 @@
+{
+  "886": {
+    "geoprune_pre_merger_50": {
+      "prediction": "A. V. Gna Kumar",
+      "original_tokens": 3796,
+      "kept_tokens": 1898,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1153.4637451171875,
+      "prefill_wall_ms": 1153.5551680000253,
+      "vit_ms": 813.6796264648438,
+      "llm_prefill_ms": 336.7700500488281,
+      "generation_wall_ms": 1594.512188000067,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9234.681640625,
+      "preprocess_ms": 98.25276800006577,
+      "orig_tokens": 3796,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.7099249089999375
+  },
+  "2420": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1123 Decatur Street",
+      "original_tokens": 3726,
+      "kept_tokens": 1863,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1128.139404296875,
+      "prefill_wall_ms": 1128.2262949999904,
+      "vit_ms": 798.5531005859375,
+      "llm_prefill_ms": 326.5157165527344,
+      "generation_wall_ms": 1567.7915469999562,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9220.64697265625,
+      "preprocess_ms": 94.06024200006868,
+      "orig_tokens": 3726,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.6821317699999554
+  },
+  "1181": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Main Goal of VA Evaluation",
+      "original_tokens": 2914,
+      "kept_tokens": 1457,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 814.7230834960938,
+      "prefill_wall_ms": 814.8054149999098,
+      "vit_ms": 563.7027587890625,
+      "llm_prefill_ms": 248.2360382080078,
+      "generation_wall_ms": 1130.623663999927,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9057.8466796875,
+      "preprocess_ms": 73.81248399997276,
+      "orig_tokens": 2914,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.220517663999999
+  },
+  "2196": {
+    "geoprune_pre_merger_50": {
+      "prediction": "281",
+      "original_tokens": 3976,
+      "kept_tokens": 1988,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1223.020751953125,
+      "prefill_wall_ms": 1223.110029000054,
+      "vit_ms": 877.7861328125,
+      "llm_prefill_ms": 342.0968933105469,
+      "generation_wall_ms": 1413.1621380000752,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9270.77001953125,
+      "preprocess_ms": 98.72927300000356,
+      "orig_tokens": 3976,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5743326420000585
+  },
+  "3106": {
+    "geoprune_pre_merger_50": {
+      "prediction": "39",
+      "original_tokens": 4032,
+      "kept_tokens": 2016,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1228.6453857421875,
+      "prefill_wall_ms": 1228.7303690000044,
+      "vit_ms": 887.2621459960938,
+      "llm_prefill_ms": 338.3326721191406,
+      "generation_wall_ms": 1353.7001880000616,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9281.99755859375,
+      "preprocess_ms": 94.50968000010107,
+      "orig_tokens": 4032,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5133938379999563
+  },
+  "189": {
+    "geoprune_pre_merger_50": {
+      "prediction": "78.2%",
+      "original_tokens": 3300,
+      "kept_tokens": 1650,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 957.2022705078125,
+      "prefill_wall_ms": 957.2906660000626,
+      "vit_ms": 669.5424194335938,
+      "llm_prefill_ms": 284.8143310546875,
+      "generation_wall_ms": 1268.0460510000557,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9135.236328125,
+      "preprocess_ms": 79.08565200000339,
+      "orig_tokens": 3300,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.367200162999893
+  },
+  "5168": {
+    "geoprune_pre_merger_50": {
+      "prediction": "6",
+      "original_tokens": 2835,
+      "kept_tokens": 1418,
+      "kept_ratio": 0.5001763668430335,
+      "model_ttft_ms": 784.9279174804688,
+      "prefill_wall_ms": 785.0189769999361,
+      "vit_ms": 537.22314453125,
+      "llm_prefill_ms": 244.96127319335938,
+      "generation_wall_ms": 848.6053159999756,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9042.00830078125,
+      "preprocess_ms": 67.30041699995581,
+      "orig_tokens": 2835,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.9336416000001009
+  },
+  "225": {
+    "geoprune_pre_merger_50": {
+      "prediction": "University of Maine",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1097.4434814453125,
+      "prefill_wall_ms": 1097.5263419999237,
+      "vit_ms": 769.775634765625,
+      "llm_prefill_ms": 324.6899108886719,
+      "generation_wall_ms": 1284.982854999953,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 86.40038700002606,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3903324010000233
+  },
+  "2797": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Tobacco Company",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1114.215576171875,
+      "prefill_wall_ms": 1114.3093050000061,
+      "vit_ms": 784.8396606445312,
+      "llm_prefill_ms": 326.35186767578125,
+      "generation_wall_ms": 1363.845101000038,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9217.439453125,
+      "preprocess_ms": 88.17612899997584,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.470774603000109
+  },
+  "1598": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Carolyn R. Carpenter",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1098.7093505859375,
+      "prefill_wall_ms": 1098.8015220000307,
+      "vit_ms": 771.5880737304688,
+      "llm_prefill_ms": 324.12774658203125,
+      "generation_wall_ms": 1406.3105259999702,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 85.92898100005186,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5113079630000357
+  }
+}

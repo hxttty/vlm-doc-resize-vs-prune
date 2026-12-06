@@ -1,0 +1,118 @@
+{
+  "datasets": {
+    "DocVQA": {
+      "reference_manifests": {
+        "clearexit-v2-night-01": {
+          "sha256": "f2f84f76ab8b825c94c8765de3d1853368607db0fb1431680125868fb046f7f8",
+          "compared_prefix": 100
+        },
+        "clearexit-v2-addon-01": {
+          "sha256": "f2f84f76ab8b825c94c8765de3d1853368607db0fb1431680125868fb046f7f8",
+          "compared_prefix": 100
+        }
+      },
+      "status": "complete",
+      "requested": 100,
+      "source": {
+        "repo": "lmms-lab/DocVQA",
+        "config": "DocVQA",
+        "split": "validation",
+        "fingerprint": "f41f041762d91a04",
+        "requested": 100,
+        "loaded": 100,
+        "rejected_examples": [],
+        "prior_errors": []
+      },
+      "metrics": [
+        {
+          "dataset": "DocVQA",
+          "method": "geoprune_pre_merger_50",
+          "requested": 100,
+          "ok": 100,
+          "failed": 0,
+          "paired_n": 100,
+          "paired_score": 0.9027057337874913,
+          "mean_score": 0.9027057337874913,
+          "mean_kept_ratio": 0.500079522307647,
+          "mean_kept_tokens": 1896.15,
+          "mean_model_ttft_ms": 1272.2211559295654,
+          "mean_vit_ms": 927.9562204933167,
+          "mean_llm_prefill_ms": 341.2379120635986,
+          "mean_prefill_wall_ms": 1272.3108018399967,
+          "mean_generation_wall_ms": 1560.8125763699975,
+          "paired_ttft_speedup_vs_full": null
+        }
+      ],
+      "timed_complete_samples": 100,
+      "projected_full_seconds": 170.3070491519997,
+      "post_check": {
+        "ok": 10,
+        "requested": 10
+      }
+    },
+    "OCRBench": {
+      "reference_manifests": {
+        "clearexit-v2-night-01": {
+          "sha256": "5d4ce97939f4a780ead9330bf8f5875b531aacf6e98eda3d822035124c0dbb39",
+          "compared_prefix": 200
+        },
+        "clearexit-v2-addon-01": {
+          "sha256": "5d4ce97939f4a780ead9330bf8f5875b531aacf6e98eda3d822035124c0dbb39",
+          "compared_prefix": 200
+        }
+      },
+      "status": "complete",
+      "requested": 200,
+      "source": {
+        "repo": "echo840/OCRBench",
+        "config": null,
+        "split": "test",
+        "fingerprint": "7c901312e5ea5858",
+        "requested": 200,
+        "loaded": 200,
+        "rejected_examples": [],
+        "prior_errors": []
+      },
+      "metrics": [
+        {
+          "dataset": "OCRBench",
+          "method": "geoprune_pre_merger_50",
+          "requested": 200,
+          "ok": 200,
+          "failed": 0,
+          "paired_n": 200,
+          "paired_score": 0.79,
+          "mean_score": 0.79,
+          "mean_kept_ratio": 0.5006558386776101,
+          "mean_kept_tokens": 348.755,
+          "mean_model_ttft_ms": 272.5784016799927,
+          "mean_vit_ms": 165.53306674003602,
+          "mean_llm_prefill_ms": 104.92414463043212,
+          "mean_prefill_wall_ms": 272.6422225199974,
+          "mean_generation_wall_ms": 665.8222056649997,
+          "paired_ttft_speedup_vs_full": null
+        }
+      ],
+      "timed_complete_samples": 200,
+      "projected_full_seconds": 138.33525375899967,
+      "post_check": {
+        "ok": 10,
+        "requested": 10
+      }
+    }
+  },
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "status": "complete",
+  "equivalence": {
+    "max_abs_logit_error": 0.0,
+    "cached_step_max_abs_error": 0.0,
+    "tolerance": 0.001,
+    "logits_checked": 34945280
+  },
+  "warmup_errors": {},
+  "geoprune_space_audit": {
+    "ok": 24,
+    "requested": 24
+  },
+  "last_attempt_seconds": 405.54827975
+}

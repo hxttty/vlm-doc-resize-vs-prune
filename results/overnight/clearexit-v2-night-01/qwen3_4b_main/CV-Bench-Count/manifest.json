@@ -1,0 +1,1210 @@
+{
+  "seed": 42,
+  "requested": 120,
+  "repo": "nyu-visionx/CV-Bench",
+  "config": null,
+  "split": "test",
+  "fingerprint": "f115c4570c77a208",
+  "rows": [
+    {
+      "id": "217",
+      "image_sha256": "e7534b4c24bf06b0d607247beae0e86600a95d8c916f39a80bc7328fa35e6ec3",
+      "source": "",
+      "category": "Count",
+      "question": "How many street lights are in the image?\n(A) 0\n(B) 9\n(C) 11\n(D) 10\n(E) 8\n(F) 12\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1057",
+      "image_sha256": "ba426f8807b3a57d1ffa6d49a77d0614f88a41df8018034d77671d067dc1de8e",
+      "source": "",
+      "category": "Count",
+      "question": "How many bowls are in the image?\n(A) 3\n(B) 4\n(C) 1\n(D) 0\n(E) 2\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "98",
+      "image_sha256": "dfc042ad1d7e14a8d997a9e1047f57da71969ff9b9420be13ac02f02dc4588f7",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 4\n(B) 2\n(C) 0\n(D) 3\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "294",
+      "image_sha256": "ce1b24d4f5cf3eb368b411e651f59ee1870f8cb6fdacf72882f8df3b54692bbc",
+      "source": "",
+      "category": "Count",
+      "question": "How many walls are in the image?\n(A) 4\n(B) 3\n(C) 1\n(D) 0\n(E) 2\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "193",
+      "image_sha256": "82f4d64d2beddf248730c20fdce37aaef403dfe5c79d3c18076836a672b080ad",
+      "source": "",
+      "category": "Count",
+      "question": "How many roads are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "215",
+      "image_sha256": "e5dd1148f59d0f908c23467e80234cc0173438d32b52ef706b9b08b4d23b2182",
+      "source": "",
+      "category": "Count",
+      "question": "How many skys are in the image?\n(A) 0\n(B) 2\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "168",
+      "image_sha256": "66093c864a062971abac914959b19f4125fb6c9e5af7127b5325eba80029124e",
+      "source": "",
+      "category": "Count",
+      "question": "How many roads are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "773",
+      "image_sha256": "b743e003aca7ad5f434c63098c62ca658dfd91582589d71a77985329cfe5761a",
+      "source": "",
+      "category": "Count",
+      "question": "How many dogs are in the image?\n(A) 3\n(B) 4\n(C) 6\n(D) 5\n(E) 2\n(F) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1060",
+      "image_sha256": "6c103fdb0529edccbf9c7179245a0c7121d359e0957cca5d040759b8b685c020",
+      "source": "",
+      "category": "Count",
+      "question": "How many clocks are in the image?\n(A) 2\n(B) 1\n(C) 0\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "818",
+      "image_sha256": "fafb99c813de0b0606b2493ff1a201468cc5069697f152354296b41c906c0611",
+      "source": "",
+      "category": "Count",
+      "question": "How many broccolis are in the image?\n(A) 2\n(B) 3\n(C) 0\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "702",
+      "image_sha256": "5a57429ef760e586ff8f893d9178f59d46b7e7636eff9f3b06098aa14f80520f",
+      "source": "",
+      "category": "Count",
+      "question": "How many frisbees are in the image?\n(A) 3\n(B) 2\n(C) 0\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "921",
+      "image_sha256": "c88644005711f2759b69e445a183ea1218a435bb2c07b8baca3cfa7cc6a26f5b",
+      "source": "",
+      "category": "Count",
+      "question": "How many baseball gloves are in the image?\n(A) 2\n(B) 0\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "3",
+      "image_sha256": "54cbfb7360fc0339919efc478c9be1480ee053786c645c1c8b4766f364c45d93",
+      "source": "",
+      "category": "Count",
+      "question": "How many curtains are in the image?\n(A) 2\n(B) 0\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "36",
+      "image_sha256": "32c8a5389962fdddbd7b66ac0638e645a738b403ec3ee17321ff00162d18a0e3",
+      "source": "",
+      "category": "Count",
+      "question": "How many fireplaces are in the image?\n(A) 1\n(B) 2\n(C) 0\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "50",
+      "image_sha256": "9f75afed81b3c6e48203bb67c28e758596e04cb0a1db5fa82d83bb4f32ca6722",
+      "source": "",
+      "category": "Count",
+      "question": "How many walls are in the image?\n(A) 2\n(B) 1\n(C) 3\n(D) 4\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1046",
+      "image_sha256": "406107990179fca8e67de9fc7a96127333784651bd4ec30270f8b3f0cdac73e3",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 3\n(B) 2\n(C) 0\n(D) 1\n(E) 5\n(F) 4\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "301",
+      "image_sha256": "1f887c4cff4fdc2a7596acc88106a38e07727b06f8623d53865c860dfd4c4ae9",
+      "source": "",
+      "category": "Count",
+      "question": "How many beds are in the image?\n(A) 2\n(B) 1\n(C) 3\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "973",
+      "image_sha256": "6b9b4214408d02bac03964447fd856fbd51a0948869a709a8484a7ac250624ea",
+      "source": "",
+      "category": "Count",
+      "question": "How many elephants are in the image?\n(A) 0\n(B) 3\n(C) 5\n(D) 2\n(E) 1\n(F) 4\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "804",
+      "image_sha256": "98c8f0f40580d7704c06f4bfa79944bb9bd859dc498faf992a36f9cf22c1550a",
+      "source": "",
+      "category": "Count",
+      "question": "How many horses are in the image?\n(A) 2\n(B) 0\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "685",
+      "image_sha256": "c6ee53c2e56dcb5e65b0883f6fe56c424f3c432f7f105882b7d25a296e5009c8",
+      "source": "",
+      "category": "Count",
+      "question": "How many birds are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "261",
+      "image_sha256": "780bd504f77cd0ae706958d9e997b1a4d023873979ac980423e571271b4d6722",
+      "source": "",
+      "category": "Count",
+      "question": "How many sidewalks are in the image?\n(A) 2\n(B) 0\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "765",
+      "image_sha256": "ead049c2cf4b686fa7c5ee1fd27a43a695ae25ff832fa66a27d8f00b09a1db8d",
+      "source": "",
+      "category": "Count",
+      "question": "How many broccolis are in the image?\n(A) 2\n(B) 4\n(C) 0\n(D) 1\n(E) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "854",
+      "image_sha256": "33e9f6b59f6689c12aef1a1adb80b35f9aa43ba8acb8c6787f2704f2095e8d83",
+      "source": "",
+      "category": "Count",
+      "question": "How many snowboards are in the image?\n(A) 2\n(B) 3\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "865",
+      "image_sha256": "aa9d0b494766254fa34732103cb26d69f101d60f1a0d812c2ad36c8271dd2939",
+      "source": "",
+      "category": "Count",
+      "question": "How many cats are in the image?\n(A) 2\n(B) 1\n(C) 3\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "750",
+      "image_sha256": "b75f68cd77f7a30e9702322a4a0a4c8065698f7259b1bb51f45dae7347dd6441",
+      "source": "",
+      "category": "Count",
+      "question": "How many clocks are in the image?\n(A) 0\n(B) 3\n(C) 4\n(D) 2\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "7",
+      "image_sha256": "e5a055a3c552de9a5d55618b4efb18d9de8b544f4ddb2c933214640729c185e1",
+      "source": "",
+      "category": "Count",
+      "question": "How many televisions are in the image?\n(A) 3\n(B) 1\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "957",
+      "image_sha256": "fb03b0e5efc48c5e48d17846b892288cf55909a95508aba1bd5ee8f458420bd6",
+      "source": "",
+      "category": "Count",
+      "question": "How many kites are in the image?\n(A) 4\n(B) 0\n(C) 1\n(D) 3\n(E) 2\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "916",
+      "image_sha256": "8cd4b0f7b375c5dd1ba8da36dd1be830331733ae030807a8189d0e7f0a4c4f2c",
+      "source": "",
+      "category": "Count",
+      "question": "How many toilets are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "845",
+      "image_sha256": "1aa4d800a19913bf2426583c0fb0fa93ce4784c77264f71da074dace0345ff71",
+      "source": "",
+      "category": "Count",
+      "question": "How many umbrellas are in the image?\n(A) 0\n(B) 3\n(C) 1\n(D) 4\n(E) 2\n(F) 5\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "0",
+      "image_sha256": "9fdbb71a02fde0c197bc4699543ff7f7aae061814ca6b6ca0eb995089759ae10",
+      "source": "",
+      "category": "Count",
+      "question": "How many organs are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "668",
+      "image_sha256": "0d06e1d8ddb923e16a998862295c2d23b16836d4e3b5b4569819e78496ab0242",
+      "source": "",
+      "category": "Count",
+      "question": "How many cups are in the image?\n(A) 3\n(B) 1\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "17",
+      "image_sha256": "f4bdbcc81d47250fa651a8c85f7db908965004bebb25ed77f88acaaaa4bced6f",
+      "source": "",
+      "category": "Count",
+      "question": "How many pictures are in the image?\n(A) 1\n(B) 3\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "228",
+      "image_sha256": "019e31fb65af59ad1a9ae897a6737a9fe5db9973fae8372d05563bd6bbf3f273",
+      "source": "",
+      "category": "Count",
+      "question": "How many motorbikes are in the image?\n(A) 3\n(B) 4\n(C) 1\n(D) 2\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "267",
+      "image_sha256": "2e6fe20a0ee4de219a5624ef04179a1a6b9ea1626801c552400e593120528bd9",
+      "source": "",
+      "category": "Count",
+      "question": "How many skys are in the image?\n(A) 3\n(B) 0\n(C) 2\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "799",
+      "image_sha256": "4d6aa88f78d75c7ce7a2d3e9624eea0e8620480ad99892d5937b2970d0cf54a4",
+      "source": "",
+      "category": "Count",
+      "question": "How many cell phones are in the image?\n(A) 0\n(B) 3\n(C) 2\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "338",
+      "image_sha256": "ca2d7c66ef3a7fe84636ed1972746f7784715235c11a7fcd20b691e791882b6b",
+      "source": "",
+      "category": "Count",
+      "question": "How many night tables are in the image?\n(A) 3\n(B) 0\n(C) 1\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1071",
+      "image_sha256": "bb2d727344436a2a888e6e55a83c2079e9bcaa95b2d9f57b825fe71aeea6449a",
+      "source": "",
+      "category": "Count",
+      "question": "How many benchs are in the image?\n(A) 3\n(B) 4\n(C) 2\n(D) 5\n(E) 1\n(F) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "792",
+      "image_sha256": "cfb8bf621bdaad1f05b0c4679b2c8b7fc8f429009f1bd3f9469dd7d576a4340a",
+      "source": "",
+      "category": "Count",
+      "question": "How many elephants are in the image?\n(A) 6\n(B) 2\n(C) 0\n(D) 3\n(E) 5\n(F) 4\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "909",
+      "image_sha256": "21734fb73029dccac2408f1cecad72d125adc6c2201a6a4235194465133b5659",
+      "source": "",
+      "category": "Count",
+      "question": "How many fire hydrants are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "183",
+      "image_sha256": "c37cce31f8ad212c5fdedb3df33304ebb2892576f49345dde444618f8c2f59d5",
+      "source": "",
+      "category": "Count",
+      "question": "How many roads are in the image?\n(A) 2\n(B) 3\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "91",
+      "image_sha256": "91431c748be76c3f9905df1f7ede0303923188ce1b3ea342a4b1d7e545caa0eb",
+      "source": "",
+      "category": "Count",
+      "question": "How many pendant lamps are in the image?\n(A) 3\n(B) 5\n(C) 4\n(D) 0\n(E) 2\n(F) 6\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "200",
+      "image_sha256": "b64decc034a5fbaf1f600dd3dd20e8c7c575c1141c839ca6d1e14a1cc45f27d5",
+      "source": "",
+      "category": "Count",
+      "question": "How many buildings are in the image?\n(A) 3\n(B) 0\n(C) 1\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "117",
+      "image_sha256": "8724d6b1823c99605c25e94677631f89e401db9b2eda3d2c5d6f016d2413fb3f",
+      "source": "",
+      "category": "Count",
+      "question": "How many cats are in the image?\n(A) 1\n(B) 3\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "119",
+      "image_sha256": "3a4936312f2e5d629a61f84a198401d5c29b76b360c9f3d530ebe23eaed7eb55",
+      "source": "",
+      "category": "Count",
+      "question": "How many buildings are in the image?\n(A) 3\n(B) 1\n(C) 4\n(D) 0\n(E) 2\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "34",
+      "image_sha256": "b8635b476dda1f4fcfe25e0ee6255073bf81ac8fd3570985b21f5305212eb525",
+      "source": "",
+      "category": "Count",
+      "question": "How many baskets are in the image?\n(A) 2\n(B) 0\n(C) 3\n(D) 1\n(E) 4\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "840",
+      "image_sha256": "ef3c1f39762c7937cc6d4de1d91b29ef3dc2be4c95d76083b4d038c2b532980c",
+      "source": "",
+      "category": "Count",
+      "question": "How many birds are in the image?\n(A) 2\n(B) 1\n(C) 0\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1047",
+      "image_sha256": "6932d19881145e08558f550a9487fbcd57b912b09cba79e0e9cd761558ff68f7",
+      "source": "",
+      "category": "Count",
+      "question": "How many parking meters are in the image?\n(A) 1\n(B) 3\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1063",
+      "image_sha256": "dd66492437dcb8c4f862ede6289068cf8771d2d39f1beaefb9b6176186e484a9",
+      "source": "",
+      "category": "Count",
+      "question": "How many sheeps are in the image?\n(A) 11\n(B) 9\n(C) 13\n(D) 12\n(E) 0\n(F) 10\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "670",
+      "image_sha256": "9d2b835a27994c9b1ed6a808c30809d58e19f2a3f258c2950517117a47aaa5d1",
+      "source": "",
+      "category": "Count",
+      "question": "How many sinks are in the image?\n(A) 1\n(B) 3\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "723",
+      "image_sha256": "45298fc8a643fad64c65589e4c28f3555c34a12e9deb3aeb5d2910d507ea17a3",
+      "source": "",
+      "category": "Count",
+      "question": "How many stop signs are in the image?\n(A) 0\n(B) 1\n(C) 2\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "800",
+      "image_sha256": "a412cc6174ebc84e5436a8356d22e7db8caaa80ca6adcfd70f45edee2ba44f5b",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 0\n(B) 3\n(C) 1\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "919",
+      "image_sha256": "46bd3f01ee5cd566c92db537b61b846453df24e0f64d709585d27ddc8439d073",
+      "source": "",
+      "category": "Count",
+      "question": "How many cakes are in the image?\n(A) 2\n(B) 0\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "121",
+      "image_sha256": "d4a958fef7f09865686b4a5b46693ec56d475968560b182fac5922296884bfcb",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 0\n(B) 2\n(C) 4\n(D) 3\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "748",
+      "image_sha256": "e3aa34e739ffc8c23b720fb05ad0619e450fc5b511cf3069ba6599531c6a843e",
+      "source": "",
+      "category": "Count",
+      "question": "How many backpacks are in the image?\n(A) 4\n(B) 2\n(C) 3\n(D) 1\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "690",
+      "image_sha256": "1ee58c273d3563dca90fb764966e965098e32d72d09b0a1114d474fbf0726959",
+      "source": "",
+      "category": "Count",
+      "question": "How many bottles are in the image?\n(A) 0\n(B) 4\n(C) 2\n(D) 3\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "753",
+      "image_sha256": "7ae6181da176d683f431de09aa2f834cc9674f13d78b81d1a9194db51a3555f4",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "306",
+      "image_sha256": "f92539bbc8c3d8063978d184f1e646332100c1bff17d23b4065e4a515cf2ea18",
+      "source": "",
+      "category": "Count",
+      "question": "How many walls are in the image?\n(A) 1\n(B) 0\n(C) 2\n(D) 4\n(E) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "236",
+      "image_sha256": "3698433b86b63a2dd39c3353d99c41bcf78d4df975e3766cdc4144972d604d7f",
+      "source": "",
+      "category": "Count",
+      "question": "How many sidewalks are in the image?\n(A) 4\n(B) 2\n(C) 1\n(D) 3\n(E) 0\n(F) 5\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "61",
+      "image_sha256": "42b4a3c13553148c01ca8e749585a692d96a2e2c746e71495a582cec7367cda1",
+      "source": "",
+      "category": "Count",
+      "question": "How many doors are in the image?\n(A) 1\n(B) 0\n(C) 2\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "775",
+      "image_sha256": "cff0af7dcd26376563ae121f0edaf82c357aafa79443376d9bd36bbfcc5981f5",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 3\n(B) 1\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "927",
+      "image_sha256": "301d56d7eb5ffc435489349ce59df4e638b0a6c1f89481c90e35d581e2fda6b6",
+      "source": "",
+      "category": "Count",
+      "question": "How many toilets are in the image?\n(A) 3\n(B) 1\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "769",
+      "image_sha256": "cb4368ac77deafa42418116a32cad8aa3bcd6870068451dba87ee062aa28bc21",
+      "source": "",
+      "category": "Count",
+      "question": "How many cats are in the image?\n(A) 0\n(B) 4\n(C) 3\n(D) 2\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "224",
+      "image_sha256": "e37285d54aafdb6e4b5b8df14320fdb4eac12d06b740aef2206011ffc62be296",
+      "source": "",
+      "category": "Count",
+      "question": "How many cars are in the image?\n(A) 8\n(B) 7\n(C) 0\n(D) 6\n(E) 5\n(F) 4\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "226",
+      "image_sha256": "e3716823ed56fcb7d303f61869c4a1d8426ffcef226cc4f55878782e319ef1b9",
+      "source": "",
+      "category": "Count",
+      "question": "How many cars are in the image?\n(A) 0\n(B) 3\n(C) 1\n(D) 5\n(E) 2\n(F) 4\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "955",
+      "image_sha256": "4407da8fbbb5d746fa6dffa1cce37ed5c1a65258d9b5116aa4d5e16571aa1705",
+      "source": "",
+      "category": "Count",
+      "question": "How many handbags are in the image?\n(A) 1\n(B) 0\n(C) 4\n(D) 2\n(E) 3\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "332",
+      "image_sha256": "7bba8355688a20a638c61cbaca119fc87f05b4437f90438632d33a58cb8f7800",
+      "source": "",
+      "category": "Count",
+      "question": "How many purses are in the image?\n(A) 2\n(B) 3\n(C) 0\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "182",
+      "image_sha256": "675bc61551f0139c5345e721599eff887b183d6aeb3c51373b13538ff4bef7fd",
+      "source": "",
+      "category": "Count",
+      "question": "How many cars are in the image?\n(A) 0\n(B) 1\n(C) 2\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "10",
+      "image_sha256": "6ea0e21328008c8231d52f48083929b94ff0bdfe037e2d814c4109de3c3fbaa3",
+      "source": "",
+      "category": "Count",
+      "question": "How many windows are in the image?\n(A) 0\n(B) 2\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "74",
+      "image_sha256": "2133897edb1c625f46429576ceabd877e8e79aacf234396d518fca5a7dceba54",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "844",
+      "image_sha256": "077733c6673599eb72c3be865ca7e791194bee207c52d7d0a29f286ac43182a7",
+      "source": "",
+      "category": "Count",
+      "question": "How many skateboards are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "825",
+      "image_sha256": "9551e84323286ced7e3977fd1b801fa4461730d3558544c4b012e8cf19a8a7d8",
+      "source": "",
+      "category": "Count",
+      "question": "How many chairs are in the image?\n(A) 4\n(B) 3\n(C) 2\n(D) 0\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "209",
+      "image_sha256": "5d69aec6196dfe4d30a8b850bced4cb92f9235021c581f100d3922a500e4af7e",
+      "source": "",
+      "category": "Count",
+      "question": "How many footbridges are in the image?\n(A) 2\n(B) 0\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "691",
+      "image_sha256": "cd5298168a165ac3505594cbe3db2f17d9393b60a6609dda1ce6d22d4c1f005f",
+      "source": "",
+      "category": "Count",
+      "question": "How many surfboards are in the image?\n(A) 4\n(B) 3\n(C) 2\n(D) 1\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "275",
+      "image_sha256": "eb1539a885b9ca8dff579df4424f52c3fa90e31f96b2d9fe10cabb76b4256b82",
+      "source": "",
+      "category": "Count",
+      "question": "How many walls are in the image?\n(A) 0\n(B) 3\n(C) 2\n(D) 4\n(E) 1\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "252",
+      "image_sha256": "1b0be3c0407e0c74cfdee34ff2f74f728095be7a6e881a19e736df7f9e6b1f7c",
+      "source": "",
+      "category": "Count",
+      "question": "How many pillows are in the image?\n(A) 2\n(B) 1\n(C) 4\n(D) 0\n(E) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1073",
+      "image_sha256": "fa985f68478a23305a54a7f1cdffcab9576dcc9397e0096a17d801e25fa523ad",
+      "source": "",
+      "category": "Count",
+      "question": "How many microwaves are in the image?\n(A) 3\n(B) 1\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1075",
+      "image_sha256": "cf148bff5b49969ee5b129685474c4c565361707391208ac3b9db887da574d3d",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 8\n(B) 5\n(C) 9\n(D) 6\n(E) 7\n(F) 0\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "889",
+      "image_sha256": "4b9fae5e00f730a0204378c6a83dd9ca00c47d71ec32ab618d2fc1a58a43c8f0",
+      "source": "",
+      "category": "Count",
+      "question": "How many bottles are in the image?\n(A) 4\n(B) 1\n(C) 2\n(D) 3\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "251",
+      "image_sha256": "aabac202edb5d795a00f9aecad34cd53f7fe34c230861cdb82c9664dedc53dc8",
+      "source": "",
+      "category": "Count",
+      "question": "How many brand names are in the image?\n(A) 0\n(B) 3\n(C) 2\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "331",
+      "image_sha256": "ee4604a89f547944ae812130cd50afd21d99c76b0cade5b688a61b0cdcf4a7d6",
+      "source": "",
+      "category": "Count",
+      "question": "How many windows are in the image?\n(A) 0\n(B) 3\n(C) 1\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "649",
+      "image_sha256": "6d1d4dedcac9ace635e36b3dea4eb3e93073d52921a8d3b3b98660d945133911",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 12\n(B) 13\n(C) 15\n(D) 14\n(E) 0\n(F) 16\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "743",
+      "image_sha256": "65802ddbcba7d4944ed112827e00cb9d9344b0e39914a1bf95bfede19da09355",
+      "source": "",
+      "category": "Count",
+      "question": "How many vases are in the image?\n(A) 1\n(B) 2\n(C) 0\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "222",
+      "image_sha256": "1b659aad33977d8e628fa30589e64ca131412b822adb916640d75f6e3fe64ed6",
+      "source": "",
+      "category": "Count",
+      "question": "How many mirrors are in the image?\n(A) 2\n(B) 1\n(C) 3\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "708",
+      "image_sha256": "7c9d3c35539e21693d668919b1512b3232185d576a37408a788d21ed6a7f0f15",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 1\n(B) 3\n(C) 2\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "90",
+      "image_sha256": "5b5bd2e1f1062cc9d6c4404f7a4be0c44d55ffb1939bceed1c0234bf2168719d",
+      "source": "",
+      "category": "Count",
+      "question": "How many columns are in the image?\n(A) 4\n(B) 5\n(C) 0\n(D) 2\n(E) 1\n(F) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "139",
+      "image_sha256": "57e29f9042b126bad0f6b10d3916c7cc50b17141e75cdda172ac7a4b033dc8ca",
+      "source": "",
+      "category": "Count",
+      "question": "How many canopys are in the image?\n(A) 1\n(B) 3\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1056",
+      "image_sha256": "be8be58a67aec93733cb0fadafe6146fc763c79dcd18a09d2cdce49a4cc5f921",
+      "source": "",
+      "category": "Count",
+      "question": "How many spoons are in the image?\n(A) 3\n(B) 2\n(C) 0\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "956",
+      "image_sha256": "ccb3da51db872ab4428829eed91ee5d61f52f6aa7ae806e516cd2768b3a31fa8",
+      "source": "",
+      "category": "Count",
+      "question": "How many sheeps are in the image?\n(A) 0\n(B) 4\n(C) 3\n(D) 1\n(E) 5\n(F) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "211",
+      "image_sha256": "34b70d8035a0363e4b8901627ae6b064e5ba7489fe7dbd69d06a5da6b8f4a521",
+      "source": "",
+      "category": "Count",
+      "question": "How many sidewalks are in the image?\n(A) 0\n(B) 3\n(C) 1\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "77",
+      "image_sha256": "bad61197e5ae6a108336e9ded499426bb20a96c76179401b3501a6067c03c87d",
+      "source": "",
+      "category": "Count",
+      "question": "How many paths are in the image?\n(A) 2\n(B) 0\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "934",
+      "image_sha256": "600267167fcd98c0c2ff21aeffaf70b3ae6669d69a85a4957fd800082eb04b42",
+      "source": "",
+      "category": "Count",
+      "question": "How many boats are in the image?\n(A) 1\n(B) 5\n(C) 2\n(D) 0\n(E) 4\n(F) 3\nAnswer with the option letter only.",
+      "answers": [
+        "F"
+      ]
+    },
+    {
+      "id": "9",
+      "image_sha256": "92a14df8d7026b6b7f1f10def02cfc11bc6ff8e4a7799dfe911dff5a7cabd54c",
+      "source": "",
+      "category": "Count",
+      "question": "How many walls are in the image?\n(A) 1\n(B) 0\n(C) 3\n(D) 4\n(E) 2\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "838",
+      "image_sha256": "5a9c3b232f3851e892bacb9de32b12167bfca324e6bf06410d3d172a0a914713",
+      "source": "",
+      "category": "Count",
+      "question": "How many bowls are in the image?\n(A) 2\n(B) 1\n(C) 3\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "806",
+      "image_sha256": "2c0aada3d2cb013e10c3d6056fc8df8dfb50b979d2f782d54e0120f7959af8f6",
+      "source": "",
+      "category": "Count",
+      "question": "How many cats are in the image?\n(A) 1\n(B) 0\n(C) 2\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "703",
+      "image_sha256": "446fa9756e78e2a30621f5196200003c27cb3ec88bfe3953a48f76b3e2dadf94",
+      "source": "",
+      "category": "Count",
+      "question": "How many handbags are in the image?\n(A) 0\n(B) 2\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1041",
+      "image_sha256": "39069510d6298cd6cd1aa808524d526bd72bd2aa983cadc625081384c0708729",
+      "source": "",
+      "category": "Count",
+      "question": "How many ovens are in the image?\n(A) 0\n(B) 3\n(C) 2\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "56",
+      "image_sha256": "e7021dbed4fb884b1285249ad789903addc4a789668cc8155ba6ce0b0a56d703",
+      "source": "",
+      "category": "Count",
+      "question": "How many pillows are in the image?\n(A) 2\n(B) 0\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "188",
+      "image_sha256": "0417a0969ad4c13232a7a9ac9ec2d8ac8ac4ae6f8b94a0269a8ae87ae1ab9883",
+      "source": "",
+      "category": "Count",
+      "question": "How many fire hydrants are in the image?\n(A) 0\n(B) 3\n(C) 2\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "729",
+      "image_sha256": "2a856f41f83e6409bfb4a02caccc7b1a06d26c5ed3f59ca4388259db4c342108",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 2\n(B) 1\n(C) 3\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "272",
+      "image_sha256": "ef209d2ba4755363d4df8bf8b34982691ec3a38ad035d94184936a530559e91e",
+      "source": "",
+      "category": "Count",
+      "question": "How many coffee tables are in the image?\n(A) 0\n(B) 2\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "645",
+      "image_sha256": "201f1b2022e964470c48b3c86d12fa1cb8fbaf86e515f2c9a53575abb35fc392",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 3\n(B) 0\n(C) 1\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "71",
+      "image_sha256": "13535751acaffe57f771f91ebb92a734318da6c18f068fe7900e2e5551ca3a5c",
+      "source": "",
+      "category": "Count",
+      "question": "How many stones are in the image?\n(A) 2\n(B) 4\n(C) 3\n(D) 5\n(E) 6\n(F) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "788",
+      "image_sha256": "6ed36977e62cd56ee0aadf6d2e084b67ac1f0cbd7be2766ef3a8bf58c92f4861",
+      "source": "",
+      "category": "Count",
+      "question": "How many giraffes are in the image?\n(A) 5\n(B) 3\n(C) 0\n(D) 2\n(E) 1\n(F) 4\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "70",
+      "image_sha256": "7bfe7366c83215bb706bb085e2cfe7df5be5e3cf786405ed78f0afe850a8f922",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 2\n(B) 6\n(C) 0\n(D) 3\n(E) 4\n(F) 5\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "689",
+      "image_sha256": "6d0c890ae6ec225827bac6e45416fa098e0fdc3138c93a389e56512645719e65",
+      "source": "",
+      "category": "Count",
+      "question": "How many trucks are in the image?\n(A) 7\n(B) 6\n(C) 4\n(D) 0\n(E) 5\n(F) 3\nAnswer with the option letter only.",
+      "answers": [
+        "E"
+      ]
+    },
+    {
+      "id": "861",
+      "image_sha256": "391c8e77bdeb34f9339b44ac643deb51c09e7e020fb1502bd1c23a7b274dd1d7",
+      "source": "",
+      "category": "Count",
+      "question": "How many sheeps are in the image?\n(A) 7\n(B) 8\n(C) 6\n(D) 4\n(E) 5\n(F) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "842",
+      "image_sha256": "71d2131472845b24c016668e6edd2650a03d31d78270f8380c8529bca4c84fd3",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 2\n(B) 1\n(C) 0\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "912",
+      "image_sha256": "4f8ea990fb5c960ab9e0729768d6e19e56217636c8bae1bb047e2cfcdd7a5f07",
+      "source": "",
+      "category": "Count",
+      "question": "How many skiss are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1034",
+      "image_sha256": "e4929fa3704f935252d8fe3f036e330c7fe9e97e140e78ced458a3f7fea9765d",
+      "source": "",
+      "category": "Count",
+      "question": "How many elephants are in the image?\n(A) 3\n(B) 2\n(C) 1\n(D) 0\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "65",
+      "image_sha256": "d4d3e438906bd0faec1a62f49f6ab211d78b45bc8f9c4d73ece442dacf350078",
+      "source": "",
+      "category": "Count",
+      "question": "How many skys are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "143",
+      "image_sha256": "8f0184a2621a75e06733dbadef1f78b118de6922782802e2e5f5e63842744c75",
+      "source": "",
+      "category": "Count",
+      "question": "How many walls are in the image?\n(A) 2\n(B) 3\n(C) 4\n(D) 1\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "936",
+      "image_sha256": "5e737d605d1b7184082425aea795641c95e3dfab3f6d3cca07bfa0c4ef03cdce",
+      "source": "",
+      "category": "Count",
+      "question": "How many skateboards are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "710",
+      "image_sha256": "4234267921348ee1ab5a8665f4d8201f172bf3476ef78ff80ee4b224b932fa93",
+      "source": "",
+      "category": "Count",
+      "question": "How many persons are in the image?\n(A) 1\n(B) 3\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "99",
+      "image_sha256": "e104453872f980431ed98fe332fd895455ec535886a8b9d17e499a1b0483f252",
+      "source": "",
+      "category": "Count",
+      "question": "How many pictures are in the image?\n(A) 6\n(B) 2\n(C) 5\n(D) 4\n(E) 3\n(F) 0\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1045",
+      "image_sha256": "90bbb0de4aea9ac6cefbe9241cfdeda948412f856064c1fdcc7d157c17b1c528",
+      "source": "",
+      "category": "Count",
+      "question": "How many traffic lights are in the image?\n(A) 0\n(B) 2\n(C) 1\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "737",
+      "image_sha256": "4a0c8311507cd594d2d15db83e2152ba000d7398b94fa2ab6060213f56000447",
+      "source": "",
+      "category": "Count",
+      "question": "How many ties are in the image?\n(A) 3\n(B) 1\n(C) 0\n(D) 2\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "55",
+      "image_sha256": "c44bea135b2af65faf96e2dcc8ef646c5fb6f7c91fbbadeae43d5fcfe34fe152",
+      "source": "",
+      "category": "Count",
+      "question": "How many windows are in the image?\n(A) 0\n(B) 2\n(C) 3\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "4",
+      "image_sha256": "508fdb9e672a387402be0317c1ee52df40323905f79165f898485ec58989db07",
+      "source": "",
+      "category": "Count",
+      "question": "How many pictures are in the image?\n(A) 3\n(B) 2\n(C) 0\n(D) 1\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "274",
+      "image_sha256": "1ef091589c74f1995033808e2769981686cfcb0f6a097dad58d4d4bca86824e1",
+      "source": "",
+      "category": "Count",
+      "question": "How many napkins are in the image?\n(A) 2\n(B) 1\n(C) 0\n(D) 3\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1013",
+      "image_sha256": "1ac99494349614a0d7fa3e2f4c2583164ca772eabfc5ef0c7831d8f971e7d601",
+      "source": "",
+      "category": "Count",
+      "question": "How many broccolis are in the image?\n(A) 4\n(B) 2\n(C) 1\n(D) 3\n(E) 0\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    }
+  ]
+}

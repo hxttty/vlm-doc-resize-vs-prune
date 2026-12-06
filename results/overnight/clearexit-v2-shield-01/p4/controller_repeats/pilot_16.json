@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "DocVQA/2240",
+    "ChartQA/930",
+    "OCRBench/42",
+    "TextVQA/3971",
+    "DocVQA/1854",
+    "ChartQA/217",
+    "OCRBench/972",
+    "TextVQA/163",
+    "DocVQA/518",
+    "ChartQA/1579",
+    "OCRBench/86",
+    "TextVQA/4405",
+    "DocVQA/4953",
+    "ChartQA/601",
+    "OCRBench/539",
+    "TextVQA/1017"
+  ],
+  "measured_seconds": 86.373277193994,
+  "projected_cohort_seconds": 172.746554387988
+}

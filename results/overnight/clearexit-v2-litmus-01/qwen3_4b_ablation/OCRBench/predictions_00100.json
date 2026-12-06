@@ -1,0 +1,192 @@
+{
+  "747": {
+    "geoprune_pre_merger_50": {
+      "prediction": "20.70",
+      "original_tokens": 1080,
+      "kept_tokens": 540,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 265.77923583984375,
+      "prefill_wall_ms": 265.8498050000162,
+      "vit_ms": 150.88742065429688,
+      "llm_prefill_ms": 112.65023803710938,
+      "generation_wall_ms": 577.8110019999758,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8690.14306640625,
+      "preprocess_ms": 26.395063999984814,
+      "orig_tokens": 1080,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.6097493400000076
+  },
+  "786": {
+    "geoprune_pre_merger_50": {
+      "prediction": "27 mm",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 177.2045135498047,
+      "prefill_wall_ms": 177.2708190000003,
+      "vit_ms": 92.34022521972656,
+      "llm_prefill_ms": 82.74124908447266,
+      "generation_wall_ms": 363.2146200000079,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 19.106548000081602,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.386790628999961
+  },
+  "11": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Kari",
+      "original_tokens": 77,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5064935064935064,
+      "model_ttft_ms": 95.55379486083984,
+      "prefill_wall_ms": 95.60647099999642,
+      "vit_ms": 26.9117431640625,
+      "llm_prefill_ms": 66.79244995117188,
+      "generation_wall_ms": 218.3721080000396,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8489.595703125,
+      "preprocess_ms": 3.778248000003259,
+      "orig_tokens": 77,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.2229615300000205
+  },
+  "907": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$x ^ { 2 } - 4 + 2 ( x + 2 ) ( x + 1 ) = - 8 ( x +",
+      "original_tokens": 88,
+      "kept_tokens": 44,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.91686248779297,
+      "prefill_wall_ms": 99.97054299992669,
+      "vit_ms": 29.922304153442383,
+      "llm_prefill_ms": 67.85228729248047,
+      "generation_wall_ms": 2018.9347879999104,
+      "generated_tokens": 32,
+      "peak_vram_mib": 8492.76611328125,
+      "preprocess_ms": 3.9740450000635974,
+      "orig_tokens": 88,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.0237950169999976
+  },
+  "505": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Adam's Mark Hotel",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1120.52587890625,
+      "prefill_wall_ms": 1120.62631099991,
+      "vit_ms": 783.2750244140625,
+      "llm_prefill_ms": 333.9294738769531,
+      "generation_wall_ms": 1366.8874989999722,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9217.43896484375,
+      "preprocess_ms": 87.05598100004863,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4696027170000434
+  },
+  "479": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Julie B. Carr",
+      "original_tokens": 192,
+      "kept_tokens": 96,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.02361297607422,
+      "prefill_wall_ms": 99.08112400000846,
+      "vit_ms": 29.21881675720215,
+      "llm_prefill_ms": 67.91680145263672,
+      "generation_wall_ms": 409.61642999991454,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8512.10498046875,
+      "preprocess_ms": 6.960746999993717,
+      "orig_tokens": 192,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.418551903999969
+  },
+  "373": {
+    "geoprune_pre_merger_50": {
+      "prediction": "panic",
+      "original_tokens": 576,
+      "kept_tokens": 288,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 135.83299255371094,
+      "prefill_wall_ms": 135.8930369999598,
+      "vit_ms": 64.18534088134766,
+      "llm_prefill_ms": 69.52652740478516,
+      "generation_wall_ms": 198.11538199996903,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8589.09423828125,
+      "preprocess_ms": 10.414005000029647,
+      "orig_tokens": 576,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.21245970799998304
+  },
+  "167": {
+    "geoprune_pre_merger_50": {
+      "prediction": "василий",
+      "original_tokens": 76,
+      "kept_tokens": 38,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.78966522216797,
+      "prefill_wall_ms": 95.8396039999343,
+      "vit_ms": 27.066335678100586,
+      "llm_prefill_ms": 66.95629119873047,
+      "generation_wall_ms": 344.77682299996104,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8489.3369140625,
+      "preprocess_ms": 3.8508829999273075,
+      "orig_tokens": 76,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.34950917200001186
+  },
+  "408": {
+    "geoprune_pre_merger_50": {
+      "prediction": "autoplan",
+      "original_tokens": 286,
+      "kept_tokens": 143,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 107.32733154296875,
+      "prefill_wall_ms": 107.38533799997185,
+      "vit_ms": 36.96537780761719,
+      "llm_prefill_ms": 68.2977294921875,
+      "generation_wall_ms": 231.7078370000445,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8530.951171875,
+      "preprocess_ms": 9.072027000001981,
+      "orig_tokens": 286,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.24318873699996857
+  },
+  "633": {
+    "geoprune_pre_merger_50": {
+      "prediction": "85.5",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 121.89590454101562,
+      "prefill_wall_ms": 121.95594100001017,
+      "vit_ms": 50.323455810546875,
+      "llm_prefill_ms": 69.58284759521484,
+      "generation_wall_ms": 369.61209399999007,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.300501000050645,
+      "orig_tokens": 425,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.38389889200004745
+  }
+}

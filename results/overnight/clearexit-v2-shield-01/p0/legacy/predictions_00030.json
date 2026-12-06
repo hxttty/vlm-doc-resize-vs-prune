@@ -1,0 +1,161 @@
+{
+  "OCRBench/163": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "163",
+      "category": "Handwriting Recognition",
+      "dataset_name": "IAM",
+      "image_sha256": "b332aea4631e93c7d562b6e9f3e7c2f5e7fbc8252e0ee21818cdab5529aa585a",
+      "image_size": [
+        225,
+        50
+      ],
+      "native_qwen4_n": 68,
+      "native_internvl3_tiles": 5,
+      "block_contrast_density": 0.41894914215686274,
+      "legacy_prompt_digest": "a9cba634bbd5da18476008e4c5fe13dad2527d3823dde4e5451e9df8811dfe39"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 102.6216510000495,
+        "preprocess_ms": 3.939110000032997,
+        "resize_ms": 0.5448209999485698,
+        "selector_ms": 1.903615951538086,
+        "model_ttft_ms": 98.54361724853516,
+        "vit_ms": 29.14918327331543,
+        "llm_prefill_ms": 67.4867172241211,
+        "peak_vram_mib": 8488.2060546875,
+        "requested_k": 34,
+        "original_tokens": 68,
+        "kept_tokens": 34,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 34,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.5448209999485698,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          4,
+          17
+        ],
+        "grid": [
+          4,
+          17
+        ],
+        "tiles": 1,
+        "visual_placeholders": 68,
+        "execution_signature": "((4, 17), 'geoprune', 34, [(23, 34)], None, True, True, None)",
+        "model_wall_to_first_ms": 98.6825410000165,
+        "first_token_id": 325,
+        "prediction": "seem",
+        "prefill_wall_ms": 98.86252100000092,
+        "generation_wall_ms": 222.47247800009973,
+        "generated_tokens": 2,
+        "target_k": 34,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8488.2060546875,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.2290308519999371,
+    "question": "what is written in the image?\nAnswer with just the answer.",
+    "answers": [
+      "seem"
+    ],
+    "category": "Handwriting Recognition",
+    "dataset_name": "IAM"
+  },
+  "TextVQA/376": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "376",
+      "image_sha256": "b80fef5ebbcbb46ce113f3169c7c564ba6137802442a221a5c9d36df97790f5e",
+      "image_size": [
+        768,
+        1024
+      ],
+      "native_qwen4_n": 768,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.3701746323529412,
+      "legacy_prompt_digest": "e6af7ed78c6353af9e7c2818ea2bee887533da60bb1eeb3d73e9c4ced1922745"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 200.94019900000148,
+        "preprocess_ms": 14.05654500001674,
+        "resize_ms": 0.06708800003707438,
+        "selector_ms": 14.332927703857422,
+        "model_ttft_ms": 186.72947692871094,
+        "vit_ms": 99.62905883789062,
+        "llm_prefill_ms": 84.86502075195312,
+        "peak_vram_mib": 8627.5888671875,
+        "requested_k": 384,
+        "original_tokens": 768,
+        "kept_tokens": 384,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 384,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.06708800003707438,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          32,
+          24
+        ],
+        "grid": [
+          32,
+          24
+        ],
+        "tiles": 1,
+        "visual_placeholders": 768,
+        "execution_signature": "((32, 24), 'geoprune', 384, [(23, 384)], None, True, True, None)",
+        "model_wall_to_first_ms": 186.88365399998474,
+        "first_token_id": 20416,
+        "prediction": "monte's brewing co",
+        "prefill_wall_ms": 187.06046900001638,
+        "generation_wall_ms": 496.88647699997546,
+        "generated_tokens": 5,
+        "target_k": 384,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8627.5888671875,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.5357455320000781,
+    "question": "what company makes this beer?\nAnswer with just the answer.",
+    "answers": [
+      "united stereo tapes",
+      "black beer",
+      "monteith's",
+      "monteiths",
+      "monteith's",
+      "monteith's brewing co.",
+      "monteith's brewing co.",
+      "monteith's brewing co.",
+      "monteith's brewing co",
+      "monteith's"
+    ],
+    "category": "",
+    "dataset_name": ""
+  }
+}

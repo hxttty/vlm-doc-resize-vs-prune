@@ -1,0 +1,246 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{bai2025qwen25vl}
+S.~Bai, K.~Chen, X.~Liu, J.~Wang, W.~Ge, S.~Song, K.~Dang, P.~Wang, S.~Wang,
+  J.~Tang, et~al., {Qwen2.5-VL} technical report, arXiv preprint
+  arXiv:2502.13923 (2025).
+
+\bibitem{bai2025qwen3vl}
+S.~Bai, Y.~Cai, R.~Chen, K.~Chen, X.~Chen, Z.~Cheng, L.~Deng, W.~Ding, C.~Gao,
+  C.~Ge, et~al., {Qwen3-VL} technical report, arXiv preprint arXiv:2511.21631
+  (2025).
+
+\bibitem{zhu2025internvl3}
+J.~Zhu, W.~Wang, Z.~Chen, Z.~Liu, S.~Ye, L.~Gu, H.~Tian, Y.~Duan, W.~Su,
+  J.~Shao, et~al., {InternVL3}: Exploring advanced training and test-time
+  recipes for open-source multimodal models, arXiv preprint arXiv:2504.10479
+  (2025).
+
+\bibitem{wen2025rightproblem}
+Z.~Wen, Y.~Gao, W.~Li, C.~He, L.~Zhang, Token pruning in multimodal large
+  language models: Are we solving the right problem?, in: Findings of the
+  Association for Computational Linguistics: ACL 2025, 2025, pp. 15537--15549,
+  arXiv:2502.11501.
+
+\bibitem{wang2025worsethanrandom}
+Y.~Wang, J.~Wu, Z.~Ni, L.~Yang, Y.~Liu, C.~Yang, Y.~Wen, L.~He, X.~Tang,
+  H.~Liu, Y.~Zhou, When token pruning is worse than random: Understanding
+  visual token information in {VLLMs}, in: Proceedings of the IEEE/CVF
+  Conference on Computer Vision and Pattern Recognition (CVPR), 2026, pp.
+  31910--31919, arXiv:2512.07580.
+
+\bibitem{liao2026vtcbench}
+C.~Liao, W.~Wang, Z.~Wen, X.~Zheng, Y.~Wang, H.~He, Y.~Lyu, L.~Jiang, X.~Zou,
+  Y.~Fu, B.~Ren, L.~Zhang, X.~Hu, Are we using the right benchmark: An
+  evaluation framework for visual token compression methods, in: Proceedings of
+  the 64th Annual Meeting of the Association for Computational Linguistics
+  (Volume 1: Long Papers), 2026, pp. 4236--4253, arXiv:2510.07143.
+
+\bibitem{yin2026rescuing}
+P.~Yin, H.~Wu, Z.~Yang, H.~Hu, X.~Wang, X.~Shen, Rescuing your pruning:
+  Rethinking visual token pruning and post-training recovery in {MLLMs}, arXiv
+  preprint arXiv:2610.33688 (2026).
+
+\bibitem{dou2026breakeven}
+H.~Dou, R.~Tian, When do fewer visual tokens accelerate multimodal inference?
+  {A} break-even study across decision locations and hardware, arXiv preprint
+  arXiv:2608.03649 (2026).
+
+\bibitem{liu2023llava}
+H.~Liu, C.~Li, Q.~Wu, Y.~J. Lee, Visual instruction tuning, in: Advances in
+  Neural Information Processing Systems (NeurIPS), Vol.~36, 2023, pp.
+  34892--34916, arXiv:2304.08485.
+
+\bibitem{dao2024flashattention2}
+T.~Dao, {FlashAttention-2}: Faster attention with better parallelism and work
+  partitioning, in: International Conference on Learning Representations
+  (ICLR), 2024, arXiv:2307.08691.
+
+\bibitem{kimhi2026cares}
+M.~Kimhi, N.~Shabtay, R.~Giryes, C.~Baskin, E.~Schwartz, {CARES}: Context-aware
+  resolution selector for {VLMs}, in: Proceedings of the 64th Annual Meeting of
+  the Association for Computational Linguistics (Volume 1: Long Papers), 2026,
+  pp. 2243--2256, arXiv:2510.19496.
+
+\bibitem{wang2026pixelprune}
+N.~Wang, Z.~Jin, C.~Chen, H.~Lu, {PixelPrune}: Pixel-level adaptive visual
+  token reduction via predictive coding, arXiv preprint arXiv:2604.00886
+  (2026).
+
+\bibitem{liu2026pace}
+J.~Liu, S.~Ye, X.~Chen, {PACE}: A unified condense-and-extract paradigm for
+  fast {VLM} inference, in: Findings of the Association for Computational
+  Linguistics: EMNLP 2026, 2026, pp. 24111--24132, arXiv:2608.27206.
+
+\bibitem{ko2026streamembed}
+D.~Ko, Y.~Wang, S.~Jeong, J.~E. Gonzalez, G.~Kim, S.~Min, {StreamEmbed}:
+  Real-time indexing from pixels for screenshot retrieval, arXiv preprint
+  arXiv:2611.18516 (2026).
+
+\bibitem{bolya2023tome}
+D.~Bolya, C.-Y. Fu, X.~Dai, P.~Zhang, C.~Feichtenhofer, J.~Hoffman, Token
+  merging: Your {ViT} but faster, in: International Conference on Learning
+  Representations (ICLR), 2023, arXiv:2210.09461.
+
+\bibitem{jeddi2025saint}
+A.~Jeddi, N.~Baghbanzadeh, E.~Dolatabadi, B.~Taati, Similarity-aware token
+  pruning: Your {VLM} but faster, arXiv preprint arXiv:2503.11549 (2025).
+
+\bibitem{chen2025ipcv}
+Y.~Chen, Z.~Wen, Y.~Wu, X.~Liu, S.~Chen, J.~Ma, W.~Li, C.~He, L.~Zhang, {IPCV}:
+  Information-preserving compression for {MLLM} visual encoders, arXiv preprint
+  arXiv:2512.18747 (2025).
+
+\bibitem{gao2026quietprune}
+T.~Gao, S.~Zhao, S.~Fang, S.~Zhu, C.~Ma, {QuietPrune}: Query-guided early token
+  pruning for vision-language models, in: Proceedings of the IEEE/CVF
+  Conference on Computer Vision and Pattern Recognition (CVPR), 2026, pp.
+  3553--3562.
+
+\bibitem{zhao2026rsprune}
+S.~Zhao, C.~Jiang, J.~Li, Y.~Zhou, J.~Yan, J.~Li, {RSPrune}:
+  Removal-sensitivity-guided visual token pruning for ultra-high-resolution
+  remote sensing {MLLMs}, arXiv preprint arXiv:2612.06109 (2026).
+
+\bibitem{yang2025visionzip}
+S.~Yang, Y.~Chen, Z.~Tian, C.~Wang, J.~Li, B.~Yu, J.~Jia, {VisionZip}: Longer
+  is better but not necessary in vision language models, in: Proceedings of the
+  IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2025,
+  pp. 19792--19802, arXiv:2412.04467.
+
+\bibitem{alvar2025divprune}
+S.~R. Alvar, G.~Singh, M.~Akbari, Y.~Zhang, {DivPrune}: Diversity-based visual
+  token pruning for large multimodal models, in: Proceedings of the IEEE/CVF
+  Conference on Computer Vision and Pattern Recognition (CVPR), 2025, pp.
+  9392--9401, arXiv:2503.02175.
+
+\bibitem{lou2026geoprune}
+K.~Lou, S.~Zhang, M.~Chen, J.~Cao, {GeoPrune}: A robust and engine-friendly
+  importance signal beyond attention for vision token pruning in {VLMs}, in:
+  Findings of the Association for Computational Linguistics: EMNLP 2026, 2026,
+  pp. 40759--40776.
+\newblock \href {https://doi.org/10.18653/2026.findings-emnlp.1913}
+  {\path{doi:10.18653/2026.findings-emnlp.1913}}.
+
+\bibitem{ling2026gots}
+J.~Ling, T.~Huang, J.~Liu, B.~Tang, P.~Wang, {GOTS}: Greedy orthogonal token
+  selection for high-resolution vision-language models, arXiv preprint
+  arXiv:2607.23913 (2026).
+
+\bibitem{li2026msdgprune}
+W.~Li, Z.~Zhou, X.~Zhuang, X.~Guo, R.~Tian, C.~Zhang, L.~Gao, Representation
+  dynamics reveal semantic saliency and similarity for visual token pruning in
+  {MLLMs}, arXiv preprint arXiv:2609.36916 (2026).
+
+\bibitem{chen2024fastv}
+L.~Chen, H.~Zhao, T.~Liu, S.~Bai, J.~Lin, C.~Zhou, B.~Chang, An image is worth
+  1/2 tokens after layer 2: Plug-and-play inference acceleration for large
+  vision-language models, in: Computer Vision -- ECCV 2024, Vol. 15091 of
+  Lecture Notes in Computer Science, 2024, pp. 19--35.
+\newblock \href {https://doi.org/10.1007/978-3-031-73004-7_2}
+  {\path{doi:10.1007/978-3-031-73004-7_2}}.
+
+\bibitem{zhang2025sparsevlm}
+Y.~Zhang, C.-K. Fan, J.~Ma, W.~Zheng, T.~Huang, K.~Cheng, D.~Gudovskiy,
+  T.~Okuno, Y.~Nakata, K.~Keutzer, S.~Zhang, {SparseVLM}: Visual token
+  sparsification for efficient vision-language model inference, in: Proceedings
+  of the 42nd International Conference on Machine Learning (ICML), Vol. 267 of
+  Proceedings of Machine Learning Research, 2025, pp. 74840--74857,
+  arXiv:2410.04417.
+
+\bibitem{wen2025dart}
+Z.~Wen, Y.~Gao, S.~Wang, J.~Zhang, Q.~Zhang, W.~Li, C.~He, L.~Zhang, Stop
+  looking for ``important tokens'' in multimodal language models: Duplication
+  matters more, in: Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP), 2025, pp. 9961--9980, arXiv:2502.11494.
+
+\bibitem{chen2025v2drop}
+J.~Chen, X.~Liu, Z.~Wen, Y.~Wang, S.~Huang, H.~Chen, Variation-aware vision
+  token dropping for faster large vision-language models, in: Proceedings of
+  the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR),
+  2026, pp. 3489--3499, arXiv:2509.01552.
+
+\bibitem{ding2026etprune}
+Z.~Ding, J.~Li, K.~Liu, S.~Zhang, X.~Xiao, L.~Kong, Y.~Zhang, {ET-Prune}:
+  Evidence-aware dynamic budgeting for visual token pruning in text-rich
+  {MLLMs}, arXiv preprint arXiv:2608.01979 (2026).
+
+\bibitem{zhang2026std}
+S.~Zhang, J.~Tong, Y.~Zou, Y.~Li, R.~Li, Shallow to deep: Aligning token
+  pruning with stage-wise roles in {LVLMs}, in: Proceedings of the 2026
+  Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026,
+  pp. 27977--27993.
+
+\bibitem{dong2021attention}
+Y.~Dong, J.-B. Cordonnier, A.~Loukas, Attention is not all you need: Pure
+  attention loses rank doubly exponentially with depth, in: Proceedings of the
+  38th International Conference on Machine Learning (ICML), Vol. 139 of
+  Proceedings of Machine Learning Research, 2021, pp. 2793--2803.
+
+\bibitem{huang2026fineprint}
+Y.~Huang, S.~Zhang, J.~Chen, Carry the fine print: Budget-aware visual token
+  compression for document {OCR}, arXiv preprint arXiv:2611.25506 (2026).
+
+\bibitem{amdahl1967validity}
+G.~M. Amdahl, Validity of the single processor approach to achieving large
+  scale computing capabilities, in: AFIPS Conference Proceedings, Vol.~30,
+  1967, pp. 483--485.
+
+\bibitem{williams2009roofline}
+S.~Williams, A.~Waterman, D.~Patterson, Roofline: An insightful visual
+  performance model for multicore architectures, Communications of the ACM
+  52~(4) (2009) 65--76.
+\newblock \href {https://doi.org/10.1145/1498765.1498785}
+  {\path{doi:10.1145/1498765.1498785}}.
+
+\bibitem{mathew2021docvqa}
+M.~Mathew, D.~Karatzas, C.~V. Jawahar, {DocVQA}: A dataset for {VQA} on
+  document images, in: Proceedings of the IEEE/CVF Winter Conference on
+  Applications of Computer Vision (WACV), 2021, pp. 2200--2209.
+
+\bibitem{masry2022chartqa}
+A.~Masry, D.~X. Long, J.~Q. Tan, S.~Joty, E.~Hoque, {ChartQA}: A benchmark for
+  question answering about charts with visual and logical reasoning, in:
+  Findings of the Association for Computational Linguistics: ACL 2022, 2022,
+  pp. 2263--2279.
+
+\bibitem{liu2024ocrbench}
+Y.~Liu, Z.~Li, M.~Huang, B.~Yang, W.~Yu, C.~Li, X.~Yin, C.-L. Liu, L.~Jin,
+  X.~Bai, {OCRBench}: On the hidden mystery of {OCR} in large multimodal
+  models, Science China Information Sciences 67~(12) (2024) 222101.
+\newblock \href {https://doi.org/10.1007/s11432-024-4235-6}
+  {\path{doi:10.1007/s11432-024-4235-6}}.
+
+\bibitem{singh2019textvqa}
+A.~Singh, V.~Natarajan, M.~Shah, Y.~Jiang, X.~Chen, D.~Batra, D.~Parikh,
+  M.~Rohrbach, Towards {VQA} models that can read, in: Proceedings of the
+  IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2019,
+  pp. 8317--8326.
+
+\bibitem{liu2024mmbench}
+Y.~Liu, H.~Duan, Y.~Zhang, B.~Li, S.~Zhang, W.~Zhao, Y.~Yuan, J.~Wang, C.~He,
+  Z.~Liu, K.~Chen, D.~Lin, {MMBench}: Is your multi-modal model an all-around
+  player?, in: European Conference on Computer Vision (ECCV), 2024, pp.
+  216--233.
+
+\bibitem{tong2024cambrian}
+S.~Tong, E.~Brown, P.~Wu, S.~Woo, M.~Middepogu, S.~C. Akula, J.~Yang, S.~Yang,
+  A.~Iyer, X.~Pan, Z.~Wang, R.~Fergus, Y.~LeCun, S.~Xie, {Cambrian-1}: A fully
+  open, vision-centric exploration of multimodal {LLMs}, in: Advances in Neural
+  Information Processing Systems (NeurIPS), Vol.~37, 2024, pp. 87310--87356,
+  arXiv:2406.16860.
+
+\bibitem{mcnemar1947note}
+Q.~McNemar, Note on the sampling error of the difference between correlated
+  proportions or percentages, Psychometrika 12~(2) (1947) 153--157.
+
+\bibitem{holm1979simple}
+S.~Holm, A simple sequentially rejective multiple test procedure, Scandinavian
+  Journal of Statistics 6~(2) (1979) 65--70.
+
+\end{thebibliography}

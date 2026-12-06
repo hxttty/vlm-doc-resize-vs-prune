@@ -1,0 +1,2100 @@
+{
+  "seed": 42,
+  "requested": 200,
+  "repo": "lmms-lab/DocVQA",
+  "config": "DocVQA",
+  "split": "validation",
+  "fingerprint": "f41f041762d91a04",
+  "rows": [
+    {
+      "id": "1088",
+      "image_sha256": "8d9416883691686c23aa918c7957fe202f8a44da6bae1e5d550e4eca4dac811e",
+      "source": "",
+      "category": "",
+      "question": "How much money is received from Dr. WIlliam J. Darby?\nAnswer with just the answer.",
+      "answers": [
+        "Two hundred and eighty two Pounds Twelve Shillings",
+        "two hundred and eighty two pounds twelve shillings"
+      ]
+    },
+    {
+      "id": "2949",
+      "image_sha256": "1f750b269e86143742a734af44281634eba9514c55078dcb10dde35b0a2feeb3",
+      "source": "",
+      "category": "",
+      "question": "What is the location of building #53?\nAnswer with just the answer.",
+      "answers": [
+        "C-4"
+      ]
+    },
+    {
+      "id": "2287",
+      "image_sha256": "bb716aa5eb533c2c75ee0df47a80dffb8c0abab37bc6bc395f15f55e0fd0bb8b",
+      "source": "",
+      "category": "",
+      "question": "What is written on top left?\nAnswer with just the answer.",
+      "answers": [
+        "member's signature",
+        "Member's signature"
+      ]
+    },
+    {
+      "id": "1778",
+      "image_sha256": "e747801b48a8cafc2ab0ed0959bd09f9300146105296efe45e112c99d0e73b6a",
+      "source": "",
+      "category": "",
+      "question": "What is the Duration (cycles) for Study Number Phase II \"2001\"?\nAnswer with just the answer.",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "2874",
+      "image_sha256": "4bd8e41aaf65ed7661950539d5720e9014f866ef8f6a1848901fb0e43950cb5f",
+      "source": "",
+      "category": "",
+      "question": "What is the school number?\nAnswer with just the answer.",
+      "answers": [
+        "184"
+      ]
+    },
+    {
+      "id": "1740",
+      "image_sha256": "49fe93aee662e0f1ccaef1829b92b82f51f995511d39ee0deac5cb65f379f6e6",
+      "source": "",
+      "category": "",
+      "question": "Among dieters and weight watchers, how many persons used ‘31 or more times’ ?\nAnswer with just the answer.",
+      "answers": [
+        "59"
+      ]
+    },
+    {
+      "id": "3510",
+      "image_sha256": "2e2221d9a1731f9eb6926dd5779ce72d830fcfb11e9ef5c88e8970a7664428b1",
+      "source": "",
+      "category": "",
+      "question": "what is the name of sponsorship program?\nAnswer with just the answer.",
+      "answers": [
+        "camel club program(\"ccp\")"
+      ]
+    },
+    {
+      "id": "5133",
+      "image_sha256": "ac0249e9a9ddc821fef60c9d73aab3732f8b4d317ab9909aa9999c751f147e96",
+      "source": "",
+      "category": "",
+      "question": "What is obtained by deducting  depreciation from 'Gross Block' (gross block - depreciation)?\nAnswer with just the answer.",
+      "answers": [
+        "Net Block"
+      ]
+    },
+    {
+      "id": "695",
+      "image_sha256": "4c7833934125a350b8749f368ceb7714601d2e715a9eb8133f54c5da6dfadc65",
+      "source": "",
+      "category": "",
+      "question": "What is the title of Table 1?\nAnswer with just the answer.",
+      "answers": [
+        "Regional Bureau Activities in NCF",
+        "regional bureau activities in ncf"
+      ]
+    },
+    {
+      "id": "2268",
+      "image_sha256": "babc87c31d2c22e73eef5ad2f41212dcee4df34dc512d83cab73f548423d29e3",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the hospital?\nAnswer with just the answer.",
+      "answers": [
+        "St. Louis Children's Hospital",
+        "St. Louis children's hospital",
+        "St. Louis Children's"
+      ]
+    },
+    {
+      "id": "65",
+      "image_sha256": "a74dcebcd6a6274362f2943a29bc51d06461f3dd7c1f2c8b5a3042e5d1ae5302",
+      "source": "",
+      "category": "",
+      "question": "What was Final Wt of the child who had an initial Wt of 61.5 lbs ?\nAnswer with just the answer.",
+      "answers": [
+        "58.5"
+      ]
+    },
+    {
+      "id": "1122",
+      "image_sha256": "e708e60be40cda3087d565675b6b7d01b07ecbf22c6f06d70a2b2eba2af5e375",
+      "source": "",
+      "category": "",
+      "question": "What is the fax number ?\nAnswer with just the answer.",
+      "answers": [
+        "(716) 634-3145"
+      ]
+    },
+    {
+      "id": "3792",
+      "image_sha256": "352f3c2cd1a0b22a6e41e40bb4755428ad099bc961614cb1a29d450cfb8f0f1b",
+      "source": "",
+      "category": "",
+      "question": "Name the materials for which this procedure note is given\nAnswer with just the answer.",
+      "answers": [
+        "G14-9A and G19-33A"
+      ]
+    },
+    {
+      "id": "3015",
+      "image_sha256": "ded8a864a981df7c8f8176570023894cb76c05c08e93d9523f5a259face78759",
+      "source": "",
+      "category": "",
+      "question": "What is the second title in this document?\nAnswer with just the answer.",
+      "answers": [
+        "food donation center",
+        "Food Donation Center"
+      ]
+    },
+    {
+      "id": "3383",
+      "image_sha256": "ab166e05ac810b5f3d9b57692b2568d5872922477e217b557812c493e20c2e0b",
+      "source": "",
+      "category": "",
+      "question": "What is the page number of coal sector?\nAnswer with just the answer.",
+      "answers": [
+        "63"
+      ]
+    },
+    {
+      "id": "2292",
+      "image_sha256": "612244025d523caed42ed8d5773ccc523664a96d156721b3a4605c5533a60ecc",
+      "source": "",
+      "category": "",
+      "question": "Bale at various moisture contents are for how many stalk positions?\nAnswer with just the answer.",
+      "answers": [
+        "three"
+      ]
+    },
+    {
+      "id": "4044",
+      "image_sha256": "fe3202d3b83c8877d18ffe07b42466b51d765455080eee06a545b6a0c09fa253",
+      "source": "",
+      "category": "",
+      "question": "On Dec. 14, 1996 , what is the time of arrivat at Washington, D.C.?\nAnswer with just the answer.",
+      "answers": [
+        "8:40 PM"
+      ]
+    },
+    {
+      "id": "2608",
+      "image_sha256": "4b73435926a60eaa1db15adee7cdc7e1206233305db19549d51f6c35411abb5e",
+      "source": "",
+      "category": "",
+      "question": "What is the nationality?\nAnswer with just the answer.",
+      "answers": [
+        "USA"
+      ]
+    },
+    {
+      "id": "3602",
+      "image_sha256": "9f94cfd7713ef8e9af4a7413fb5f524b103bea58d12dedebf06090fed89fad07",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the city mentioned?\nAnswer with just the answer.",
+      "answers": [
+        "Florence"
+      ]
+    },
+    {
+      "id": "296",
+      "image_sha256": "351b0b352f523a5e3dea3e82e630a23e3e982504e576ed2d6e12ea12dc01ea4c",
+      "source": "",
+      "category": "",
+      "question": "What is the 'Related Party Transactions Summary' numbered 6B?\nAnswer with just the answer.",
+      "answers": [
+        "Conversion of Loan to Equity"
+      ]
+    },
+    {
+      "id": "5135",
+      "image_sha256": "ed85d2f82734a45990acd8e90101348535dac5e3f8609702711ab8f87797b44d",
+      "source": "",
+      "category": "",
+      "question": "What is Ruth Leverton's designation?\nAnswer with just the answer.",
+      "answers": [
+        "Assistant Director"
+      ]
+    },
+    {
+      "id": "1296",
+      "image_sha256": "0c745a7547abb33bb3d856a0661cf9887a248bb20832c17007b7386374efd7f2",
+      "source": "",
+      "category": "",
+      "question": "What is the middle name of John?\nAnswer with just the answer.",
+      "answers": [
+        "Christopher"
+      ]
+    },
+    {
+      "id": "3865",
+      "image_sha256": "3c8446736f2e3b3e45949d137368b30cf7cb155ff87f791c8227ff1195d6791b",
+      "source": "",
+      "category": "",
+      "question": "What is the abstract number for the person whose name is listed below the name of \"Amerson, H.\"?\nAnswer with just the answer.",
+      "answers": [
+        "659"
+      ]
+    },
+    {
+      "id": "5145",
+      "image_sha256": "eba8c8ca7c7eae321b85539cffd06ad2991a29c347ede5746ee0f7e832f0e471",
+      "source": "",
+      "category": "",
+      "question": "Who is the First Vice-President ?\nAnswer with just the answer.",
+      "answers": [
+        "Walter F. Wrenn, Jr."
+      ]
+    },
+    {
+      "id": "1649",
+      "image_sha256": "0b883d0dc3035a659860759f44780b35987598aec5d11740d0c195d2badc4d0e",
+      "source": "",
+      "category": "",
+      "question": "On which company letterhead is this written?\nAnswer with just the answer.",
+      "answers": [
+        "National Corporation for Housing Partnerships",
+        "National corporation for housing partnerships"
+      ]
+    },
+    {
+      "id": "2398",
+      "image_sha256": "a9f315f8611f9f679efb46c90812b9ab74a06dd54bb774a0be9d8e0534bab1df",
+      "source": "",
+      "category": "",
+      "question": "Which product shows a higher percentage of 'extremely ' likely usage when compared to 'very ' likely usage;  UXL or Marathon ?\nAnswer with just the answer.",
+      "answers": [
+        "MARATHON",
+        "Marathon"
+      ]
+    },
+    {
+      "id": "3219",
+      "image_sha256": "c3baff69d2ac8e6e4cfa6f1ea43c3d7edcfa03864f44dcdc79bae15e192f826b",
+      "source": "",
+      "category": "",
+      "question": "what is the name of university ?\nAnswer with just the answer.",
+      "answers": [
+        "University of Belgrade"
+      ]
+    },
+    {
+      "id": "4040",
+      "image_sha256": "ec5a606d19ee42aedea2afdf7d6fc3606a73cf22ef032456ee932245250e7910",
+      "source": "",
+      "category": "",
+      "question": "What is the tagline given at the top?\nAnswer with just the answer.",
+      "answers": [
+        "\"we work for smokers\""
+      ]
+    },
+    {
+      "id": "2605",
+      "image_sha256": "c8a5b298da9304193c3e53dedadf7c958ffafc39cdd11fadb7c3bb9695b7444c",
+      "source": "",
+      "category": "",
+      "question": "Which is the State?\nAnswer with just the answer.",
+      "answers": [
+        "Minnesota"
+      ]
+    },
+    {
+      "id": "4573",
+      "image_sha256": "c7041c01725eedd3b520dabb58921e664d9b167f74790e61d197d77b750a91d6",
+      "source": "",
+      "category": "",
+      "question": "What is the quantity of tar in Lights Hard Pack?\nAnswer with just the answer.",
+      "answers": [
+        "10 MG",
+        "10 mg."
+      ]
+    },
+    {
+      "id": "2024",
+      "image_sha256": "27497e5c8a43d7f388ca2b3cb1ff271e0b3853ee0034ce44dc4afca77fb77356",
+      "source": "",
+      "category": "",
+      "question": "What is the page number of ‘Sexuality changes in peri and post menopausal women ’ in the TABLE OF CONTENTS?\nAnswer with just the answer.",
+      "answers": [
+        "5"
+      ]
+    },
+    {
+      "id": "4382",
+      "image_sha256": "7430b58f6a1f9077b75cbd86bf0c8a52bd6a250160dd5b5f46f178bfcebee2c2",
+      "source": "",
+      "category": "",
+      "question": "What is the mode?\nAnswer with just the answer.",
+      "answers": [
+        "STD"
+      ]
+    },
+    {
+      "id": "3998",
+      "image_sha256": "7975e55ca13c7d5052f46516b5d7f4889585b39ce40478c1f1977d7b2e5a4750",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the Society?\nAnswer with just the answer.",
+      "answers": [
+        "ASPEN",
+        "Aspen"
+      ]
+    },
+    {
+      "id": "180",
+      "image_sha256": "232f3d21c3d9e27bfc776878398b2aa63546ab634245bc3e17f0244bf31ef55e",
+      "source": "",
+      "category": "",
+      "question": "What date is written on this document?\nAnswer with just the answer.",
+      "answers": [
+        "4-30-92"
+      ]
+    },
+    {
+      "id": "1919",
+      "image_sha256": "1dd6048d0dbaef023280392886826330df4ce6d4a7bfc69a9a87b213b35277f5",
+      "source": "",
+      "category": "",
+      "question": "What is the page no mentioned in this document?\nAnswer with just the answer.",
+      "answers": [
+        "2",
+        "page 2 of 2"
+      ]
+    },
+    {
+      "id": "1601",
+      "image_sha256": "3dd9ff3e20cb148f9ddddd08cd251a1ebb415c8121b59f465effba0a99eea1e3",
+      "source": "",
+      "category": "",
+      "question": "What is the height and width of the Met Mirror?\nAnswer with just the answer.",
+      "answers": [
+        "11\" high, 10\" wide"
+      ]
+    },
+    {
+      "id": "3390",
+      "image_sha256": "6fd554faeb57f4f647b7f260d4b5525f23a37c0f891dbc946f0f9959896e9690",
+      "source": "",
+      "category": "",
+      "question": "What is the page number?\nAnswer with just the answer.",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "2659",
+      "image_sha256": "9c0880a0851343d0aae8cb155eecb6d81e8b0cb27d16f8293879cadd6952cf4f",
+      "source": "",
+      "category": "",
+      "question": "Under which department, \"Advertising\" is organized in second chart?\nAnswer with just the answer.",
+      "answers": [
+        "PUBLICATION SERVICES",
+        "Publication Services"
+      ]
+    },
+    {
+      "id": "829",
+      "image_sha256": "9e881e1800669d0e9877209b64cb774f06aa04c6c4f7b65033b03d1dd4417d30",
+      "source": "",
+      "category": "",
+      "question": "Who is the non executive director who holds 4 chairmanships in  other companies?\nAnswer with just the answer.",
+      "answers": [
+        "s. h. khan",
+        "S. H. Khan"
+      ]
+    },
+    {
+      "id": "1897",
+      "image_sha256": "18277a32bcdd4100d2fe958f37173b862e8dec5bc755d13bba28dad9a26c421d",
+      "source": "",
+      "category": "",
+      "question": "What is the page number?\nAnswer with just the answer.",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "3159",
+      "image_sha256": "598a22bf6de13b4bf97f4fbd10f8f8ff18b80b5d2244bc1435c43f7fd4902304",
+      "source": "",
+      "category": "",
+      "question": "For which expeniture category is the actual amount much higher than the budgeted amount?\nAnswer with just the answer.",
+      "answers": [
+        "Supplies"
+      ]
+    },
+    {
+      "id": "1587",
+      "image_sha256": "738d066a123b8f875337bade1e34c95bd2b5ce0533798d738b3fc62fb67ab06b",
+      "source": "",
+      "category": "",
+      "question": "On which date should the form be completed and send ?\nAnswer with just the answer.",
+      "answers": [
+        "September 28"
+      ]
+    },
+    {
+      "id": "769",
+      "image_sha256": "fd77f44bfb28290d03a9d09b14750786bf991f522e955da6d1345878c7cc40d9",
+      "source": "",
+      "category": "",
+      "question": "in which year agency will come out with guidelines ?\nAnswer with just the answer.",
+      "answers": [
+        "September, 2004",
+        "2004"
+      ]
+    },
+    {
+      "id": "3270",
+      "image_sha256": "5c5c1bc3fe9abe771541fae6054766401df588d1b3c646f2eb7b6ac14a32125a",
+      "source": "",
+      "category": "",
+      "question": "What is her date of birth?\nAnswer with just the answer.",
+      "answers": [
+        "9 March 1898"
+      ]
+    },
+    {
+      "id": "30",
+      "image_sha256": "4c8e0237db056f56dde00ced1bb13af9182a711cc95fbfac4b4d23750f59165f",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the company?\nAnswer with just the answer.",
+      "answers": [
+        "ITC Limited"
+      ]
+    },
+    {
+      "id": "391",
+      "image_sha256": "009a96c1a8f036db1a9fe4ecf1a0cf74ed06f642e73d417ebfd883925795d12b",
+      "source": "",
+      "category": "",
+      "question": "What type of form is this?\nAnswer with just the answer.",
+      "answers": [
+        "PROJECT ASSIGNMENT FORM"
+      ]
+    },
+    {
+      "id": "2937",
+      "image_sha256": "883856c99f419cb232e8612055376eec66304c16ba08500ddc7bdbe2d1f0dfa9",
+      "source": "",
+      "category": "",
+      "question": "What is the page number on the bottom right corner of the page?\nAnswer with just the answer.",
+      "answers": [
+        "19"
+      ]
+    },
+    {
+      "id": "1452",
+      "image_sha256": "24d864afe9f669a2ac72878288a3a762a200347a785ce95753f3d4c16c70ebb1",
+      "source": "",
+      "category": "",
+      "question": "What are the people of Philippines called?\nAnswer with just the answer.",
+      "answers": [
+        "Filipinos"
+      ]
+    },
+    {
+      "id": "3412",
+      "image_sha256": "794cd9aa6ec8f853666ced4e476a412a0d3476bd6b417e45f16714fe04e75697",
+      "source": "",
+      "category": "",
+      "question": "What is the diagram no.?\nAnswer with just the answer.",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "4003",
+      "image_sha256": "2632069f558b94a08a8ff92fccabe9f45ac60f89afd5c9a144b9a9d4b9f8d336",
+      "source": "",
+      "category": "",
+      "question": "What is the 'High Sensex' for 'April 2004' in \"BSE Sensex\" table ?\nAnswer with just the answer.",
+      "answers": [
+        "5,979.25"
+      ]
+    },
+    {
+      "id": "398",
+      "image_sha256": "87e403d9b69fdc85df8f76908334a159bcc0551f56dbabca919ca1d49e0c0d6b",
+      "source": "",
+      "category": "",
+      "question": "What is the progress Report number?\nAnswer with just the answer.",
+      "answers": [
+        "33"
+      ]
+    },
+    {
+      "id": "4279",
+      "image_sha256": "c4939b5fbd29de964c44b71a4ccef7d97690ba46dca0ac4def662db2d22c1ac8",
+      "source": "",
+      "category": "",
+      "question": "What is the underlined text on the page?\nAnswer with just the answer.",
+      "answers": [
+        "learnings",
+        "Learnings"
+      ]
+    },
+    {
+      "id": "86",
+      "image_sha256": "060da18c5cb023f42eb7121e730296e41dd1f19c6e5d755e97c9ceb12a3b6709",
+      "source": "",
+      "category": "",
+      "question": "Who was the chief of the scientific evaluation section?\nAnswer with just the answer.",
+      "answers": [
+        "Dr. Joseph C. Hwang"
+      ]
+    },
+    {
+      "id": "4479",
+      "image_sha256": "1d12f81a0ae9ff02d6db1cf50f34f2e9e209e4b465d67e7c3caeaf348b1eb549",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the addressee?\nAnswer with just the answer.",
+      "answers": [
+        "Bonnie Reese, Mary Ann Usrey"
+      ]
+    },
+    {
+      "id": "4707",
+      "image_sha256": "a954149d2c4ca3834a975d1e32f404788a3ab4b999640205f6f6c79afcb11afc",
+      "source": "",
+      "category": "",
+      "question": "Did Michael have any graduate level course in epidemiology?\nAnswer with just the answer.",
+      "answers": [
+        "yes"
+      ]
+    },
+    {
+      "id": "3590",
+      "image_sha256": "d76f4ee86f18fdc21fe989e01d5271affa87fa570440857bd5aebf35163f3e1f",
+      "source": "",
+      "category": "",
+      "question": "What are the dates written near L.A.?\nAnswer with just the answer.",
+      "answers": [
+        "4-5-6"
+      ]
+    },
+    {
+      "id": "4733",
+      "image_sha256": "ab9067678d020c975dce9064cd7395ae1f8512038f103d975093c31d1cd1f61f",
+      "source": "",
+      "category": "",
+      "question": "Where is it necessary to 'reduce blending time' ?\nAnswer with just the answer.",
+      "answers": [
+        "reduce blending time where foaming is likely to occur.",
+        "where foaming is likely to occur",
+        "Reduce blending time where foaming is likely to occur",
+        "Where foaming is likely to occur"
+      ]
+    },
+    {
+      "id": "4661",
+      "image_sha256": "cdf5112ce94172e676b978974015e6d4fe60a27739f871a8fca6611e6157f321",
+      "source": "",
+      "category": "",
+      "question": "What is the text on the top right corner of the page?\nAnswer with just the answer.",
+      "answers": [
+        "Attachment"
+      ]
+    },
+    {
+      "id": "2223",
+      "image_sha256": "4302333e9b45f41acce97ee6585625869148fcc3118af5c235af5f865de1c0c6",
+      "source": "",
+      "category": "",
+      "question": "What is item IV on the agenda?\nAnswer with just the answer.",
+      "answers": [
+        "DISCUSSION",
+        "Discussion"
+      ]
+    },
+    {
+      "id": "2702",
+      "image_sha256": "6c02584fcdacb156554265b4270475f1339594967422d0029c31a457e9334d9e",
+      "source": "",
+      "category": "",
+      "question": "What is the location of the fax receiver ?\nAnswer with just the answer.",
+      "answers": [
+        "ireland",
+        "Ireland"
+      ]
+    },
+    {
+      "id": "886",
+      "image_sha256": "13048a4eaf7cc7a84005ed296f94b340780ce216b2af3cb1cf4a83c7f41f4329",
+      "source": "",
+      "category": "",
+      "question": "Who has attended the most no. Of Investor Services Committee meetings?\nAnswer with just the answer.",
+      "answers": [
+        "K. N. Grant"
+      ]
+    },
+    {
+      "id": "2420",
+      "image_sha256": "2e2221d9a1731f9eb6926dd5779ce72d830fcfb11e9ef5c88e8970a7664428b1",
+      "source": "",
+      "category": "",
+      "question": "what is the venue address?\nAnswer with just the answer.",
+      "answers": [
+        "1123 Decatur Street",
+        "1123 decatur street"
+      ]
+    },
+    {
+      "id": "1181",
+      "image_sha256": "4347aace1295825fc4bfeb1eb1dd503936b1424ecfd889988cab5066924fbec1",
+      "source": "",
+      "category": "",
+      "question": "What is the heading?\nAnswer with just the answer.",
+      "answers": [
+        "Main Goal of VA Evaluation",
+        "Main goal of VA evaluation"
+      ]
+    },
+    {
+      "id": "2196",
+      "image_sha256": "9ab659327f3143c284b53f907a496f6353e9d6188856af91c41d123d4e9d2f0a",
+      "source": "",
+      "category": "",
+      "question": "What is the total population at Pomona?\nAnswer with just the answer.",
+      "answers": [
+        "281"
+      ]
+    },
+    {
+      "id": "3106",
+      "image_sha256": "9383a9bf677a8e25d4d6b8eb22b924fb67157ea196b785c219fcfc1a4dc44165",
+      "source": "",
+      "category": "",
+      "question": "What % of women said No for question 20a?\nAnswer with just the answer.",
+      "answers": [
+        "39"
+      ]
+    },
+    {
+      "id": "189",
+      "image_sha256": "1c9a8c7203298778abdc1800465c9ffde3ca69e5f970cbe77b096b022e8f9448",
+      "source": "",
+      "category": "",
+      "question": "What is the percentage of single brand users in the franchise?\nAnswer with just the answer.",
+      "answers": [
+        "78.2%",
+        "78.2"
+      ]
+    },
+    {
+      "id": "5168",
+      "image_sha256": "608eb74d7689eeedec448642a2fb9fdcc900fe32d1056d910c5acad598834940",
+      "source": "",
+      "category": "",
+      "question": "How many points are there in section II of the second table?\nAnswer with just the answer.",
+      "answers": [
+        "6"
+      ]
+    },
+    {
+      "id": "225",
+      "image_sha256": "2e7ed6e89e9381183b0d0b34ab2f65b25e0f1443f654a3a5a90a2571c2131401",
+      "source": "",
+      "category": "",
+      "question": "Where were sample webs produced?\nAnswer with just the answer.",
+      "answers": [
+        "University of Maine"
+      ]
+    },
+    {
+      "id": "2797",
+      "image_sha256": "c4bb9448ee21952251f51b12516a83fa87f7518aa1b138dad496ce69702f6f90",
+      "source": "",
+      "category": "",
+      "question": "What is written below RJReynolds logo?\nAnswer with just the answer.",
+      "answers": [
+        "Tobacco company"
+      ]
+    },
+    {
+      "id": "1598",
+      "image_sha256": "6c77dbf0a033677dc0d77b9e9e51a6fdf58375646f750de15d662bf94b77adb8",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the originator ?\nAnswer with just the answer.",
+      "answers": [
+        "CAROLYN R. CARPENTER",
+        "Carolyn R. Carpenter"
+      ]
+    },
+    {
+      "id": "936",
+      "image_sha256": "5dafb9910c2cc59507c4795b9cf48d4ab32d9ee3d1bb0a64bec471c6f2070c0c",
+      "source": "",
+      "category": "",
+      "question": "How much is the prepaid expenses?\nAnswer with just the answer.",
+      "answers": [
+        "394"
+      ]
+    },
+    {
+      "id": "1930",
+      "image_sha256": "fb60bd8ade293277e04fd04790f23788c34d84a6fb2bed4999c135e80c856b07",
+      "source": "",
+      "category": "",
+      "question": "What is point number “6” in the page?\nAnswer with just the answer.",
+      "answers": [
+        "Showing by SA dietitians in cities where Sugar Information program is functioning.",
+        "Showing by SA dietitians in cities where sugar information program is functioning"
+      ]
+    },
+    {
+      "id": "117",
+      "image_sha256": "a7ced56d39623664119cc56e2de35a2e888412d083a61ef6c9d77e41e991c9c8",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the company?\nAnswer with just the answer.",
+      "answers": [
+        "ITC Limited"
+      ]
+    },
+    {
+      "id": "2567",
+      "image_sha256": "edbf75850d7d00379d5093fe6d891dfb1f453e0d3226475be1a6d3ce6611b03d",
+      "source": "",
+      "category": "",
+      "question": "How much was the unexpended balance at the end of second fiscal year?\nAnswer with just the answer.",
+      "answers": [
+        "$268,007.47"
+      ]
+    },
+    {
+      "id": "1204",
+      "image_sha256": "e401368978c07f4f7bdbed6853a6553e8d0bb982824cdecf71d25c7087a58c38",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the company?\nAnswer with just the answer.",
+      "answers": [
+        "ITC Limited",
+        "ITC"
+      ]
+    },
+    {
+      "id": "3320",
+      "image_sha256": "110f47081dc0f8e971b311bb6f790df28544ea14c3102dc5d4224c2e9acf1115",
+      "source": "",
+      "category": "",
+      "question": "what is the carbon intensity of wood according to graph ?\nAnswer with just the answer.",
+      "answers": [
+        "1.25"
+      ]
+    },
+    {
+      "id": "4639",
+      "image_sha256": "0680ee3454f4b91b27e6cbceacdaad8afad5a315569f60adc03d1995c4272509",
+      "source": "",
+      "category": "",
+      "question": "How many men have responded?\nAnswer with just the answer.",
+      "answers": [
+        "249"
+      ]
+    },
+    {
+      "id": "358",
+      "image_sha256": "b111a2b9d37b4a1e7a08bd783959bbb7928b89f6c3aa1055266132e9c298111c",
+      "source": "",
+      "category": "",
+      "question": "Who is the person responsible for both Actions #1 and 2?\nAnswer with just the answer.",
+      "answers": [
+        "DW"
+      ]
+    },
+    {
+      "id": "373",
+      "image_sha256": "ce333969c3811693cd6116f037f3154c4defbfecf1e83c92b163823847e8f119",
+      "source": "",
+      "category": "",
+      "question": "What are the expression long used by consumers to descride carbonated soft drinks?\nAnswer with just the answer.",
+      "answers": [
+        "\"Soda water\" and \"soda pop\""
+      ]
+    },
+    {
+      "id": "4452",
+      "image_sha256": "63946e56936efa5dc6aee8407304ac7d714498ff4f1879af41c4a4324e970f4b",
+      "source": "",
+      "category": "",
+      "question": "what is the number of active studies?\nAnswer with just the answer.",
+      "answers": [
+        "3"
+      ]
+    },
+    {
+      "id": "75",
+      "image_sha256": "73f9edeeeb93c71ca32cd4123efa69ebc3140726eb28ac643e5215e07853dc27",
+      "source": "",
+      "category": "",
+      "question": "What was the diet fed to the #1 group ?\nAnswer with just the answer.",
+      "answers": [
+        "BASAL DIET",
+        "basal diet"
+      ]
+    },
+    {
+      "id": "729",
+      "image_sha256": "d8027408feeb4021527659e95921119eb03a3c2f4156ecf6b0337abe221dd8b6",
+      "source": "",
+      "category": "",
+      "question": "What is the program # mentioned in the form?\nAnswer with just the answer.",
+      "answers": [
+        "701998"
+      ]
+    },
+    {
+      "id": "2847",
+      "image_sha256": "7468f382416247c07cf09556a0b72e9b263125b44c5d5a6b178e6ae80fa3a9ce",
+      "source": "",
+      "category": "",
+      "question": "What is the sixth entry procedure listed?\nAnswer with just the answer.",
+      "answers": [
+        "the six awards will be presented at the Food Editors' Conference next October in Chicago.",
+        "The six awards will be presented at the Food Editors' Conference next October in Chicago."
+      ]
+    },
+    {
+      "id": "96",
+      "image_sha256": "e84a4418b8ece584e6afcbc065f382268d359b68c0de7ac18b541c27540d33fb",
+      "source": "",
+      "category": "",
+      "question": "What is the title in the last rectangle ?\nAnswer with just the answer.",
+      "answers": [
+        "available",
+        "Available"
+      ]
+    },
+    {
+      "id": "2666",
+      "image_sha256": "c74f211b39a0d96f50dce0a6924e29be17353d43f00c34aa5abb33c7c1ccbfd9",
+      "source": "",
+      "category": "",
+      "question": "What is the reason for contact?\nAnswer with just the answer.",
+      "answers": [
+        "public information issue (transferred)",
+        "Public information issue (transferred)"
+      ]
+    },
+    {
+      "id": "5164",
+      "image_sha256": "608eb74d7689eeedec448642a2fb9fdcc900fe32d1056d910c5acad598834940",
+      "source": "",
+      "category": "",
+      "question": "What is the quantity of 'Cotton yarn' consumed for year ending 31/03/2011 (kg)?\nAnswer with just the answer.",
+      "answers": [
+        "147"
+      ]
+    },
+    {
+      "id": "1224",
+      "image_sha256": "e425b1f03bdf3588dc74bdcc33e1bfed83c1b6a809ccaa5c91db75d22eec56ef",
+      "source": "",
+      "category": "",
+      "question": "What is  Question 1?\nAnswer with just the answer.",
+      "answers": [
+        "\"Redefining\" Scientific Terms",
+        "\"Redefining\" scientific terms"
+      ]
+    },
+    {
+      "id": "1952",
+      "image_sha256": "ef6a5de9fba73157a8387b739273de969d5087756aeddbc5a39e3ff6f7206ff1",
+      "source": "",
+      "category": "",
+      "question": "What is the title of George E. Wiber . Jr. ?\nAnswer with just the answer.",
+      "answers": [
+        "president",
+        "President"
+      ]
+    },
+    {
+      "id": "3135",
+      "image_sha256": "0f18b22f2fa243262b08dada7fbfa2fe71b00ebf86dc7a970d0de021d5ac9663",
+      "source": "",
+      "category": "",
+      "question": "What is the percentage of calcium in calcium carbonate?\nAnswer with just the answer.",
+      "answers": [
+        "40",
+        "40%"
+      ]
+    },
+    {
+      "id": "5290",
+      "image_sha256": "d30ccec4ec7ad014f656dd0a8d5e759e67243138e91072f81e1595518c6a24a5",
+      "source": "",
+      "category": "",
+      "question": "Who requested response code?\nAnswer with just the answer.",
+      "answers": [
+        "susan king",
+        "Susan King"
+      ]
+    },
+    {
+      "id": "4483",
+      "image_sha256": "534935577d86e9e5b17c1ff4d2d07fa6eefd27d95f93cbd81649cdb9d3d49337",
+      "source": "",
+      "category": "",
+      "question": "What ist the total estimated amount for Equipment?\nAnswer with just the answer.",
+      "answers": [
+        "250.00"
+      ]
+    },
+    {
+      "id": "4258",
+      "image_sha256": "fd77f44bfb28290d03a9d09b14750786bf991f522e955da6d1345878c7cc40d9",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the company that can approach to create awareness of safety issues?\nAnswer with just the answer.",
+      "answers": [
+        "Astra Zeneca"
+      ]
+    },
+    {
+      "id": "3787",
+      "image_sha256": "352f3c2cd1a0b22a6e41e40bb4755428ad099bc961614cb1a29d450cfb8f0f1b",
+      "source": "",
+      "category": "",
+      "question": "What is the procedure note number?\nAnswer with just the answer.",
+      "answers": [
+        "98-04R4"
+      ]
+    },
+    {
+      "id": "4841",
+      "image_sha256": "b71ff76c2d0596283710ee27d902dd326733482276b326532799ac64c338406a",
+      "source": "",
+      "category": "",
+      "question": "what is the sales in 2013?\nAnswer with just the answer.",
+      "answers": [
+        "93,528"
+      ]
+    },
+    {
+      "id": "2570",
+      "image_sha256": "ac99fdec402cc2a1c9d17db648a3f15b9c2d0a4ddf74af1d5446b0a492321ce8",
+      "source": "",
+      "category": "",
+      "question": "Which is the rent-a-car advertised?\nAnswer with just the answer.",
+      "answers": [
+        "fairway",
+        "Fairway"
+      ]
+    },
+    {
+      "id": "469",
+      "image_sha256": "7d3daceb83c58ba9788b77cac6d253d23a939174e0c48f60afb8b0661cadaa75",
+      "source": "",
+      "category": "",
+      "question": "What is the Exhibit No mentioned in the document?\nAnswer with just the answer.",
+      "answers": [
+        "70"
+      ]
+    },
+    {
+      "id": "3514",
+      "image_sha256": "22f6541dc946ffe2324f2a5e88be1585cc25714549622655cccad1b0b5611bb3",
+      "source": "",
+      "category": "",
+      "question": "What is the amount claimed ?\nAnswer with just the answer.",
+      "answers": [
+        "$166.75",
+        "$ 166.75"
+      ]
+    },
+    {
+      "id": "3301",
+      "image_sha256": "3cdc294916a7cdf1e2a631cfc3ea464e0e2690825e923edfe5951b52eb3d8668",
+      "source": "",
+      "category": "",
+      "question": "What is the Agenda for?\nAnswer with just the answer.",
+      "answers": [
+        "Agenda for Menopausal Health Publication Management Meeting",
+        "MENOPAUSAL HEALTH PUBLICATION MANAGEMENT MEETING"
+      ]
+    },
+    {
+      "id": "1764",
+      "image_sha256": "2cbaacdede79643b24aa68fe473ba30a391914d07248484a0f0c1af17c0c998a",
+      "source": "",
+      "category": "",
+      "question": "Out of total patients how many were males?\nAnswer with just the answer.",
+      "answers": [
+        "561"
+      ]
+    },
+    {
+      "id": "2854",
+      "image_sha256": "838cee4b806f2761686e899158c1f3e73eed3b1180eec905656a52951786ac35",
+      "source": "",
+      "category": "",
+      "question": "What is the page number?\nAnswer with just the answer.",
+      "answers": [
+        "2",
+        "Page 2"
+      ]
+    },
+    {
+      "id": "715",
+      "image_sha256": "d8027408feeb4021527659e95921119eb03a3c2f4156ecf6b0337abe221dd8b6",
+      "source": "",
+      "category": "",
+      "question": "What is the commodity # ?\nAnswer with just the answer.",
+      "answers": [
+        "534962"
+      ]
+    },
+    {
+      "id": "1049",
+      "image_sha256": "0a0ccf683dff40e99e48ab98e66cc61c7767e3632f00360ffd8b5fd076748599",
+      "source": "",
+      "category": "",
+      "question": "What kind of slip is this?\nAnswer with just the answer.",
+      "answers": [
+        "Packing slip",
+        "packing slip"
+      ]
+    },
+    {
+      "id": "2376",
+      "image_sha256": "d1a7f8a65e9b13ea88e67fb940febcd9e41f61587f1e02a9d9ae1c95e8fc6438",
+      "source": "",
+      "category": "",
+      "question": "When did DePaola, D.P. and Alfano, M.C. pubish about Diet and oral health ?\nAnswer with just the answer.",
+      "answers": [
+        "May/June 1977"
+      ]
+    },
+    {
+      "id": "757",
+      "image_sha256": "f3c142d9ef2fcb45f36705844e57aa29752a31635e06b42c4f67528f2d624c4b",
+      "source": "",
+      "category": "",
+      "question": "Who is leading the discussion on 'avenues for research' ?\nAnswer with just the answer.",
+      "answers": [
+        "professor t turner",
+        "Professor T Turner"
+      ]
+    },
+    {
+      "id": "4295",
+      "image_sha256": "6148cf478066963dd7af6c1c0288c5b2cb1307f90a5981a6117b009ccc157781",
+      "source": "",
+      "category": "",
+      "question": "What is the % of H+ recovered from patient Z after administering Arginine-HCl?\nAnswer with just the answer.",
+      "answers": [
+        "53"
+      ]
+    },
+    {
+      "id": "1525",
+      "image_sha256": "67d32f08c4e14a4020f15c422a5de72f9cf0d7a6bdc2ab23bdb4978b51bbcc58",
+      "source": "",
+      "category": "",
+      "question": "What is the amount contributed to Vanderbilt university medical school?\nAnswer with just the answer.",
+      "answers": [
+        "$50.00"
+      ]
+    },
+    {
+      "id": "1366",
+      "image_sha256": "936eb5fe9180b395742c565f1eb6e5f7445ad9f2a3939fd2e849fa3a2c795aa7",
+      "source": "",
+      "category": "",
+      "question": "What was the first company he worked for, before joining Kelco?\nAnswer with just the answer.",
+      "answers": [
+        "National Starch and Chemical Company"
+      ]
+    },
+    {
+      "id": "3196",
+      "image_sha256": "644dec3ebd37e7b238cc5af18f57d5798aa329d1c51820755cdc25b82d8eabc7",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the applicant?\nAnswer with just the answer.",
+      "answers": [
+        "Dr. Ruth Schwartz"
+      ]
+    },
+    {
+      "id": "4587",
+      "image_sha256": "38f1093e92810bd8c87b03c2ef46c1a49d2f76586632bbb9378360502b67e0a4",
+      "source": "",
+      "category": "",
+      "question": "What is the date mentioned in the header of the document?\nAnswer with just the answer.",
+      "answers": [
+        "1/12/04"
+      ]
+    },
+    {
+      "id": "3423",
+      "image_sha256": "44a321f5a246ffe881dc7a0c35e97a4f1810316718087b96f63ed90c7ff95ec3",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the company ?\nAnswer with just the answer.",
+      "answers": [
+        "The Coco Cola Company",
+        "The Coca-Cola Company"
+      ]
+    },
+    {
+      "id": "1448",
+      "image_sha256": "5115f05b8fa91163ef85f92716434abfb5768b808ab2bad63e9370ab3dfb49cd",
+      "source": "",
+      "category": "",
+      "question": "Which is the college?\nAnswer with just the answer.",
+      "answers": [
+        "SCHOOL OF PUBLIC HEALTH",
+        "School of Public Health"
+      ]
+    },
+    {
+      "id": "3955",
+      "image_sha256": "f4a874c9b323e2acbf298d2ce2214d058e851dbed8bc80feb51c5535fcebd62d",
+      "source": "",
+      "category": "",
+      "question": "What is the Telephone Number?\nAnswer with just the answer.",
+      "answers": [
+        "842-5033"
+      ]
+    },
+    {
+      "id": "1301",
+      "image_sha256": "0c745a7547abb33bb3d856a0661cf9887a248bb20832c17007b7386374efd7f2",
+      "source": "",
+      "category": "",
+      "question": "What is the 'last name' of the last participant listed?\nAnswer with just the answer.",
+      "answers": [
+        "Low"
+      ]
+    },
+    {
+      "id": "4148",
+      "image_sha256": "ca698ccde99d04d8abc9ef8d83874f581cac0536a998b8855db769703cb07ac7",
+      "source": "",
+      "category": "",
+      "question": "What does WH stand for?\nAnswer with just the answer.",
+      "answers": [
+        "TX 1400 WHITE",
+        "TX 1400 White"
+      ]
+    },
+    {
+      "id": "776",
+      "image_sha256": "8c614eaa41fdcb0496d279e7583b985b4d5e73d3b225896c0d38a38f0902c802",
+      "source": "",
+      "category": "",
+      "question": "What is the instruction printed on it?\nAnswer with just the answer.",
+      "answers": [
+        "this side of card is for address",
+        "This side of card is for address"
+      ]
+    },
+    {
+      "id": "2007",
+      "image_sha256": "31dd88e1648b52336bc7efd31a4ac87e054cd8a817d8f38d04046b65141cfb9a",
+      "source": "",
+      "category": "",
+      "question": "What is the bulletin name?\nAnswer with just the answer.",
+      "answers": [
+        "Biomedical Perspectives"
+      ]
+    },
+    {
+      "id": "3613",
+      "image_sha256": "7b0e40547844adf9d04c9b6c1973d8e4aaef626e5001ab4789f324504f74debc",
+      "source": "",
+      "category": "",
+      "question": "What is the 'Comments' against 'Journal of American College of Cardiology'?\nAnswer with just the answer.",
+      "answers": [
+        "14 issues/yr, peer-rev.",
+        "14 issues/yr, peer-rev"
+      ]
+    },
+    {
+      "id": "1615",
+      "image_sha256": "a1b7fc44f92fb5a3ec9556829970c190b88018bf8c7df58e41e22f9529a11324",
+      "source": "",
+      "category": "",
+      "question": "Who is the letter addressed to ?\nAnswer with just the answer.",
+      "answers": [
+        "Dr. Harold H. Sandstead"
+      ]
+    },
+    {
+      "id": "3643",
+      "image_sha256": "901d452e25f73b9feaed64cc6d913c654cfa389d83eefd2c193abf15585d6504",
+      "source": "",
+      "category": "",
+      "question": "What was the room charge for 12/1?\nAnswer with just the answer.",
+      "answers": [
+        "8.50",
+        "8 50"
+      ]
+    },
+    {
+      "id": "2380",
+      "image_sha256": "5a37400f14995c231721ba0a140a2c8500a478898ad43d13366f3a6d8b1003b1",
+      "source": "",
+      "category": "",
+      "question": "Who is the ‘National foundation state representative’?\nAnswer with just the answer.",
+      "answers": [
+        "Larry J. Morgan"
+      ]
+    },
+    {
+      "id": "4602",
+      "image_sha256": "cef85f892fe5e694078220988b581b3b058b31002194c43ea1b01e4bd1de5957",
+      "source": "",
+      "category": "",
+      "question": "What percentage of female respondents use sugar with foods other than beverages?\nAnswer with just the answer.",
+      "answers": [
+        "72%",
+        "72"
+      ]
+    },
+    {
+      "id": "869",
+      "image_sha256": "d081084e5ce222d2b59c101b55580e991e598e4c008066e45feb553109db079e",
+      "source": "",
+      "category": "",
+      "question": "Which university's name is mentioned at the top?\nAnswer with just the answer.",
+      "answers": [
+        "THE ROCKEFELLER UNIVERSITY"
+      ]
+    },
+    {
+      "id": "1904",
+      "image_sha256": "aed405f366a47cbdb4c79215fb9c9787e93773848c14afb4caed7f8d991dd65a",
+      "source": "",
+      "category": "",
+      "question": "what is the definition of pending ?\nAnswer with just the answer.",
+      "answers": [
+        "the patent has been filed but not issued"
+      ]
+    },
+    {
+      "id": "4570",
+      "image_sha256": "7cdf71eb32cabde6c8c3d2135a8a501248321b8ca2566797149a82700b73d3f8",
+      "source": "",
+      "category": "",
+      "question": "What is the freebie 'E' in the ABC's of traveling for members?\nAnswer with just the answer.",
+      "answers": [
+        "FREE HEADPHONES",
+        "Free headphones",
+        "HEADPHONES"
+      ]
+    },
+    {
+      "id": "1039",
+      "image_sha256": "564e8fee9c5a8d185223ae05fa372b281dea345fdc60f87ba1adfdaa36c0fce1",
+      "source": "",
+      "category": "",
+      "question": "When was the abstract for march meeting due?\nAnswer with just the answer.",
+      "answers": [
+        "Dec. 1st"
+      ]
+    },
+    {
+      "id": "1658",
+      "image_sha256": "e7d72178edbd407d55b5ebc879478e58046613ad45e32515fe2cf55a293eba10",
+      "source": "",
+      "category": "",
+      "question": "To whom should the application along with the check be sent?\nAnswer with just the answer.",
+      "answers": [
+        "Dr. Leonard M. Schuman"
+      ]
+    },
+    {
+      "id": "3230",
+      "image_sha256": "d30cf8f6bcea9266d89191ad4e74d281f05251ba1e5e0bbe625b71a9dbe4d4b9",
+      "source": "",
+      "category": "",
+      "question": "What is the vendor no.?\nAnswer with just the answer.",
+      "answers": [
+        "70005817"
+      ]
+    },
+    {
+      "id": "4823",
+      "image_sha256": "8579e1f0592f1e8c5788e75bc275b88310059aed41e2776c2be525ae7f8af97e",
+      "source": "",
+      "category": "",
+      "question": "Who is the author of the publication?\nAnswer with just the answer.",
+      "answers": [
+        "alice henderson smith",
+        "Alice Henderson Smith"
+      ]
+    },
+    {
+      "id": "2313",
+      "image_sha256": "341961d40cf676135a0ba336f40cd88d4e4bb9a6daaff0a615f8a826f9e257a9",
+      "source": "",
+      "category": "",
+      "question": "what is the position of Elliot Rapaport, M.D.?\nAnswer with just the answer.",
+      "answers": [
+        "immediate past president",
+        "Immediate Past President"
+      ]
+    },
+    {
+      "id": "379",
+      "image_sha256": "3c53b707e14655093d917956380574e83e92d27a046d3e101cab2011d48a772a",
+      "source": "",
+      "category": "",
+      "question": "Who is Timothy D. Bacon?\nAnswer with just the answer.",
+      "answers": [
+        "President & CEO of PeerView, Inc",
+        "President & CEO of Peerview,  Inc."
+      ]
+    },
+    {
+      "id": "3304",
+      "image_sha256": "3cdc294916a7cdf1e2a631cfc3ea464e0e2690825e923edfe5951b52eb3d8668",
+      "source": "",
+      "category": "",
+      "question": "Who is the Author of Agenda?\nAnswer with just the answer.",
+      "answers": [
+        "PACE",
+        "Pace"
+      ]
+    },
+    {
+      "id": "5054",
+      "image_sha256": "14ec14aacee5d329c74daf2593000bfdefd16b7452cb665cb64248359f447c71",
+      "source": "",
+      "category": "",
+      "question": "What is the title of table 4?\nAnswer with just the answer.",
+      "answers": [
+        "Preplant herbicide effect on yields, Longmont,Colo., 1974"
+      ]
+    },
+    {
+      "id": "5146",
+      "image_sha256": "eba8c8ca7c7eae321b85539cffd06ad2991a29c347ede5746ee0f7e832f0e471",
+      "source": "",
+      "category": "",
+      "question": "Who accompanied Me. Metcalfe when he went on rounds of patient homes?\nAnswer with just the answer.",
+      "answers": [
+        "Ms. Drew Schnellbacher"
+      ]
+    },
+    {
+      "id": "1748",
+      "image_sha256": "5a9562203c1228667aebd0f0ce4dd5c297272d912cbe4892a1d6784af9dc6e41",
+      "source": "",
+      "category": "",
+      "question": "What is the recommended maximum residue limit of captafol on Peanut hulls?\nAnswer with just the answer.",
+      "answers": [
+        "2"
+      ]
+    },
+    {
+      "id": "4743",
+      "image_sha256": "420477ef3bd491a86320a26eb1d9fdd1e324d7893713ee72c7fa417f2818b173",
+      "source": "",
+      "category": "",
+      "question": "What is the lower limit of VLDL Triglyceride during postpartum?\nAnswer with just the answer.",
+      "answers": [
+        "4"
+      ]
+    },
+    {
+      "id": "2543",
+      "image_sha256": "a932828afd2e792820c133fe653c3cfb1db51ad9638c1f39c280f44018cd8e10",
+      "source": "",
+      "category": "",
+      "question": "What is the type of Mural?\nAnswer with just the answer.",
+      "answers": [
+        "Mounted on Wall"
+      ]
+    },
+    {
+      "id": "3173",
+      "image_sha256": "061af3ca89230e48384db3615641f61aea7fa1cb4eb0bb8953d493065b68fba2",
+      "source": "",
+      "category": "",
+      "question": "What is the full form of HLA?\nAnswer with just the answer.",
+      "answers": [
+        "Harold Levinson Associates"
+      ]
+    },
+    {
+      "id": "773",
+      "image_sha256": "2ad100ba1aeddebd1cf78d4343eaef950249dcd4a38965a43bf168b860814e9d",
+      "source": "",
+      "category": "",
+      "question": "What is the full form of TGase?\nAnswer with just the answer.",
+      "answers": [
+        "transglutaminase",
+        "Transglutaminase"
+      ]
+    },
+    {
+      "id": "3721",
+      "image_sha256": "6f17f26d310e60ff9fe69955422731a477c34582ae561f15b6c0082000061ef5",
+      "source": "",
+      "category": "",
+      "question": "Who have been trying to take advantage of the smokers for years?\nAnswer with just the answer.",
+      "answers": [
+        "anti-smokers",
+        "Anti-smokers"
+      ]
+    },
+    {
+      "id": "2218",
+      "image_sha256": "155a6717105e58c56603c69d82732c35b8f3a0f742a383d1524e0c6fe230d65d",
+      "source": "",
+      "category": "",
+      "question": "Which Company's Authorization Request is this?\nAnswer with just the answer.",
+      "answers": [
+        "R.J.Reynolds Tobacco Company"
+      ]
+    },
+    {
+      "id": "2384",
+      "image_sha256": "8c2f6dbf02ad769938711499cb129ee62a1116035d66ecd19e59d4945c13eae9",
+      "source": "",
+      "category": "",
+      "question": "According to the bar graph what percent of people are ' extremely ' likely to use ultamet XL ?\nAnswer with just the answer.",
+      "answers": [
+        "36%",
+        "36"
+      ]
+    },
+    {
+      "id": "2267",
+      "image_sha256": "babc87c31d2c22e73eef5ad2f41212dcee4df34dc512d83cab73f548423d29e3",
+      "source": "",
+      "category": "",
+      "question": "Who is it addressed to?\nAnswer with just the answer.",
+      "answers": [
+        "Mrs. Betty Strauss"
+      ]
+    },
+    {
+      "id": "1744",
+      "image_sha256": "5a9562203c1228667aebd0f0ce4dd5c297272d912cbe4892a1d6784af9dc6e41",
+      "source": "",
+      "category": "",
+      "question": "What is the Annex no.?\nAnswer with just the answer.",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "4995",
+      "image_sha256": "b358013424d2f30d3ea0580c35210b6131d17b48b1071b992b6ac585f8699044",
+      "source": "",
+      "category": "",
+      "question": "Which subject had the highest pulse rate in baseline period?\nAnswer with just the answer.",
+      "answers": [
+        "1"
+      ]
+    },
+    {
+      "id": "5123",
+      "image_sha256": "fa8730636151963f03348b96afaf50e8013ecb56bfd0fce685d87dc95e3d1d2b",
+      "source": "",
+      "category": "",
+      "question": "To which report is this annexed?\nAnswer with just the answer.",
+      "answers": [
+        "Auditors' report",
+        "Auditors' Report",
+        "The Auditors' Report"
+      ]
+    },
+    {
+      "id": "2800",
+      "image_sha256": "c4bb9448ee21952251f51b12516a83fa87f7518aa1b138dad496ce69702f6f90",
+      "source": "",
+      "category": "",
+      "question": "What is the subject of the ‘letter’?\nAnswer with just the answer.",
+      "answers": [
+        "GRATIS TAX REIMBURSEMENT - BSGSF PRODUCT",
+        "GRATIS TAX REIMBURSEMENT-BSGSF PRODUCT"
+      ]
+    },
+    {
+      "id": "3163",
+      "image_sha256": "89c7b0c6efe2bd2b44e4c84d394da836448dd1a85f10144e9bce789d3f6a4fc0",
+      "source": "",
+      "category": "",
+      "question": "When is the Strategic Publication Development Meeting?\nAnswer with just the answer.",
+      "answers": [
+        "October 19, 2000"
+      ]
+    },
+    {
+      "id": "1367",
+      "image_sha256": "5cb728714ae1fa984395871eddfa55d17e979781a2a8d64c61a0905254acc97f",
+      "source": "",
+      "category": "",
+      "question": "what is the 'sales to customers' in 2010?\nAnswer with just the answer.",
+      "answers": [
+        "$ 61,587",
+        "61,587"
+      ]
+    },
+    {
+      "id": "5278",
+      "image_sha256": "d1bd0118c98385cbc52a63516d1a730aac86bde1dfdfb60a3586fc3f4b11b725",
+      "source": "",
+      "category": "",
+      "question": "What is the due date for the full draft of the manuscript?\nAnswer with just the answer.",
+      "answers": [
+        "July 13, 2001",
+        "july 13, 2001",
+        "july 13,2001"
+      ]
+    },
+    {
+      "id": "139",
+      "image_sha256": "83f30d1ca99992bd410d1bd4a0f1cddf3895f13b6b7d933002aa75114dd013a5",
+      "source": "",
+      "category": "",
+      "question": "What is the No. of the population in Johnson county?\nAnswer with just the answer.",
+      "answers": [
+        "34,500"
+      ]
+    },
+    {
+      "id": "417",
+      "image_sha256": "52de89107925ad6a5886729d3f4e4e8a2ce9f7717ff2f3ac8a5ebb02d1e70a13",
+      "source": "",
+      "category": "",
+      "question": "What is the text on the top right corner of the page?\nAnswer with just the answer.",
+      "answers": [
+        "achieving clarity, renewing confidence",
+        "Achieving Clarity, Renewing Confidence"
+      ]
+    },
+    {
+      "id": "2074",
+      "image_sha256": "4e367e674b613726e3cbf5c535358f4d7ac72ee8f23b9af8fce5fbc883ab3e1a",
+      "source": "",
+      "category": "",
+      "question": "How many rows are numbered serially in the table ?\nAnswer with just the answer.",
+      "answers": [
+        "27"
+      ]
+    },
+    {
+      "id": "4037",
+      "image_sha256": "ec5a606d19ee42aedea2afdf7d6fc3606a73cf22ef032456ee932245250e7910",
+      "source": "",
+      "category": "",
+      "question": "what is bill of landing number?\nAnswer with just the answer.",
+      "answers": [
+        "18380101",
+        "18380101 order#81810788"
+      ]
+    },
+    {
+      "id": "4145",
+      "image_sha256": "ca698ccde99d04d8abc9ef8d83874f581cac0536a998b8855db769703cb07ac7",
+      "source": "",
+      "category": "",
+      "question": "Whatis the symbol for 966 blue?\nAnswer with just the answer.",
+      "answers": [
+        "BLUE",
+        "Blue"
+      ]
+    },
+    {
+      "id": "2623",
+      "image_sha256": "7d891739d8d61d68286a6eda9ac0edf0b86dfdc21568d78c57031868816379cf",
+      "source": "",
+      "category": "",
+      "question": "What is the price of the publication?\nAnswer with just the answer.",
+      "answers": [
+        "$28.00",
+        "28.00"
+      ]
+    },
+    {
+      "id": "456",
+      "image_sha256": "dea4cd3e32e3579834789b369062068ad232397e673b7447a148ca4a845066d5",
+      "source": "",
+      "category": "",
+      "question": "What is the starting period?\nAnswer with just the answer.",
+      "answers": [
+        "01/01/2008"
+      ]
+    },
+    {
+      "id": "239",
+      "image_sha256": "69c417af8f3d0dd8658647e5d3593502cf9324266dc7235c5cb1155be9bb28bb",
+      "source": "",
+      "category": "",
+      "question": "Who wrote this Memorandum?\nAnswer with just the answer.",
+      "answers": [
+        "dean's office",
+        "DEAN'S OFFICE"
+      ]
+    },
+    {
+      "id": "5266",
+      "image_sha256": "fbe71651d712c66b453b5c1f18ef3ae56af45b7d8571ace3e58f9de83e3c32dd",
+      "source": "",
+      "category": "",
+      "question": "Which is the world's largest LEED Platinum Certified green hotel under the 'new construction' category?\nAnswer with just the answer.",
+      "answers": [
+        "ITC Grand Chola"
+      ]
+    },
+    {
+      "id": "4365",
+      "image_sha256": "cc9fbe16472595a7186c152cb9bd2e00bae5816ce1ad16bdc5fb552b3ae6a9de",
+      "source": "",
+      "category": "",
+      "question": "How many complaints were received during the financial year ended 31st March 2005?\nAnswer with just the answer.",
+      "answers": [
+        "65"
+      ]
+    },
+    {
+      "id": "2597",
+      "image_sha256": "5cb728714ae1fa984395871eddfa55d17e979781a2a8d64c61a0905254acc97f",
+      "source": "",
+      "category": "",
+      "question": "which year shows a higher 'diluted average shares outstanding' when compared to 2009?\nAnswer with just the answer.",
+      "answers": [
+        "2008"
+      ]
+    },
+    {
+      "id": "365",
+      "image_sha256": "db30f5b54cf81bc63db236e14e91bcb232fda0c49504288366e542ade6cdf0dd",
+      "source": "",
+      "category": "",
+      "question": "what are the dislikes of VSSS?\nAnswer with just the answer.",
+      "answers": [
+        "intensity, thinness, and hard draw."
+      ]
+    },
+    {
+      "id": "1974",
+      "image_sha256": "ea9017a9506caa9dab8494a5944e7ac521028ee46afb3e9b2049d83cc93cc0fc",
+      "source": "",
+      "category": "",
+      "question": "Which was CLAUD T.CARNEY’s high school?\nAnswer with just the answer.",
+      "answers": [
+        "bethany academy",
+        "Bethany academy"
+      ]
+    },
+    {
+      "id": "2894",
+      "image_sha256": "7b83212b6d58f44d899a8bf2faab69a2c488aed32f0411b78eb4b0966c819d5e",
+      "source": "",
+      "category": "",
+      "question": "Which mechanism is used to lift the insert out of the shell?\nAnswer with just the answer.",
+      "answers": [
+        "suction cup mechanism",
+        "Suction cup mechanism"
+      ]
+    },
+    {
+      "id": "1982",
+      "image_sha256": "d1471e64db9e8b29aa29dcd229231aa12dc99d3d8cef4ac7cae0a6fef7ad7670",
+      "source": "",
+      "category": "",
+      "question": "Which meeting is the Mr. Rizzuto referring to?\nAnswer with just the answer.",
+      "answers": [
+        "Food and Nutrition Advisory Council meeting",
+        "Food and nutrition advisory council meeting"
+      ]
+    },
+    {
+      "id": "1103",
+      "image_sha256": "f1204209b7e1d5f77b537a6bcb79608ecb26356b189001194feb7af1c74f2bac",
+      "source": "",
+      "category": "",
+      "question": "What is the area code of the caller?\nAnswer with just the answer.",
+      "answers": [
+        "212"
+      ]
+    },
+    {
+      "id": "1594",
+      "image_sha256": "6c77dbf0a033677dc0d77b9e9e51a6fdf58375646f750de15d662bf94b77adb8",
+      "source": "",
+      "category": "",
+      "question": "What is the Telephone No. ?\nAnswer with just the answer.",
+      "answers": [
+        "741-2483"
+      ]
+    },
+    {
+      "id": "4071",
+      "image_sha256": "c6bfe76cb0c82841249fba687a3eca56062ed67193e3cedae3cd96cd19fa82f5",
+      "source": "",
+      "category": "",
+      "question": "What is the iron intake for Whites in low income group?\nAnswer with just the answer.",
+      "answers": [
+        "9.5"
+      ]
+    },
+    {
+      "id": "35",
+      "image_sha256": "10ae00ef395a661cada58c4020513fabee422ed5418904ffd6a538229bb4b5bd",
+      "source": "",
+      "category": "",
+      "question": "What is the no. of options held by S. H. Khan?\nAnswer with just the answer.",
+      "answers": [
+        "10,000"
+      ]
+    },
+    {
+      "id": "1205",
+      "image_sha256": "e401368978c07f4f7bdbed6853a6553e8d0bb982824cdecf71d25c7087a58c38",
+      "source": "",
+      "category": "",
+      "question": "What does OGL denote?\nAnswer with just the answer.",
+      "answers": [
+        "Open General License"
+      ]
+    },
+    {
+      "id": "5129",
+      "image_sha256": "ac0249e9a9ddc821fef60c9d73aab3732f8b4d317ab9909aa9999c751f147e96",
+      "source": "",
+      "category": "",
+      "question": "What type of accounting statement is it?\nAnswer with just the answer.",
+      "answers": [
+        "BALANCE SHEET",
+        "Balance sheet"
+      ]
+    },
+    {
+      "id": "155",
+      "image_sha256": "098d992173e2d433c9c1f3f558c12283678a945235087f78896f44d19a437863",
+      "source": "",
+      "category": "",
+      "question": "What is the City and state for Point of Delivery?\nAnswer with just the answer.",
+      "answers": [
+        "Hartsville , TN",
+        "Hartsville, TN",
+        "Hartsville , TN 37074"
+      ]
+    },
+    {
+      "id": "4131",
+      "image_sha256": "509a687f7759bbb90567565e6538d84104dcc29548939f2c137f3ad76729900b",
+      "source": "",
+      "category": "",
+      "question": "What is the percentage increase in number of sugar executives  in 1944 compared to 1933?\nAnswer with just the answer.",
+      "answers": [
+        "114%",
+        "114"
+      ]
+    },
+    {
+      "id": "1177",
+      "image_sha256": "c623ae29a6389e483a93068fd1a84835c0e8e56f3e06b6cf5ce284ce90008720",
+      "source": "",
+      "category": "",
+      "question": "What is the number of post operative deaths given in the document?\nAnswer with just the answer.",
+      "answers": [
+        "61"
+      ]
+    },
+    {
+      "id": "1226",
+      "image_sha256": "2358c11b4c4a6358f2b0d5d5f2ae7fe0196aa35ef7defb328a147d510c86d13a",
+      "source": "",
+      "category": "",
+      "question": "What is the date of the Congressional record mentioned?\nAnswer with just the answer.",
+      "answers": [
+        "June 7, 2016"
+      ]
+    },
+    {
+      "id": "4551",
+      "image_sha256": "82792873c84b6bbcf96c9d754a8a422bb442bc596913cf5d1246e87f3dbacda2",
+      "source": "",
+      "category": "",
+      "question": "What was the Sales ($MM) in 1996?\nAnswer with just the answer.",
+      "answers": [
+        "979"
+      ]
+    },
+    {
+      "id": "589",
+      "image_sha256": "70e61b11d2cef3dd8c044e593958526f7e71bb980d0ab91ea879de1329bc8552",
+      "source": "",
+      "category": "",
+      "question": "What is the budget for ‘Review article ’ in the scientific poster presentation?\nAnswer with just the answer.",
+      "answers": [
+        "$20,000"
+      ]
+    },
+    {
+      "id": "3457",
+      "image_sha256": "47039f8bd5dd8fb19e3c634bbf7c70e96585c889e16b9c928a7c8bea36913ce6",
+      "source": "",
+      "category": "",
+      "question": "Who is the chairman of CPC International Inc.?\nAnswer with just the answer.",
+      "answers": [
+        "Howard C. Harder"
+      ]
+    },
+    {
+      "id": "2107",
+      "image_sha256": "b303fe34487485136d4fb2b7a5f88b87f0c49c238afdd85c9fdbb0352f9b3058",
+      "source": "",
+      "category": "",
+      "question": "What is the first point under  'discussion points'?\nAnswer with just the answer.",
+      "answers": [
+        "Can we prove them?"
+      ]
+    },
+    {
+      "id": "989",
+      "image_sha256": "5b4d0b5fafc652f8f4d903127405649e67cff4b2cd31eb9039dc766427041842",
+      "source": "",
+      "category": "",
+      "question": "What is the IRS employer ID no.?\nAnswer with just the answer.",
+      "answers": [
+        "58-0628465"
+      ]
+    },
+    {
+      "id": "232",
+      "image_sha256": "7a7bbb5cc1ad89a7cd952ebd5c7137bd48b3873ad3e88c89f6e113a597a65418",
+      "source": "",
+      "category": "",
+      "question": "What is NNK?\nAnswer with just the answer.",
+      "answers": [
+        "tobacco-specific nitrosamine",
+        "4-(methylnitrosoamino)-1-(3-pyridyl)-1-butanone"
+      ]
+    },
+    {
+      "id": "4671",
+      "image_sha256": "7f2e7fe46f16184504a9e6d7def84f8769f059a2c7fe07d9fb433ab50da05288",
+      "source": "",
+      "category": "",
+      "question": "How much is polyunsaturated (poly) fat in safflower?\nAnswer with just the answer.",
+      "answers": [
+        "78"
+      ]
+    },
+    {
+      "id": "785",
+      "image_sha256": "721c5d979dd16ab2f103bbc3c84607b04ef94beec955a6ffea8383ba28bf166e",
+      "source": "",
+      "category": "",
+      "question": "What is the name of process owner?\nAnswer with just the answer.",
+      "answers": [
+        "jen ebbinghouse",
+        "Jen Ebbinghouse"
+      ]
+    },
+    {
+      "id": "3993",
+      "image_sha256": "048638ec4de144ab7d4404159f14fa8e6356670794494159f7becc27240bd677",
+      "source": "",
+      "category": "",
+      "question": "What is the full form of NSDA\nAnswer with just the answer.",
+      "answers": [
+        "National Soft Drink Association"
+      ]
+    },
+    {
+      "id": "2050",
+      "image_sha256": "dc3fc23b7a9f4e781240c34b7968f91111d957247d23aaf41702dcb35b3a7a66",
+      "source": "",
+      "category": "",
+      "question": "For which conference the criteria for the allowance of travel expenses established?\nAnswer with just the answer.",
+      "answers": [
+        "White House conference on food, nutrition, and health",
+        "White House conference on food, nutrition and health",
+        "White House"
+      ]
+    },
+    {
+      "id": "741",
+      "image_sha256": "9b4ac76fdb3cfe7adfb6e3deeb892f94ba84eff7c3a8299a9522395e2f25d64a",
+      "source": "",
+      "category": "",
+      "question": "What is the PUBLICATION DATE of \"Totelle 2mg Slide Set\" based on table 2?\nAnswer with just the answer.",
+      "answers": [
+        "december 2002",
+        "December 2002"
+      ]
+    },
+    {
+      "id": "3076",
+      "image_sha256": "fc1f754ba1fbae97336b108e54e406363054e77cbae2d47fc77bdb512c2de8bb",
+      "source": "",
+      "category": "",
+      "question": "What % of the respondents said No ?\nAnswer with just the answer.",
+      "answers": [
+        "86"
+      ]
+    },
+    {
+      "id": "435",
+      "image_sha256": "44d0311c88bd9b20b5a95ec7519a4ed9a2fecd9695275bcf3b2f10367cc79fd9",
+      "source": "",
+      "category": "",
+      "question": "Why were 3 rejected?\nAnswer with just the answer.",
+      "answers": [
+        "Protocol violation",
+        "Protocol Violation"
+      ]
+    },
+    {
+      "id": "3394",
+      "image_sha256": "2096525fd72d097a84785b9a31a4e133547df1f5f5f590eabad0575bae85f46c",
+      "source": "",
+      "category": "",
+      "question": "How much is the year-to-date sales given in the form?\nAnswer with just the answer.",
+      "answers": [
+        "$1,675,750.75"
+      ]
+    },
+    {
+      "id": "3082",
+      "image_sha256": "8186951ed8c60e23230a431dec4b2a24c497269875cd976372b9f51f0e015d0e",
+      "source": "",
+      "category": "",
+      "question": "What is the volume and number of the magazine?\nAnswer with just the answer.",
+      "answers": [
+        "volume 4, no. 8",
+        "Volume 4, No. 8"
+      ]
+    },
+    {
+      "id": "4784",
+      "image_sha256": "eb2b94f6682b80e28bd597d41520b97d39150ab7e0512e0923abdaa0798f3d4a",
+      "source": "",
+      "category": "",
+      "question": "What is the title of the document?\nAnswer with just the answer.",
+      "answers": [
+        "pack fixtures in supermarkets",
+        "Pack fixtures in Supermarkets"
+      ]
+    },
+    {
+      "id": "3087",
+      "image_sha256": "8186951ed8c60e23230a431dec4b2a24c497269875cd976372b9f51f0e015d0e",
+      "source": "",
+      "category": "",
+      "question": "What is the cover story?\nAnswer with just the answer.",
+      "answers": [
+        "we can afford a better america",
+        "We can afford a better America"
+      ]
+    },
+    {
+      "id": "1353",
+      "image_sha256": "7c8894ff11294d6b1fe681b4e49477124fac4d98aa237f55fa184d364e7c654d",
+      "source": "",
+      "category": "",
+      "question": "How much is the total income of Swanson Center for Nutrition,Inc. in working 1982 budget?\nAnswer with just the answer.",
+      "answers": [
+        "718.9",
+        "In thousand $"
+      ]
+    },
+    {
+      "id": "2458",
+      "image_sha256": "f88884e263c841ee075082a857b4192180f4c71e7bfc71bcdc37b6893b647fb3",
+      "source": "",
+      "category": "",
+      "question": "who is the grower?\nAnswer with just the answer.",
+      "answers": [
+        "Ronnie Hurd",
+        "ronnie hurd"
+      ]
+    },
+    {
+      "id": "4964",
+      "image_sha256": "5a966a8fd23d45abb7f3d2a8824d4da2f0e976d4a35c98c6044f23b73b4c4d0a",
+      "source": "",
+      "category": "",
+      "question": "What draft is it, preliminary or final?\nAnswer with just the answer.",
+      "answers": [
+        "final",
+        "final draft",
+        "Final",
+        "Final draft"
+      ]
+    },
+    {
+      "id": "1678",
+      "image_sha256": "f6f3ab1d56801cb3dfb07addcc745334bfa59f7b55a7195c65e04e12a374e005",
+      "source": "",
+      "category": "",
+      "question": "What is the full form of ASBC?\nAnswer with just the answer.",
+      "answers": [
+        "american society of biological chemists",
+        "American Society of Biological Chemists"
+      ]
+    },
+    {
+      "id": "1852",
+      "image_sha256": "ee1dd2301721e69b4052ef9783356bc4a2fdefcf4a0ddb615bf5e2e9835805a7",
+      "source": "",
+      "category": "",
+      "question": "who is the Editor?\nAnswer with just the answer.",
+      "answers": [
+        "Barbara Gibson"
+      ]
+    },
+    {
+      "id": "1622",
+      "image_sha256": "ab5b47673b22882c03a5ea35df205824f8c948ef269cf8a2090afe136e71af07",
+      "source": "",
+      "category": "",
+      "question": "What type of receipt is the document ?\nAnswer with just the answer.",
+      "answers": [
+        "CLASSIFIED MATERIAL RECEIPT"
+      ]
+    },
+    {
+      "id": "1278",
+      "image_sha256": "fe9be9af42cc1e1b577e6707958ed32a10b758ca3c3aa78d3c73c9dca045c547",
+      "source": "",
+      "category": "",
+      "question": "What is the name of the gentleman mentioned at the top of the page?\nAnswer with just the answer.",
+      "answers": [
+        "John Cowden"
+      ]
+    },
+    {
+      "id": "4236",
+      "image_sha256": "c1f559368c917ed6ad07100b33f8cc8b5f5a7f14651182c985d13ed44400e465",
+      "source": "",
+      "category": "",
+      "question": "Which is the highest number in the squares?\nAnswer with just the answer.",
+      "answers": [
+        "52"
+      ]
+    },
+    {
+      "id": "2382",
+      "image_sha256": "43d416ff6bb430c9607489379ca4447036f7655ea574d1747381701875afb79a",
+      "source": "",
+      "category": "",
+      "question": "What is the suite number?\nAnswer with just the answer.",
+      "answers": [
+        "500",
+        "Suite 500"
+      ]
+    }
+  ]
+}

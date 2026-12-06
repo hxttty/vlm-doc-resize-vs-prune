@@ -1,0 +1,192 @@
+{
+  "65": {
+    "geoprune_pre_merger_50": {
+      "prediction": "methodist",
+      "original_tokens": 75,
+      "kept_tokens": 38,
+      "kept_ratio": 0.5066666666666667,
+      "model_ttft_ms": 98.69593811035156,
+      "prefill_wall_ms": 98.75105899993741,
+      "vit_ms": 29.669376373291016,
+      "llm_prefill_ms": 67.03929901123047,
+      "generation_wall_ms": 222.29990799996813,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8489.3134765625,
+      "preprocess_ms": 3.977921000000606,
+      "orig_tokens": 75,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22711608199995226
+  },
+  "71": {
+    "geoprune_pre_merger_50": {
+      "prediction": "mobile",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.38777923583984,
+      "prefill_wall_ms": 96.44145599997955,
+      "vit_ms": 26.90662384033203,
+      "llm_prefill_ms": 67.62496185302734,
+      "generation_wall_ms": 160.34688000002006,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 3.703167000026042,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.16492196199999398
+  },
+  "89": {
+    "geoprune_pre_merger_50": {
+      "prediction": "gamboa",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.92822265625,
+      "prefill_wall_ms": 96.98245499998848,
+      "vit_ms": 27.108352661132812,
+      "llm_prefill_ms": 67.88710021972656,
+      "generation_wall_ms": 221.2821549999262,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 3.807010000059563,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22592934799990871
+  },
+  "990": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$- \\frac { 3 } { 1 6 } x = 1 6$$",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.08441925048828,
+      "prefill_wall_ms": 95.14039600003343,
+      "vit_ms": 26.55948829650879,
+      "llm_prefill_ms": 66.71052551269531,
+      "generation_wall_ms": 1391.9749899999942,
+      "generated_tokens": 21,
+      "peak_vram_mib": 8490.220703125,
+      "preprocess_ms": 3.7263570000050095,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3967110379999212
+  },
+  "57": {
+    "geoprune_pre_merger_50": {
+      "prediction": "closing",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 127.6187515258789,
+      "prefill_wall_ms": 127.6732759999959,
+      "vit_ms": 31.480831146240234,
+      "llm_prefill_ms": 93.61920166015625,
+      "generation_wall_ms": 189.60172800007058,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 7.396876000029806,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.19791399100006402
+  },
+  "80": {
+    "geoprune_pre_merger_50": {
+      "prediction": "69",
+      "original_tokens": 77,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5064935064935064,
+      "model_ttft_ms": 99.13407897949219,
+      "prefill_wall_ms": 99.18864299993402,
+      "vit_ms": 29.170623779296875,
+      "llm_prefill_ms": 68.06221008300781,
+      "generation_wall_ms": 227.22597999995742,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8489.595703125,
+      "preprocess_ms": 3.7250650000260066,
+      "orig_tokens": 77,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.23183784599996216
+  },
+  "95": {
+    "geoprune_pre_merger_50": {
+      "prediction": "security",
+      "original_tokens": 80,
+      "kept_tokens": 40,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.63862609863281,
+      "prefill_wall_ms": 99.69649499998923,
+      "vit_ms": 27.672576904296875,
+      "llm_prefill_ms": 69.99244689941406,
+      "generation_wall_ms": 163.2226010000295,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8489.90234375,
+      "preprocess_ms": 4.115773999956218,
+      "orig_tokens": 80,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.16832909899994775
+  },
+  "546": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Eclipse Brand",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1105.01904296875,
+      "prefill_wall_ms": 1105.1174859999264,
+      "vit_ms": 779.2864990234375,
+      "llm_prefill_ms": 322.3879699707031,
+      "generation_wall_ms": 1294.3270129999291,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 87.68046099999083,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.399033652000071
+  },
+  "464": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Norm and Jim Wangard",
+      "original_tokens": 192,
+      "kept_tokens": 96,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 98.61007690429688,
+      "prefill_wall_ms": 98.66706100001466,
+      "vit_ms": 28.880895614624023,
+      "llm_prefill_ms": 67.85228729248047,
+      "generation_wall_ms": 414.23820400007116,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8512.1044921875,
+      "preprocess_ms": 7.002973999988171,
+      "orig_tokens": 192,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.42333696499997586
+  },
+  "352": {
+    "geoprune_pre_merger_50": {
+      "prediction": "canada",
+      "original_tokens": 768,
+      "kept_tokens": 384,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 180.51084899902344,
+      "prefill_wall_ms": 180.58388200006448,
+      "vit_ms": 95.95391845703125,
+      "llm_prefill_ms": 82.2507553100586,
+      "generation_wall_ms": 307.9477200000156,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8627.5888671875,
+      "preprocess_ms": 12.868002999994133,
+      "orig_tokens": 768,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3261004299999968
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "run_id": "clearexit-v2-litmus-01",
+  "seed": 42,
+  "quick_smoke": false,
+  "backend": "sdpa",
+  "code_sha256": "0d3eb485b98e6db33d8c86e58c53b5ea74289199f31c2ac50544ad2c54c36ec4",
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": null,
+  "depth": 24,
+  "taps": [
+    5,
+    11,
+    17
+  ],
+  "vision_feature_layer": null,
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.26.0",
+  "processor": "Qwen3VLProcessor",
+  "sdpa_kernel": "FLASH_ATTENTION",
+  "max_new_tokens": 32,
+  "methods": [
+    {
+      "name": "geoprune_pre_merger_50",
+      "scorer": "geoprune_pre_merger",
+      "stages": [
+        [
+          23,
+          0.5
+        ]
+      ],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    }
+  ],
+  "datasets": {
+    "DocVQA": 100,
+    "OCRBench": 200
+  }
+}

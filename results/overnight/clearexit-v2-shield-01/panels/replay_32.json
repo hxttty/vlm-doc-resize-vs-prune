@@ -1,0 +1,434 @@
+[
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2240",
+    "image_sha256": "0490cce43e0afeeb5c63f6f7fb7cd1fc0f043fd0d6f6dd530098f4560978e072",
+    "image_size": [
+      3340,
+      2192
+    ],
+    "native_qwen4_n": 7072,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.30292585784313725
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "930",
+    "image_sha256": "3dfa7bec1eb5e2ffbe88aa711325716a2cad53ad1e19a7b349fcbf8ac1471040",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.15113357843137254
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "42",
+    "category": "Regular Text Recognition",
+    "dataset_name": "IC13_857",
+    "image_sha256": "2b4386ea991730f5ea9214bc6a0aaf899bbf36884023da5da70efa9ce4c7eb16",
+    "image_size": [
+      183,
+      32
+    ],
+    "native_qwen4_n": 80,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.3287071078431373
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "3971",
+    "image_sha256": "29f36f8c524ea0cd3b526e3758cec0d10313d0de9448a31df4bc4d26baf993f3",
+    "image_size": [
+      1024,
+      683
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1636029411764706
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1854",
+    "image_sha256": "f0367adc348c806de5010d7e548cc7472a8f6f23035d3fc43289b01657be821f",
+    "image_size": [
+      1700,
+      2200
+    ],
+    "native_qwen4_n": 3657,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.484344362745098
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "217",
+    "image_sha256": "a9575ce1d7969908db1ed353401d5e18a73aef64b4a2a0558ddf6ba8950b2a14",
+    "image_size": [
+      850,
+      600
+    ],
+    "native_qwen4_n": 513,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.19336703431372548
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "972",
+    "category": "Handwritten Mathematical Expression Recognition",
+    "dataset_name": "HME100k",
+    "image_sha256": "94f020315b4e2221295c79e8bc1e6984e37cff62e4a90f6fcf430ec1d179fa59",
+    "image_size": [
+      76,
+      46
+    ],
+    "native_qwen4_n": 77,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.19615502450980393
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "163",
+    "image_sha256": "5b529f25520afbeff87d82b904855723329c58993bcac4a462cff90a8339c840",
+    "image_size": [
+      1024,
+      683
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.45364583333333336
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "518",
+    "image_sha256": "cf3e4631f416b33f4ef5a885f2b0f2a37aeab6b38d9f773f2c6adc89c8384fe3",
+    "image_size": [
+      1811,
+      2520
+    ],
+    "native_qwen4_n": 4503,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.16809129901960784
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "1579",
+    "image_sha256": "8d165003b4f9a6987d9b44989fc44cd7ec1b666caff048a4e7f651811434d242",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.13682598039215688
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "86",
+    "category": "Irregular Text Recognition",
+    "dataset_name": "ctw",
+    "image_sha256": "748e78537330e3fcf8edef8947ecb998c0fc1b9e1d56b6c7363f0b5b84bda24a",
+    "image_size": [
+      126,
+      27
+    ],
+    "native_qwen4_n": 72,
+    "native_internvl3_tiles": 6,
+    "block_contrast_density": 0.18799019607843137
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4405",
+    "image_sha256": "e3d78c60c271c42e744966792aca77ec3aece5ddf9fd9266145399b00996a429",
+    "image_size": [
+      768,
+      1024
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.17578125
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4953",
+    "image_sha256": "d74ce734096ea0cc0ade2b830ec21e2c02097cee18a67c25136bf48292defdc1",
+    "image_size": [
+      1786,
+      2287
+    ],
+    "native_qwen4_n": 3976,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.249984681372549
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "601",
+    "image_sha256": "4a0c8f5e7f0c9451836212e294c1b767afaf01caf9359f1b40feadb009fdd74f",
+    "image_size": [
+      858,
+      507
+    ],
+    "native_qwen4_n": 432,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1047640931372549
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "539",
+    "category": "Doc-oriented VQA",
+    "dataset_name": "docVQA",
+    "image_sha256": "924321fc1daddeb13e669b1af64cf0a629539d6de88aa57aa29037a4517dd225",
+    "image_size": [
+      1696,
+      2337
+    ],
+    "native_qwen4_n": 3869,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.08239889705882353
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1017",
+    "image_sha256": "394179b9469e229f5a5d1a0f5640f62ad3dbca118310127a9f0355d1bced139d",
+    "image_size": [
+      1024,
+      654
+    ],
+    "native_qwen4_n": 640,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.5387561274509803
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1642",
+    "image_sha256": "25460162828bd042a933cf376f4c3371fcb70334d5ced4a45d5b0c3256002cca",
+    "image_size": [
+      1929,
+      2238
+    ],
+    "native_qwen4_n": 4200,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.22869178921568628
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "1476",
+    "image_sha256": "ce57af4c36b805c238a1b5ba38749f858ad09b47f19b9178b634e0990ae45346",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.13455882352941176
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "495",
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "ocrVQA",
+    "image_sha256": "d6a3f45d3083a3d4ff80e20f17afd936a47bea647e3a6c5de49cd8b98240299e",
+    "image_size": [
+      394,
+      500
+    ],
+    "native_qwen4_n": 192,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3980392156862745
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "202",
+    "image_sha256": "764a89a666775464865f31710fae0c06a1dbf5bcc53258b8889cc00b53c0d1e8",
+    "image_size": [
+      1024,
+      683
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.16001838235294116
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "370",
+    "image_sha256": "2e991e81c395e488c41df083bd6214e9c6825d8bb3ad015a62fe14b4b5fd9d86",
+    "image_size": [
+      1700,
+      2280
+    ],
+    "native_qwen4_n": 3763,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.12470894607843137
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "479",
+    "image_sha256": "af60a0e10bc20402b485708fe818c799338cfb7a50ea65927276e8d7ab1f9244",
+    "image_size": [
+      307,
+      438
+    ],
+    "native_qwen4_n": 140,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.3584099264705882
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "358",
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "textVQA",
+    "image_sha256": "917aef0143c2291ce4271b3d2755535047503aa4b82880d2f04c716d7709b507",
+    "image_size": [
+      768,
+      1024
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3246170343137255
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "3169",
+    "image_sha256": "e28ef7ede072db8688c3e7252b71c4dfec0203cfcf2b9c3845c87a4ee1ca18d6",
+    "image_size": [
+      1024,
+      683
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.29566482843137254
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "5339",
+    "image_sha256": "8c4db14f1e92a60e79449868eadf8525a466651bd4e9d5d0401dbc5a9ab37213",
+    "image_size": [
+      1814,
+      2310
+    ],
+    "native_qwen4_n": 4104,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.26334252450980394
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "656",
+    "image_sha256": "6f0946c559d7a6001d21d40e5b6d06243f656ead0d2f85ac526e176995385ffb",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.10700061274509803
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "183",
+    "category": "Handwriting Recognition",
+    "dataset_name": "IAM",
+    "image_sha256": "19e0e309f34bcbd5ed439ba9c85ff41846634c56b729687f3d0ed3d77a8890a3",
+    "image_size": [
+      177,
+      50
+    ],
+    "native_qwen4_n": 80,
+    "native_internvl3_tiles": 5,
+    "block_contrast_density": 0.26533394607843136
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "0",
+    "image_sha256": "a72676629538a981e5d209143dbdf1332ad094848cf444a1bf7950952ac8f61a",
+    "image_size": [
+      1024,
+      664
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.3160079656862745
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4425",
+    "image_sha256": "c466ddf4d7406c009c01c9582504b5d068d1e965258c31060735b1b0f877e449",
+    "image_size": [
+      1730,
+      2205
+    ],
+    "native_qwen4_n": 3726,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.18354779411764705
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "507",
+    "image_sha256": "c190c3d5a6cc4f11b6664d94185ba20aaa5f7d56e7b84f9695ee8dcb526ebf2a",
+    "image_size": [
+      310,
+      397
+    ],
+    "native_qwen4_n": 120,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.30932904411764706
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "442",
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "ESTVQA",
+    "image_sha256": "3ae97e0c9a3daa5747d035dae6dc7a62b6b467ecd2d50cb0f417338a576f1190",
+    "image_size": [
+      3000,
+      1686
+    ],
+    "native_qwen4_n": 4982,
+    "native_internvl3_tiles": 9,
+    "block_contrast_density": 0.19482230392156863
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "2934",
+    "image_sha256": "90ee012965acd09e23df5dff072ebdcc9a82d13bb748b499e854a602490ebfb0",
+    "image_size": [
+      768,
+      1024
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3294577205882353
+  }
+]

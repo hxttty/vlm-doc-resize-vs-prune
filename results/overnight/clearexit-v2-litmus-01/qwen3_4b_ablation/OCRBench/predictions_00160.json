@@ -1,0 +1,192 @@
+{
+  "811": {
+    "geoprune_pre_merger_50": {
+      "prediction": "F.O.B. ST. LOUIS, MISSOURI",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 175.39984130859375,
+      "prefill_wall_ms": 175.46602100003383,
+      "vit_ms": 91.80671691894531,
+      "llm_prefill_ms": 81.4551010131836,
+      "generation_wall_ms": 948.8404020000871,
+      "generated_tokens": 12,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 19.59382299992285,
+      "orig_tokens": 744,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.973552257999927
+  },
+  "3": {
+    "geoprune_pre_merger_50": {
+      "prediction": "close",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.79312133789062,
+      "prefill_wall_ms": 99.84948099997837,
+      "vit_ms": 28.298240661621094,
+      "llm_prefill_ms": 69.46611022949219,
+      "generation_wall_ms": 163.8936649999323,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 3.826242999934948,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.16861935999997968
+  },
+  "87": {
+    "geoprune_pre_merger_50": {
+      "prediction": "county",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.82137298583984,
+      "prefill_wall_ms": 99.8820600000272,
+      "vit_ms": 27.99616050720215,
+      "llm_prefill_ms": 69.8326416015625,
+      "generation_wall_ms": 164.13525600000867,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 3.8428369999792267,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.1688823559999264
+  },
+  "958": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$\\angle A B D = 9 0 ^ { \\circ } - 6 0 ^ { \\circ } = 3 0 ^",
+      "original_tokens": 66,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 98.7158432006836,
+      "prefill_wall_ms": 98.7932450000244,
+      "vit_ms": 27.78316879272461,
+      "llm_prefill_ms": 68.95513916015625,
+      "generation_wall_ms": 2026.0681869999644,
+      "generated_tokens": 32,
+      "peak_vram_mib": 8489.6533203125,
+      "preprocess_ms": 4.191401000070982,
+      "orig_tokens": 66,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.031399535999981
+  },
+  "55": {
+    "geoprune_pre_merger_50": {
+      "prediction": "exciting",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.03298950195312,
+      "prefill_wall_ms": 96.0872760000484,
+      "vit_ms": 27.261951446533203,
+      "llm_prefill_ms": 66.92870330810547,
+      "generation_wall_ms": 219.00309700004073,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 3.7196659999381154,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.2235513750000564
+  },
+  "81": {
+    "geoprune_pre_merger_50": {
+      "prediction": "overnite",
+      "original_tokens": 72,
+      "kept_tokens": 36,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.14585876464844,
+      "prefill_wall_ms": 95.1965100000507,
+      "vit_ms": 26.76019287109375,
+      "llm_prefill_ms": 66.56204986572266,
+      "generation_wall_ms": 217.89291900006447,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8488.771484375,
+      "preprocess_ms": 3.6715009999852555,
+      "orig_tokens": 72,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22236926900006893
+  },
+  "519": {
+    "geoprune_pre_merger_50": {
+      "prediction": "300.00",
+      "original_tokens": 3850,
+      "kept_tokens": 1925,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1184.1129150390625,
+      "prefill_wall_ms": 1184.2053390000729,
+      "vit_ms": 835.9547119140625,
+      "llm_prefill_ms": 344.93438720703125,
+      "generation_wall_ms": 1555.9922410000127,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9245.5087890625,
+      "preprocess_ms": 90.46301199998652,
+      "orig_tokens": 3850,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.666191389000005
+  },
+  "462": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Classic British Cars 2016 Calendar",
+      "original_tokens": 192,
+      "kept_tokens": 96,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 97.25299072265625,
+      "prefill_wall_ms": 97.3093530000142,
+      "vit_ms": 28.682239532470703,
+      "llm_prefill_ms": 66.70336151123047,
+      "generation_wall_ms": 651.2037009999858,
+      "generated_tokens": 9,
+      "peak_vram_mib": 8512.10498046875,
+      "preprocess_ms": 6.862957000066672,
+      "orig_tokens": 192,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.660520695999935
+  },
+  "388": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1895",
+      "original_tokens": 672,
+      "kept_tokens": 336,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 149.0055389404297,
+      "prefill_wall_ms": 149.0688600000567,
+      "vit_ms": 77.50758361816406,
+      "llm_prefill_ms": 69.4620132446289,
+      "generation_wall_ms": 393.64967100004833,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8608.3408203125,
+      "preprocess_ms": 16.16991399998824,
+      "orig_tokens": 672,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.41495894399997724
+  },
+  "182": {
+    "geoprune_pre_merger_50": {
+      "prediction": "news",
+      "original_tokens": 80,
+      "kept_tokens": 40,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.91426849365234,
+      "prefill_wall_ms": 93.96736000007877,
+      "vit_ms": 26.631168365478516,
+      "llm_prefill_ms": 65.42540740966797,
+      "generation_wall_ms": 154.94212800001606,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8489.90234375,
+      "preprocess_ms": 3.9930389999653926,
+      "orig_tokens": 80,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.15980300499995792
+  }
+}

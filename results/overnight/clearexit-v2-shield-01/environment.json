@@ -1,0 +1,29 @@
+{
+  "run_id": "clearexit-v2-shield-01",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.26.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "dtype": "bfloat16",
+  "cpu_threads": 4,
+  "cpu_interop_threads": 4,
+  "sdpa_backend": "FLASH_ATTENTION",
+  "decode_limit": 32,
+  "model_revisions": {
+    "Qwen/Qwen3-VL-4B-Instruct": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "OpenGVLab/InternVL3-8B-hf": "259a3b64a14623c0ec91a045cb43f7c5af5fa6af",
+    "Qwen/Qwen3-VL-8B-Instruct": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+  },
+  "processor_revisions": {
+    "Qwen/Qwen3-VL-4B-Instruct": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "OpenGVLab/InternVL3-8B-hf": "259a3b64a14623c0ec91a045cb43f7c5af5fa6af",
+    "Qwen/Qwen3-VL-8B-Instruct": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b"
+  },
+  "seed": 42,
+  "git_commit": "1e9f01d0ed6450540e303c618a686836ee6b6151",
+  "git_commit_source": "source snapshot",
+  "source_snapshot_commit": "1e9f01d0ed6450540e303c618a686836ee6b6151",
+  "code_sha256": "0d2a500bb92e4a6884cdb306309fabb5758010cc42912345746db68965bbcea1",
+  "vendor_commit": "8d347eb1bdec92c5991057e75d424ecc1ecfe53e",
+  "vendor_code_sha256": "a21c715ae82e9c1e6c8ce352cde0412ac13c8db8f9d9af06e85ae148f9af0daa"
+}

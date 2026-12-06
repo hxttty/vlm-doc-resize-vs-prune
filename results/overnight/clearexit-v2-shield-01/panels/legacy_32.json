@@ -1,0 +1,466 @@
+[
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1088",
+    "image_sha256": "8d9416883691686c23aa918c7957fe202f8a44da6bae1e5d550e4eca4dac811e",
+    "image_size": [
+      1374,
+      993
+    ],
+    "native_qwen4_n": 1333,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.5925551470588235,
+    "legacy_prompt_digest": "6632b231fb1f1bf83960e98690fd4530fc66903bb233393c2fb26846397e9569"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "1767",
+    "image_sha256": "3afc45dd97caac12942f9376d9eecd122747f5c356e34bceb6b49d14e85f3578",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1626531862745098,
+    "legacy_prompt_digest": "fd0a750b1ce986ea8251ea601e7fe8166a19fa585176bc64c99819121dedce6f"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "913",
+    "category": "Handwritten Mathematical Expression Recognition",
+    "dataset_name": "HME100k",
+    "image_sha256": "05cd2fa896682c84ad31b18fc87d5adc3db33463f6be5124de11afaf290d5ad1",
+    "image_size": [
+      643,
+      121
+    ],
+    "native_qwen4_n": 80,
+    "native_internvl3_tiles": 6,
+    "block_contrast_density": 0.3388480392156863,
+    "legacy_prompt_digest": "3acd9b78e51ef74eb3680e973e6ce722cb1172686e366f75ce40dc370e989fd8"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1383",
+    "image_sha256": "dcdf831fd6914dd3682a282cef22edb6fb185ddc91936f9fb6381e4247332588",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.25035232843137256,
+    "legacy_prompt_digest": "b0db99e9d207f52bc19ae1902430c0646e83be4de095bcc666a4905683e3bd60"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2949",
+    "image_sha256": "1f750b269e86143742a734af44281634eba9514c55078dcb10dde35b0a2feeb3",
+    "image_size": [
+      2300,
+      1882
+    ],
+    "native_qwen4_n": 4248,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3154718137254902,
+    "legacy_prompt_digest": "3f1361d140343e8e7d77cb1a91ab39b150383c4eca5298ca2207e93725386efc"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "417",
+    "image_sha256": "fa3bd47d50f0c805a465fc9c063a3fdd1d226b92e71823c91fc135bd70a8fc73",
+    "image_size": [
+      850,
+      600
+    ],
+    "native_qwen4_n": 513,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1139093137254902,
+    "legacy_prompt_digest": "1f25366ab332793fd4b839d347e162e1b524c5738ea325c664da574fc4a83f5f"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "890",
+    "category": "Key Information Extraction",
+    "dataset_name": "POIE",
+    "image_sha256": "843fe3d59f55e306be55db3e6fcc55e6a9da70f71dcab90d6dcf9ede81de4586",
+    "image_size": [
+      373,
+      281
+    ],
+    "native_qwen4_n": 108,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3936427696078431,
+    "legacy_prompt_digest": "2bc4c488cc597b12ae28aab1673df196e2dc2a415a87e4e8e0d285ba955d5739"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1881",
+    "image_sha256": "84515910b3a5f07ce27054dede7bc62250f1c775847309a8f9222441fde5c9d6",
+    "image_size": [
+      1024,
+      681
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.35675551470588235,
+    "legacy_prompt_digest": "5c6511f4a81b6734d706c4195d00464ab8f69b5fbf3fe8ed2f326fdd594b2bf0"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2287",
+    "image_sha256": "bb716aa5eb533c2c75ee0df47a80dffb8c0abab37bc6bc395f15f55e0fd0bb8b",
+    "image_size": [
+      1849,
+      836
+    ],
+    "native_qwen4_n": 1508,
+    "native_internvl3_tiles": 9,
+    "block_contrast_density": 0.18074448529411766,
+    "legacy_prompt_digest": "8bd8553c1e095b95ecc682d966d8048d2c04d66bd0a15a9db6206c8034ec6406"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "2159",
+    "image_sha256": "31f74022ece7621d1519ba1a1009abfb4f239987df7fccde13a0e8273374754a",
+    "image_size": [
+      800,
+      986
+    ],
+    "native_qwen4_n": 775,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.18579963235294117,
+    "legacy_prompt_digest": "77af252a872888679fbb3f38ce5af45dd5579d95a0d34b9d1a39059a2d8cb129"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "759",
+    "category": "Key Information Extraction",
+    "dataset_name": "SROIE",
+    "image_sha256": "13800b916977c8a6b2b45e6276b272aa342bef0b8080c53f0197cfa077f92e56",
+    "image_size": [
+      447,
+      1127
+    ],
+    "native_qwen4_n": 490,
+    "native_internvl3_tiles": 11,
+    "block_contrast_density": 0.21043198529411763,
+    "legacy_prompt_digest": "2a7f6c3562ca936f0955bc537e2b2025f12b05417dfd8746c56e4df149391223"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4901",
+    "image_sha256": "bf8def6c88e0492ab6eec803ed034ae04a6b9ec51797e300b44b31bc7b2c574b",
+    "image_size": [
+      1024,
+      768
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.21490502450980392,
+    "legacy_prompt_digest": "6ad3686ee0643cf2d938bc7ec91373fa6d7a7b3f6f80171e2e9a382bcd6a0ee5"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1778",
+    "image_sha256": "e747801b48a8cafc2ab0ed0959bd09f9300146105296efe45e112c99d0e73b6a",
+    "image_size": [
+      5313,
+      7150
+    ],
+    "native_qwen4_n": 16280,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.15701593137254902,
+    "legacy_prompt_digest": "ff7d2826631be6ce46e527a16e18e0939f7738778cbd0d711dfa24f01e87d5d7"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "2257",
+    "image_sha256": "5f30c55225e9a66556e1b22cf0a844396b5af3aa176a265cc46f7f5a4f871859",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.13973651960784314,
+    "legacy_prompt_digest": "a5fd35734756ee4eadb26cf32d2dd7418da3163d06e3697acd8047523a59431e"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "828",
+    "category": "Key Information Extraction",
+    "dataset_name": "FUNSD",
+    "image_sha256": "c4f0047497cc423fb43ebd0d63b39c1c623e6fadcc2c0e457c86d34ca7d9c557",
+    "image_size": [
+      754,
+      1000
+    ],
+    "native_qwen4_n": 744,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.25971200980392156,
+    "legacy_prompt_digest": "c602e4b0ee193830140ed8b3a6e75832b46613c71212ea1cc98f61258f633452"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1524",
+    "image_sha256": "de69040e7d53d717e564fd4e6c7ff920728c6af6273245f2004e6e054e9e9623",
+    "image_size": [
+      768,
+      768
+    ],
+    "native_qwen4_n": 576,
+    "native_internvl3_tiles": 5,
+    "block_contrast_density": 0.2978400735294118,
+    "legacy_prompt_digest": "28a7457c7ab9b41a5f8409a563b90c84a5a2861af1439f0491ea6fdec1378cc5"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2874",
+    "image_sha256": "4bd8e41aaf65ed7661950539d5720e9014f866ef8f6a1848901fb0e43950cb5f",
+    "image_size": [
+      2285,
+      1786
+    ],
+    "native_qwen4_n": 3976,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.23440563725490196,
+    "legacy_prompt_digest": "09e40a1f5cc918963b6cf26fcab47d9accd8244b73484fa700dedc6f9c263ec2"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "1223",
+    "image_sha256": "c2da2c42405d75f84cd42381177a8354d00ca90d9ffe8f7ff7ee40335581d30b",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.12306985294117648,
+    "legacy_prompt_digest": "b6402f803ef96d75d12006b3a2470b97f83f6b75682f854dcbd9860501bc6f53"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "517",
+    "category": "Doc-oriented VQA",
+    "dataset_name": "docVQA",
+    "image_sha256": "78ed8c9e34ed2c6d4a134353245ffb607db6cf7bf8b0d02eb9d97a33e98e49bb",
+    "image_size": [
+      1536,
+      2015
+    ],
+    "native_qwen4_n": 3024,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.21361825980392157,
+    "legacy_prompt_digest": "5d5cedc8bb92ea40499ae14bf8c38ed0b1b45a23bcb4f48b91f8e0327487fb46"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4654",
+    "image_sha256": "a5cfd6e5a3875ec1a1f0f2824751f1bed17b1ef9940f3ef0075bfb5a429652d0",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.14689031862745097,
+    "legacy_prompt_digest": "a60003a0b717fec5ebf10b7d38fd66ba8fb2e8d80bbfab3847996f3e26e989ec"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1740",
+    "image_sha256": "49fe93aee662e0f1ccaef1829b92b82f51f995511d39ee0deac5cb65f379f6e6",
+    "image_size": [
+      1768,
+      2262
+    ],
+    "native_qwen4_n": 3905,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.2387408088235294,
+    "legacy_prompt_digest": "bfd2f0b9cb04b19fdaa542a0542e154f6f291a4509681d9ecff7c90e7e977e37"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "1065",
+    "image_sha256": "5bc5a3d93d4a24f8ac8158706f71449ba99dc80513b81f320d220b29ddfaa187",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.27688419117647056,
+    "legacy_prompt_digest": "52e2b1097d1dc62b50e91b534b3cd25daf6dd756a44798444793c50f684d92fc"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "459",
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "ocrVQA",
+    "image_sha256": "40ea8aa4911cf1a88b5d1c4f24ce5595d2eb60f9d0da6a1faefaf6b898e85336",
+    "image_size": [
+      386,
+      500
+    ],
+    "native_qwen4_n": 192,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3356311274509804,
+    "legacy_prompt_digest": "e86b99a9e6c4d2e64514daac43168c5b60847f774bd07684e9a4aa5d997dd9c1"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "960",
+    "image_sha256": "33c0e08b097f3cce7158d06dd5db45c773a5ebc455362fedbbe746ea20012abc",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.3631433823529412,
+    "legacy_prompt_digest": "61cfaa1909589e4c702fc97351ef031c5745788fecf2be82084e75bd1912bfe5"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3510",
+    "image_sha256": "2e2221d9a1731f9eb6926dd5779ce72d830fcfb11e9ef5c88e8970a7664428b1",
+    "image_size": [
+      1717,
+      2213
+    ],
+    "native_qwen4_n": 3726,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.25926776960784315,
+    "legacy_prompt_digest": "5eaaa00d1b8ffa5f4a9531c41ae559ea4ef8a1f71f7db5abcd34c84c13cf5007"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "1748",
+    "image_sha256": "1d4964a6095fd5aceb5df11762411fe53cccff3be4e419e4bf09d4cf52a6cb4e",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1889705882352941,
+    "legacy_prompt_digest": "e2c7feb9d75fbba49f7cf92d590925f77ac015efbc82fcb85d7b8ffdff522b10"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "389",
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "textVQA",
+    "image_sha256": "7f3bc440398a8f5ee115fd5af64ded9e98217ddaa5cd792120a6d17219c14f9c",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.18972120098039216,
+    "legacy_prompt_digest": "4526dba2a518ac7836454d2fc9eccc1151121c6224b5be195fb5d22518a75ccd"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "431",
+    "image_sha256": "916eb03ce03170919bed64c6cafc3a1f196bd27eeaab8c62b0926ab824b8783b",
+    "image_size": [
+      1024,
+      683
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.29007352941176473,
+    "legacy_prompt_digest": "945f95bcc48fd1aab75ef430b2eca21ee53eb35b6d71df913a2c31f030ba1fe6"
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "5133",
+    "image_sha256": "ac0249e9a9ddc821fef60c9d73aab3732f8b4d317ab9909aa9999c751f147e96",
+    "image_size": [
+      1811,
+      2497
+    ],
+    "native_qwen4_n": 4446,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.12902879901960784,
+    "legacy_prompt_digest": "17068de1fe87a653bf8bded2bf513ddb7d81249b62e805c27713ef55e275380a"
+  },
+  {
+    "source": "ChartQA",
+    "dataset": "ChartQA",
+    "id": "534",
+    "image_sha256": "5c12153080dc7b8e8769a29a4ee2ae9a921407eb5d0a7a9bc2b43506843ec750",
+    "image_size": [
+      858,
+      507
+    ],
+    "native_qwen4_n": 432,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1782015931372549,
+    "legacy_prompt_digest": "a0d113f228ec9ac8dc85b920e7e52782a2cff7e09a7dfdfbb5de9a6a164ee550"
+  },
+  {
+    "source": "OCRBench",
+    "dataset": "OCRBench",
+    "id": "163",
+    "category": "Handwriting Recognition",
+    "dataset_name": "IAM",
+    "image_sha256": "b332aea4631e93c7d562b6e9f3e7c2f5e7fbc8252e0ee21818cdab5529aa585a",
+    "image_size": [
+      225,
+      50
+    ],
+    "native_qwen4_n": 68,
+    "native_internvl3_tiles": 5,
+    "block_contrast_density": 0.41894914215686274,
+    "legacy_prompt_digest": "a9cba634bbd5da18476008e4c5fe13dad2527d3823dde4e5451e9df8811dfe39"
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "376",
+    "image_sha256": "b80fef5ebbcbb46ce113f3169c7c564ba6137802442a221a5c9d36df97790f5e",
+    "image_size": [
+      768,
+      1024
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3701746323529412,
+    "legacy_prompt_digest": "e6af7ed78c6353af9e7c2818ea2bee887533da60bb1eeb3d73e9c4ced1922745"
+  }
+]

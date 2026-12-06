@@ -1,0 +1,834 @@
+[
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1567",
+    "image_sha256": "274058d09f600474e9953df9024c6f057951ecb95c5f84f3a4d259c8247b28e5",
+    "image_size": [
+      1691,
+      2196
+    ],
+    "native_qwen4_n": 3657,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.05968137254901961
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1383",
+    "image_sha256": "81109b49daaf4fdd8a1411033b4c305792da00b2214ac324d9c66d7a54b73826",
+    "image_size": [
+      800,
+      716
+    ],
+    "native_qwen4_n": 550,
+    "native_internvl3_tiles": 5,
+    "block_contrast_density": 0.18681066176470587
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "146",
+    "image_sha256": "67f06f00ab62ab6f8947f0826374918bd115edf6bdb6683397b1322b35607cb2",
+    "image_size": [
+      1024,
+      615
+    ],
+    "native_qwen4_n": 608,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.42207414215686273
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "601",
+    "image_sha256": "80e1ce2a7c09976d06d8fbf487f335b15ba15e874263005cf90d17fd1d349e09",
+    "image_size": [
+      1700,
+      2236
+    ],
+    "native_qwen4_n": 3710,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.10211397058823529
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1665",
+    "image_sha256": "209ac44dabc86c06fecac3f9d1f2642f69b2d9a6aa5313ab59af15fe621fc82b",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.13511029411764705
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "296",
+    "image_sha256": "bafbbcd81fe58e5af2d72351d2f9a057c8c202d0eabe71b5a7227047c5a5f718",
+    "image_size": [
+      1024,
+      768
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.20087316176470588
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4777",
+    "image_sha256": "b92bcf22322925c586662e1e3405a6c44dc1589b59215e660ddd03a6eae7d065",
+    "image_size": [
+      1796,
+      2291
+    ],
+    "native_qwen4_n": 4032,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.32340686274509806
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "320",
+    "image_sha256": "8cb474548a59d63db851a2d89cd009d577885991b53e0d92c2eef3580a1321cc",
+    "image_size": [
+      636,
+      312
+    ],
+    "native_qwen4_n": 200,
+    "native_internvl3_tiles": 3,
+    "block_contrast_density": 0.2840533088235294
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1534",
+    "image_sha256": "a4e0925e1672ac37c413c8683e68ac6b7604cd525c818ab244aebc71104044e3",
+    "image_size": [
+      788,
+      1024
+    ],
+    "native_qwen4_n": 800,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3011795343137255
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4177",
+    "image_sha256": "519d65ae6bd3b83a0b4d5c3414a3c972ec0dfdf72b4fa29f62f5adcfe5ad2c9e",
+    "image_size": [
+      1774,
+      2274
+    ],
+    "native_qwen4_n": 3905,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.21519607843137256
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "933",
+    "image_sha256": "50d132928dc8e1dbf1555d29b181de074319b44376692c0a2b544ea70ad74a81",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.3080116421568627
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "117",
+    "image_sha256": "1503cadd461f88d1f7b2957fc7c9369ac7b25e580a270d43112483c4bed98c16",
+    "image_size": [
+      1024,
+      768
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.37536764705882353
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3550",
+    "image_sha256": "cc268d303b652d28e547ebbe6ca088f3b593cbbfedb0c3a17cce1375e04559a0",
+    "image_size": [
+      1788,
+      2267
+    ],
+    "native_qwen4_n": 3976,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.25372242647058824
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1786",
+    "image_sha256": "dd039ab8487e85210e7b283c130fb2d5d67b9c683b6a5f2aa1cec7fc61e54597",
+    "image_size": [
+      800,
+      1016
+    ],
+    "native_qwen4_n": 800,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.15358455882352942
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "3036",
+    "image_sha256": "5bc436c51cac238025263324e38283018673f17d08cf4929a71163d2ca75a00c",
+    "image_size": [
+      1021,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.42045036764705884
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2714",
+    "image_sha256": "7619dad84256211cd51c01a51f0c7986af20ad2e21c27442d047b0a404d347e2",
+    "image_size": [
+      1773,
+      2272
+    ],
+    "native_qwen4_n": 3905,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.24964767156862744
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1231",
+    "image_sha256": "3edc555c59851148416d2695493b79b6e3fb938c019515fbf0998a4aa6a20851",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2808517156862745
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "589",
+    "image_sha256": "4a74d2d0aa8ed2dcf1e5c66ddcb17d4d971e59a5d7f961807ae686d679e89aac",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.44629289215686274
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "896",
+    "image_sha256": "9d9e8287214c40227b0ab66ac9adc7cec9cbfe15815e0e01df9b60742d6dc8be",
+    "image_size": [
+      1666,
+      2149
+    ],
+    "native_qwen4_n": 3484,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.1552236519607843
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1317",
+    "image_sha256": "1edd44ee3e213a7ed33fe039c5dbd91392a8bf524e7c5e6a6dcdb96b3446ff8b",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2199142156862745
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4918",
+    "image_sha256": "15cf35ac0b480cd3744dd228d0f94abb2df60d1d542bdf718e49b747345dfa4f",
+    "image_size": [
+      1024,
+      732
+    ],
+    "native_qwen4_n": 736,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.36587009803921566
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2524",
+    "image_sha256": "f2961acf52836f0f1f38cacb77640ed005b8912a579cc89de28d783fcb680d41",
+    "image_size": [
+      1788,
+      2275
+    ],
+    "native_qwen4_n": 3976,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.22386642156862746
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "69",
+    "image_sha256": "8e6b6b6ee17a7534350ba4e5d243628f0513542f5976e090e6e42497d4976981",
+    "image_size": [
+      850,
+      600
+    ],
+    "native_qwen4_n": 513,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.18848039215686274
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "348",
+    "image_sha256": "928cc774834a9ae5c0c40614cbaab1578db711c13bc293d034e686890ab2405f",
+    "image_size": [
+      1024,
+      683
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.19915747549019608
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "607",
+    "image_sha256": "0334dd6f66c606c81a7bb8540438bb6d769a62027740e535d34c7ffd61e19382",
+    "image_size": [
+      1695,
+      2195
+    ],
+    "native_qwen4_n": 3657,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.2510876225490196
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "884",
+    "image_sha256": "035da6039fdf899fac5187c49af9396cfb2d1fd72b55f6669588acddeb3b085c",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.20998774509803922
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1075",
+    "image_sha256": "f95ae668615e05b456ad660623eb23c594bc962d7a948c5461ccc2536f0cf961",
+    "image_size": [
+      1024,
+      684
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.3255208333333333
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3364",
+    "image_sha256": "5e29d7f2e590ef19af59c5139d47c8d680bf77eb9ca1dd80d988c765f49ab934",
+    "image_size": [
+      502,
+      704
+    ],
+    "native_qwen4_n": 352,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.15317095588235294
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "937",
+    "image_sha256": "dfece84a9fedca4fd1ad722dc4a6f8fa1f1abea6ef196ab81d00f1c0818a1699",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.19655330882352942
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1290",
+    "image_sha256": "f45f3fe2bc0069dcc789f31a9872d98961e0b3d473b38898d7fb32cd9328751c",
+    "image_size": [
+      768,
+      1024
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.42604166666666665
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1687",
+    "image_sha256": "0ff25b1452ee7a09d1de0b39b403b8ca0eaa4ffaefa235caf5329b4f57393eab",
+    "image_size": [
+      1653,
+      2339
+    ],
+    "native_qwen4_n": 3796,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2704963235294118
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1836",
+    "image_sha256": "700be18d370b5a5734942d49e7cb44424b05c3200e5120f79fb6dfcd27a23fe8",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1438265931372549
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "1106",
+    "image_sha256": "5e0106c03c9bb6962884aef3a27a5331803a5d50c2032cbd214f5fc80507b002",
+    "image_size": [
+      1024,
+      681
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.4575061274509804
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1116",
+    "image_sha256": "7dddcc670493cc10bac9399f1f0632641b870e221e6ed2c85ec9f9eb97e5f139",
+    "image_size": [
+      761,
+      1442
+    ],
+    "native_qwen4_n": 1080,
+    "native_internvl3_tiles": 9,
+    "block_contrast_density": 0.3508731617647059
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1817",
+    "image_sha256": "c9b13242ce89f24da43cd09a7dc9290d019b3943f06f8aab8233e55153d37f62",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.22005208333333334
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4815",
+    "image_sha256": "07956ab46a8886fdc2049e8b285981948f4b1537648bc9226071176bcfc6832d",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.25857843137254904
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4228",
+    "image_sha256": "3200cc64097dfa2959373a3b41f9ddcdeb48541bbbd73e03d9478a42599781d8",
+    "image_size": [
+      1692,
+      2245
+    ],
+    "native_qwen4_n": 3710,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.20006127450980393
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1353",
+    "image_sha256": "407190af51d6fd9945e08534870d7666ee24e306b660449b1567cbcfdc23d45c",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2712469362745098
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "251",
+    "image_sha256": "43c9a728fb9e480cea7d292299558d344d8cd2fffaebab302d0807ebf1c790f3",
+    "image_size": [
+      1024,
+      680
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2362438725490196
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "5090",
+    "image_sha256": "981b201a90d4ca49cfa142c365374b89734f1cb2b90cb4df520534b1a5e4eab3",
+    "image_size": [
+      1792,
+      2296
+    ],
+    "native_qwen4_n": 4032,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.25019914215686273
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "759",
+    "image_sha256": "c455558f7ff88f4939677466b02a0c01e24190f0e5bc11e97c24855aa3e7dd23",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.27588848039215685
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4293",
+    "image_sha256": "3e2d77439ee49922948af1792cdb98f48b98096c24d17c000a6faa101b6279b7",
+    "image_size": [
+      1024,
+      768
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3024969362745098
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1279",
+    "image_sha256": "62fed85b06914b881d3fb6e0ac89e36ce96d24965720ffb41cf33967b7d722d0",
+    "image_size": [
+      1700,
+      2200
+    ],
+    "native_qwen4_n": 3657,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.19817708333333334
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1859",
+    "image_sha256": "e5a019b84502a41d832b1886bca0f45a86290e805765b0f7bc52ea915a165c08",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.20678615196078431
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "71",
+    "image_sha256": "b2a61349d8a662c11b8c7a42ad635edeab6391010c1054a4c199452772e31ad7",
+    "image_size": [
+      1024,
+      768
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.23190870098039215
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3823",
+    "image_sha256": "ec60b74cb4d12b0ba0cb92b3d9ab609e2e5116e30b19c9a23c8c545dee89e67f",
+    "image_size": [
+      1680,
+      2348
+    ],
+    "native_qwen4_n": 3796,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.36196384803921566
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "838",
+    "image_sha256": "ae946ea5e193402fe619bb098307117f8a71f970062d9ddd088d3fe1da1b5726",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.26780024509803924
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4150",
+    "image_sha256": "72e2cce7e39e2123df8ed0d08d79e3771a9e41b987c772b6fa29f48eafe447bc",
+    "image_size": [
+      1024,
+      681
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2485906862745098
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2815",
+    "image_sha256": "22af85b6fa384b6306a86ad0865616dba52a68b6bbb2e6f13c5264d779f1a924",
+    "image_size": [
+      1692,
+      2245
+    ],
+    "native_qwen4_n": 3710,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.19457720588235294
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "684",
+    "image_sha256": "b0dc8e8595ca49d221d2b3131295bc8a2e1a984d6ed7341c8bb396d74a5fff5c",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.11534926470588236
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "61",
+    "image_sha256": "d3e16c629117d16e4e545b66caad508c324bab056be8ab166b4085ec19b35e1e",
+    "image_size": [
+      768,
+      1024
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3965839460784314
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "5264",
+    "image_sha256": "5649e2625365851649f533a299ee52e95bbc65404caac96e6dc90cf30293856c",
+    "image_size": [
+      1745,
+      2231
+    ],
+    "native_qwen4_n": 3850,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.27907475490196076
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "1079",
+    "image_sha256": "c31b6596742e3664da5293378673359da8d19e4fd17fbab84f464f949b3e0fbd",
+    "image_size": [
+      800,
+      557
+    ],
+    "native_qwen4_n": 425,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.11968443627450981
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "3557",
+    "image_sha256": "f33cd07ec9b739a8830f33f102c9a0b39303751446e7ffcb55cd546a1a0627d1",
+    "image_size": [
+      663,
+      1024
+    ],
+    "native_qwen4_n": 672,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.40523897058823527
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1731",
+    "image_sha256": "595e381437a7ce3cf1a7cf373c629df90cd3bbc25774763c665407e312490a5c",
+    "image_size": [
+      1256,
+      1034
+    ],
+    "native_qwen4_n": 1248,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3128829656862745
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "122",
+    "image_sha256": "deeafa81472b59c5092e6562b5a2bafa70ba3252997f4e4a584fb2337aaa3bc1",
+    "image_size": [
+      850,
+      600
+    ],
+    "native_qwen4_n": 513,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.1685968137254902
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "3502",
+    "image_sha256": "9beef088d4a412848f362cdfad9850606b4528dffea4cddd0e71dfcb30b5dd8e",
+    "image_size": [
+      1024,
+      768
+    ],
+    "native_qwen4_n": 768,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.4982077205882353
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4030",
+    "image_sha256": "794f28ee1fe27c8706df3bb960ac96d4cb05cc6e5865a25b920b925fd6ae68af",
+    "image_size": [
+      1784,
+      2284
+    ],
+    "native_qwen4_n": 3976,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.29908088235294117
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "253",
+    "image_sha256": "e57247030ea3b61cd517eee65047838232a9126bf69bf62e5fda5f0fac2b38ad",
+    "image_size": [
+      858,
+      507
+    ],
+    "native_qwen4_n": 432,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.08877144607843138
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "4673",
+    "image_sha256": "fd9e69ca34c4a09279f42c47ee29117f0195c88f848c92736594c55229c4809c",
+    "image_size": [
+      1024,
+      1024
+    ],
+    "native_qwen4_n": 1024,
+    "native_internvl3_tiles": 10,
+    "block_contrast_density": 0.2621017156862745
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1639",
+    "image_sha256": "4b212fc639fb076fd7fd0f7ae30fe9793a2888e41597d9116e91547a85ce5a97",
+    "image_size": [
+      1692,
+      2245
+    ],
+    "native_qwen4_n": 3710,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.2697763480392157
+  },
+  {
+    "source": "ChartQA_val",
+    "dataset": "ChartQA",
+    "id": "344",
+    "image_sha256": "47b96c242ceb16ffc2875954b311850d5979beece48d27c71d48dca9c457408b",
+    "image_size": [
+      310,
+      386
+    ],
+    "native_qwen4_n": 120,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3814185049019608
+  },
+  {
+    "source": "TextVQA",
+    "dataset": "TextVQA",
+    "id": "769",
+    "image_sha256": "a81d6d9de22c794c4771b7e69ea292532dc4dd56fe0a1c46c4e93f41ee91c5c0",
+    "image_size": [
+      1024,
+      851
+    ],
+    "native_qwen4_n": 864,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.33797487745098037
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1668",
+    "image_sha256": "186d1fbfe1527bd05f48b1653f4d1fcb2256bfc9f0ddb6c0ee53832678f4a641",
+    "image_size": [
+      1653,
+      2162
+    ],
+    "native_qwen4_n": 3536,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.033363970588235294
+  }
+]

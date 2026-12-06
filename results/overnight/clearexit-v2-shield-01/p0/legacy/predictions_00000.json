@@ -1,0 +1,767 @@
+{
+  "DocVQA/1088": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "1088",
+      "image_sha256": "8d9416883691686c23aa918c7957fe202f8a44da6bae1e5d550e4eca4dac811e",
+      "image_size": [
+        1374,
+        993
+      ],
+      "native_qwen4_n": 1333,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.5925551470588235,
+      "legacy_prompt_digest": "6632b231fb1f1bf83960e98690fd4530fc66903bb233393c2fb26846397e9569"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 2907.1944529999882,
+        "preprocess_ms": 85.4878559999861,
+        "resize_ms": 11.381374000052347,
+        "selector_ms": 2471.775146484375,
+        "model_ttft_ms": 2809.0224609375,
+        "vit_ms": 2683.28662109375,
+        "llm_prefill_ms": 122.43046569824219,
+        "peak_vram_mib": 8740.8681640625,
+        "requested_k": 667,
+        "original_tokens": 1333,
+        "kept_tokens": 667,
+        "kept_ratio": 0.5003750937734434,
+        "score": 0.8064516129032258,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 667,
+        "grid_mismatch": false,
+        "native_resize_ms": 11.381374000052347,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          31,
+          43
+        ],
+        "grid": [
+          31,
+          43
+        ],
+        "tiles": 1,
+        "visual_placeholders": 1333,
+        "execution_signature": "((31, 43), 'geoprune', 667, [(23, 667)], None, True, True, None)",
+        "model_wall_to_first_ms": 2821.706597000002,
+        "first_token_id": 11613,
+        "prediction": "Two Hundred and Eighty Two Pounds Twelve Shillings and 0 Pence",
+        "prefill_wall_ms": 2821.931984999992,
+        "generation_wall_ms": 3812.9557900000464,
+        "generated_tokens": 16,
+        "target_k": 667,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8740.8681640625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 3.9495504789999814,
+    "question": "How much money is received from Dr. WIlliam J. Darby?\nAnswer with just the answer.",
+    "answers": [
+      "Two hundred and eighty two Pounds Twelve Shillings",
+      "two hundred and eighty two pounds twelve shillings"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/1767": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "1767",
+      "image_sha256": "3afc45dd97caac12942f9376d9eecd122747f5c356e34bceb6b49d14e85f3578",
+      "image_size": [
+        800,
+        557
+      ],
+      "native_qwen4_n": 425,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.1626531862745098,
+      "legacy_prompt_digest": "fd0a750b1ce986ea8251ea601e7fe8166a19fa585176bc64c99819121dedce6f"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 629.5185410000386,
+        "preprocess_ms": 11.802170999999362,
+        "resize_ms": 2.942279999956554,
+        "selector_ms": 494.1793212890625,
+        "model_ttft_ms": 617.5580444335938,
+        "vit_ms": 545.2636108398438,
+        "llm_prefill_ms": 70.11225891113281,
+        "peak_vram_mib": 8558.82177734375,
+        "requested_k": 213,
+        "original_tokens": 425,
+        "kept_tokens": 213,
+        "kept_ratio": 0.5011764705882353,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 213,
+        "grid_mismatch": false,
+        "native_resize_ms": 2.942279999956554,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          17,
+          25
+        ],
+        "grid": [
+          17,
+          25
+        ],
+        "tiles": 1,
+        "visual_placeholders": 425,
+        "execution_signature": "((17, 25), 'geoprune', 213, [(23, 213)], None, True, True, None)",
+        "model_wall_to_first_ms": 617.7163700000392,
+        "first_token_id": 16,
+        "prediction": "143",
+        "prefill_wall_ms": 617.9103209999539,
+        "generation_wall_ms": 804.1272099999333,
+        "generated_tokens": 3,
+        "target_k": 213,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8558.82177734375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.8390543020000223,
+    "question": "How many app publishers were in Apple's App Store in 2017?\nAnswer with just the answer.",
+    "answers": [
+      "143"
+    ],
+    "category": "augmented_test",
+    "dataset_name": ""
+  },
+  "OCRBench/913": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "913",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "dataset_name": "HME100k",
+      "image_sha256": "05cd2fa896682c84ad31b18fc87d5adc3db33463f6be5124de11afaf290d5ad1",
+      "image_size": [
+        643,
+        121
+      ],
+      "native_qwen4_n": 80,
+      "native_internvl3_tiles": 6,
+      "block_contrast_density": 0.3388480392156863,
+      "legacy_prompt_digest": "3acd9b78e51ef74eb3680e973e6ce722cb1172686e366f75ce40dc370e989fd8"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 106.19188600003326,
+        "preprocess_ms": 4.78650499997002,
+        "resize_ms": 0.8741750000353932,
+        "selector_ms": 2.292736053466797,
+        "model_ttft_ms": 101.25516510009766,
+        "vit_ms": 31.094783782958984,
+        "llm_prefill_ms": 68.18099212646484,
+        "peak_vram_mib": 8491.63525390625,
+        "requested_k": 40,
+        "original_tokens": 80,
+        "kept_tokens": 40,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 40,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.8741750000353932,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          4,
+          20
+        ],
+        "grid": [
+          4,
+          20
+        ],
+        "tiles": 1,
+        "visual_placeholders": 80,
+        "execution_signature": "((4, 20), 'geoprune', 40, [(23, 40)], None, True, True, None)",
+        "model_wall_to_first_ms": 101.40538100006324,
+        "first_token_id": 3,
+        "prediction": "$$( 3 x + y ) ( 3 x - y ) = 0$$",
+        "prefill_wall_ms": 101.60248600004707,
+        "generation_wall_ms": 1270.3144800000246,
+        "generated_tokens": 19,
+        "target_k": 40,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8491.63525390625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 1.2792171170000302,
+    "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+    "answers": [
+      "( 3 x + y ) ( 3 x - y ) = 0"
+    ],
+    "category": "Handwritten Mathematical Expression Recognition",
+    "dataset_name": "HME100k"
+  },
+  "TextVQA/1383": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "1383",
+      "image_sha256": "dcdf831fd6914dd3682a282cef22edb6fb185ddc91936f9fb6381e4247332588",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "native_qwen4_n": 1024,
+      "native_internvl3_tiles": 10,
+      "block_contrast_density": 0.25035232843137256,
+      "legacy_prompt_digest": "b0db99e9d207f52bc19ae1902430c0646e83be4de095bcc666a4905683e3bd60"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 281.88444599993545,
+        "preprocess_ms": 17.218638999906943,
+        "resize_ms": 0.07258900006945623,
+        "selector_ms": 22.122495651245117,
+        "model_ttft_ms": 264.479736328125,
+        "vit_ms": 149.82655334472656,
+        "llm_prefill_ms": 112.25395202636719,
+        "peak_vram_mib": 8678.9150390625,
+        "requested_k": 512,
+        "original_tokens": 1024,
+        "kept_tokens": 512,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 512,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.07258900006945623,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          32,
+          32
+        ],
+        "grid": [
+          32,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 1024,
+        "execution_signature": "((32, 32), 'geoprune', 512, [(23, 512)], None, True, True, None)",
+        "model_wall_to_first_ms": 264.6658070000285,
+        "first_token_id": 11948,
+        "prediction": "mac air",
+        "prefill_wall_ms": 264.862633000007,
+        "generation_wall_ms": 387.4315520000664,
+        "generated_tokens": 2,
+        "target_k": 512,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8678.9150390625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.44107617699989987,
+    "question": "what type of laptop is this?\nAnswer with just the answer.",
+    "answers": [
+      "macbook air",
+      "macbook",
+      "macbook air",
+      "macbook air",
+      "macbook air",
+      "macbook air",
+      "macbook air",
+      "macbook air",
+      "macbook air",
+      "macbook air"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "DocVQA/2949": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "2949",
+      "image_sha256": "1f750b269e86143742a734af44281634eba9514c55078dcb10dde35b0a2feeb3",
+      "image_size": [
+        2300,
+        1882
+      ],
+      "native_qwen4_n": 4248,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.3154718137254902,
+      "legacy_prompt_digest": "3f1361d140343e8e7d77cb1a91ab39b150383c4eca5298ca2207e93725386efc"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 2021.5951510000423,
+        "preprocess_ms": 149.22511800000393,
+        "resize_ms": 55.96967599990421,
+        "selector_ms": 471.4291076660156,
+        "model_ttft_ms": 1872.126953125,
+        "vit_ms": 1444.673583984375,
+        "llm_prefill_ms": 423.94830322265625,
+        "peak_vram_mib": 9325.3037109375,
+        "requested_k": 2124,
+        "original_tokens": 4248,
+        "kept_tokens": 2124,
+        "kept_ratio": 0.5,
+        "score": 0.6666666666666667,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 2124,
+        "grid_mismatch": false,
+        "native_resize_ms": 55.96967599990421,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          59,
+          72
+        ],
+        "grid": [
+          59,
+          72
+        ],
+        "tiles": 1,
+        "visual_placeholders": 4248,
+        "execution_signature": "((59, 72), 'geoprune', 2124, [(23, 2124)], None, True, True, None)",
+        "model_wall_to_first_ms": 1872.3700330000383,
+        "first_token_id": 34,
+        "prediction": "C-1",
+        "prefill_wall_ms": 1872.5916650000727,
+        "generation_wall_ms": 2057.1967010000662,
+        "generated_tokens": 3,
+        "target_k": 2124,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 9325.3037109375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 2.3791308490000347,
+    "question": "What is the location of building #53?\nAnswer with just the answer.",
+    "answers": [
+      "C-4"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/417": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "417",
+      "image_sha256": "fa3bd47d50f0c805a465fc9c063a3fdd1d226b92e71823c91fc135bd70a8fc73",
+      "image_size": [
+        850,
+        600
+      ],
+      "native_qwen4_n": 513,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.1139093137254902,
+      "legacy_prompt_digest": "1f25366ab332793fd4b839d347e162e1b524c5738ea325c664da574fc4a83f5f"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 146.5435369999568,
+        "preprocess_ms": 14.480875999993259,
+        "resize_ms": 4.4459580000193455,
+        "selector_ms": 8.837120056152344,
+        "model_ttft_ms": 131.90963745117188,
+        "vit_ms": 60.95155334472656,
+        "llm_prefill_ms": 68.80665588378906,
+        "peak_vram_mib": 8576.46484375,
+        "requested_k": 257,
+        "original_tokens": 513,
+        "kept_tokens": 257,
+        "kept_ratio": 0.5009746588693957,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 257,
+        "grid_mismatch": false,
+        "native_resize_ms": 4.4459580000193455,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          19,
+          27
+        ],
+        "grid": [
+          19,
+          27
+        ],
+        "tiles": 1,
+        "visual_placeholders": 513,
+        "execution_signature": "((19, 27), 'geoprune', 257, [(23, 257)], None, True, True, None)",
+        "model_wall_to_first_ms": 132.06266099996355,
+        "first_token_id": 17,
+        "prediction": "2",
+        "prefill_wall_ms": 132.24818300000152,
+        "generation_wall_ms": 194.16331600007197,
+        "generated_tokens": 1,
+        "target_k": 257,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8576.46484375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.23201349200007826,
+    "question": "How many countries have people working for more than 35 hours over the years?\nAnswer with just the answer.",
+    "answers": [
+      "2"
+    ],
+    "category": "human_test",
+    "dataset_name": ""
+  },
+  "OCRBench/890": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "890",
+      "category": "Key Information Extraction",
+      "dataset_name": "POIE",
+      "image_sha256": "843fe3d59f55e306be55db3e6fcc55e6a9da70f71dcab90d6dcf9ede81de4586",
+      "image_size": [
+        373,
+        281
+      ],
+      "native_qwen4_n": 108,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.3936427696078431,
+      "legacy_prompt_digest": "2bc4c488cc597b12ae28aab1673df196e2dc2a415a87e4e8e0d285ba955d5739"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 103.49906800001918,
+        "preprocess_ms": 5.456728000012845,
+        "resize_ms": 1.0911420000638827,
+        "selector_ms": 2.4944639205932617,
+        "model_ttft_ms": 97.90054321289062,
+        "vit_ms": 29.252607345581055,
+        "llm_prefill_ms": 66.65318298339844,
+        "peak_vram_mib": 8498.19189453125,
+        "requested_k": 54,
+        "original_tokens": 108,
+        "kept_tokens": 54,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 54,
+        "grid_mismatch": false,
+        "native_resize_ms": 1.0911420000638827,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          9,
+          12
+        ],
+        "grid": [
+          9,
+          12
+        ],
+        "tiles": 1,
+        "visual_placeholders": 108,
+        "execution_signature": "((9, 12), 'geoprune', 54, [(23, 54)], None, True, True, None)",
+        "model_wall_to_first_ms": 98.04234000000633,
+        "first_token_id": 18,
+        "prediction": "333.0 g",
+        "prefill_wall_ms": 98.21274700004778,
+        "generation_wall_ms": 463.8355040000306,
+        "generated_tokens": 6,
+        "target_k": 54,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8498.19189453125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.47410653600002206,
+    "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+    "answers": [
+      "56.1 g",
+      "56.1g"
+    ],
+    "category": "Key Information Extraction",
+    "dataset_name": "POIE"
+  },
+  "TextVQA/1881": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "1881",
+      "image_sha256": "84515910b3a5f07ce27054dede7bc62250f1c775847309a8f9222441fde5c9d6",
+      "image_size": [
+        1024,
+        681
+      ],
+      "native_qwen4_n": 672,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.35675551470588235,
+      "legacy_prompt_digest": "5c6511f4a81b6734d706c4195d00464ab8f69b5fbf3fe8ed2f326fdd594b2bf0"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 176.11947000000328,
+        "preprocess_ms": 18.15559600004235,
+        "resize_ms": 4.616570999928626,
+        "selector_ms": 12.686335563659668,
+        "model_ttft_ms": 157.7902069091797,
+        "vit_ms": 84.65715026855469,
+        "llm_prefill_ms": 70.57305908203125,
+        "peak_vram_mib": 8608.3408203125,
+        "requested_k": 336,
+        "original_tokens": 672,
+        "kept_tokens": 336,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 336,
+        "grid_mismatch": false,
+        "native_resize_ms": 4.616570999928626,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          21,
+          32
+        ],
+        "grid": [
+          21,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 672,
+        "execution_signature": "((21, 32), 'geoprune', 336, [(23, 336)], None, True, True, None)",
+        "model_wall_to_first_ms": 157.96387399996092,
+        "first_token_id": 19,
+        "prediction": "4",
+        "prefill_wall_ms": 158.12533800010442,
+        "generation_wall_ms": 219.47928900010538,
+        "generated_tokens": 1,
+        "target_k": 336,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8608.3408203125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.26497018600002775,
+    "question": "how many wheels does this van have?\nAnswer with just the answer.",
+    "answers": [
+      "4",
+      "4",
+      "4",
+      "4",
+      "4",
+      "yebisu",
+      "4",
+      "4",
+      "4",
+      "4"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "DocVQA/2287": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "2287",
+      "image_sha256": "bb716aa5eb533c2c75ee0df47a80dffb8c0abab37bc6bc395f15f55e0fd0bb8b",
+      "image_size": [
+        1849,
+        836
+      ],
+      "native_qwen4_n": 1508,
+      "native_internvl3_tiles": 9,
+      "block_contrast_density": 0.18074448529411766,
+      "legacy_prompt_digest": "8bd8553c1e095b95ecc682d966d8048d2c04d66bd0a15a9db6206c8034ec6406"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 437.52313699997103,
+        "preprocess_ms": 36.82916499997191,
+        "resize_ms": 12.734812999951828,
+        "selector_ms": 36.539390563964844,
+        "model_ttft_ms": 400.4822998046875,
+        "vit_ms": 259.69970703125,
+        "llm_prefill_ms": 138.27993774414062,
+        "peak_vram_mib": 8775.953125,
+        "requested_k": 754,
+        "original_tokens": 1508,
+        "kept_tokens": 754,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 754,
+        "grid_mismatch": false,
+        "native_resize_ms": 12.734812999951828,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          26,
+          58
+        ],
+        "grid": [
+          26,
+          58
+        ],
+        "tiles": 1,
+        "visual_placeholders": 1508,
+        "execution_signature": "((26, 58), 'geoprune', 754, [(23, 754)], None, True, True, None)",
+        "model_wall_to_first_ms": 400.6939719999991,
+        "first_token_id": 9366,
+        "prediction": "Member's signature",
+        "prefill_wall_ms": 400.90505299997403,
+        "generation_wall_ms": 585.767892999911,
+        "generated_tokens": 3,
+        "target_k": 754,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8775.953125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.6651462109999784,
+    "question": "What is written on top left?\nAnswer with just the answer.",
+    "answers": [
+      "member's signature",
+      "Member's signature"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/2159": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "2159",
+      "image_sha256": "31f74022ece7621d1519ba1a1009abfb4f239987df7fccde13a0e8273374754a",
+      "image_size": [
+        800,
+        986
+      ],
+      "native_qwen4_n": 775,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.18579963235294117,
+      "legacy_prompt_digest": "77af252a872888679fbb3f38ce5af45dd5579d95a0d34b9d1a39059a2d8cb129"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 209.75669199992808,
+        "preprocess_ms": 18.865439000023798,
+        "resize_ms": 5.087163999974109,
+        "selector_ms": 14.467071533203125,
+        "model_ttft_ms": 190.72511291503906,
+        "vit_ms": 102.5955810546875,
+        "llm_prefill_ms": 85.86752319335938,
+        "peak_vram_mib": 8628.99267578125,
+        "requested_k": 388,
+        "original_tokens": 775,
+        "kept_tokens": 388,
+        "kept_ratio": 0.5006451612903225,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 388,
+        "grid_mismatch": false,
+        "native_resize_ms": 5.087163999974109,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          31,
+          25
+        ],
+        "grid": [
+          31,
+          25
+        ],
+        "tiles": 1,
+        "visual_placeholders": 775,
+        "execution_signature": "((31, 25), 'geoprune', 388, [(23, 388)], None, True, True, None)",
+        "model_wall_to_first_ms": 190.89125299990428,
+        "first_token_id": 16,
+        "prediction": "151.85",
+        "prefill_wall_ms": 191.0723460000554,
+        "generation_wall_ms": 559.3429230000311,
+        "generated_tokens": 6,
+        "target_k": 388,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8628.99267578125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.6116582050000261,
+    "question": "How much did the insurance industry spend on lobbying in 2020?\nAnswer with just the answer.",
+    "answers": [
+      "151.85"
+    ],
+    "category": "augmented_test",
+    "dataset_name": ""
+  }
+}

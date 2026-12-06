@@ -1,0 +1,167 @@
+{
+  "tau": 0.14062500859375,
+  "target": 0.5,
+  "mean_retention": 0.5033096079905753,
+  "status": "bracketed",
+  "metric": "max",
+  "method": "pred_2d",
+  "anchored": true,
+  "units": "normalized [0,1] pixels",
+  "trials": [
+    {
+      "tau": 1e-08,
+      "mean_retention": 0.7676797074947536
+    },
+    {
+      "tau": 0.12500000875,
+      "mean_retention": 0.5162612587894408
+    },
+    {
+      "tau": 0.14062500859375,
+      "mean_retention": 0.5033096079905753
+    },
+    {
+      "tau": 0.1562500084375,
+      "mean_retention": 0.49069409099793176
+    },
+    {
+      "tau": 0.187500008125,
+      "mean_retention": 0.470009222844289
+    },
+    {
+      "tau": 0.2500000075,
+      "mean_retention": 0.43865380619321437
+    },
+    {
+      "tau": 0.500000005,
+      "mean_retention": 0.3643705615421536
+    },
+    {
+      "tau": 1.0,
+      "mean_retention": 0.0003362727520773577
+    }
+  ],
+  "samples": [
+    {
+      "id": "1088",
+      "original_tokens": 1333,
+      "kept_tokens": 976
+    },
+    {
+      "id": "2949",
+      "original_tokens": 4248,
+      "kept_tokens": 3227
+    },
+    {
+      "id": "2287",
+      "original_tokens": 1508,
+      "kept_tokens": 349
+    },
+    {
+      "id": "1778",
+      "original_tokens": 16280,
+      "kept_tokens": 3540
+    },
+    {
+      "id": "2874",
+      "original_tokens": 3976,
+      "kept_tokens": 1838
+    },
+    {
+      "id": "1740",
+      "original_tokens": 3905,
+      "kept_tokens": 2981
+    },
+    {
+      "id": "3510",
+      "original_tokens": 3726,
+      "kept_tokens": 1970
+    },
+    {
+      "id": "5133",
+      "original_tokens": 4446,
+      "kept_tokens": 1671
+    },
+    {
+      "id": "695",
+      "original_tokens": 3604,
+      "kept_tokens": 504
+    },
+    {
+      "id": "2268",
+      "original_tokens": 1075,
+      "kept_tokens": 334
+    },
+    {
+      "id": "65",
+      "original_tokens": 3604,
+      "kept_tokens": 3164
+    },
+    {
+      "id": "1122",
+      "original_tokens": 3710,
+      "kept_tokens": 1291
+    },
+    {
+      "id": "3792",
+      "original_tokens": 3726,
+      "kept_tokens": 2148
+    },
+    {
+      "id": "3015",
+      "original_tokens": 3432,
+      "kept_tokens": 2357
+    },
+    {
+      "id": "3383",
+      "original_tokens": 3796,
+      "kept_tokens": 1009
+    },
+    {
+      "id": "2292",
+      "original_tokens": 3657,
+      "kept_tokens": 1078
+    },
+    {
+      "id": "4044",
+      "original_tokens": 3905,
+      "kept_tokens": 2396
+    },
+    {
+      "id": "2608",
+      "original_tokens": 4104,
+      "kept_tokens": 3162
+    },
+    {
+      "id": "3602",
+      "original_tokens": 3657,
+      "kept_tokens": 1456
+    },
+    {
+      "id": "296",
+      "original_tokens": 3796,
+      "kept_tokens": 2776
+    },
+    {
+      "id": "5135",
+      "original_tokens": 4104,
+      "kept_tokens": 2347
+    },
+    {
+      "id": "1296",
+      "original_tokens": 3657,
+      "kept_tokens": 985
+    },
+    {
+      "id": "3865",
+      "original_tokens": 1430,
+      "kept_tokens": 909
+    },
+    {
+      "id": "5145",
+      "original_tokens": 3920,
+      "kept_tokens": 2030
+    }
+  ],
+  "manifest_sha256": "f2f84f76ab8b825c94c8765de3d1853368607db0fb1431680125868fb046f7f8"
+}

@@ -1,0 +1,192 @@
+{
+  "224": {
+    "geoprune_pre_merger_50": {
+      "prediction": "8440",
+      "original_tokens": 72,
+      "kept_tokens": 36,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.81324768066406,
+      "prefill_wall_ms": 95.87040099995647,
+      "vit_ms": 26.92915153503418,
+      "llm_prefill_ms": 66.98393249511719,
+      "generation_wall_ms": 341.542421999975,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8488.9873046875,
+      "preprocess_ms": 3.8078579999591966,
+      "orig_tokens": 72,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.34620056700009627
+  },
+  "830": {
+    "geoprune_pre_merger_50": {
+      "prediction": "GOOD",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 175.5487060546875,
+      "prefill_wall_ms": 175.61332299999322,
+      "vit_ms": 91.71244812011719,
+      "llm_prefill_ms": 81.76742553710938,
+      "generation_wall_ms": 237.64156400000047,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 19.20140800007175,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.2620674820000204
+  },
+  "94": {
+    "geoprune_pre_merger_50": {
+      "prediction": "super",
+      "original_tokens": 66,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.91487884521484,
+      "prefill_wall_ms": 94.9657969999862,
+      "vit_ms": 26.68134307861328,
+      "llm_prefill_ms": 66.43405151367188,
+      "generation_wall_ms": 156.40734600003725,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8487.9228515625,
+      "preprocess_ms": 3.5648199999513963,
+      "orig_tokens": 66,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.16078300499998477
+  },
+  "963": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$y _ { 2 } = \\frac { - 1 - \\sqrt { 5 } } { 2 }$$",
+      "original_tokens": 77,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5064935064935064,
+      "model_ttft_ms": 95.10189056396484,
+      "prefill_wall_ms": 95.15292799994768,
+      "vit_ms": 26.851327896118164,
+      "llm_prefill_ms": 66.45657348632812,
+      "generation_wall_ms": 1748.9577100000133,
+      "generated_tokens": 27,
+      "peak_vram_mib": 8491.32861328125,
+      "preprocess_ms": 3.89207599994279,
+      "orig_tokens": 77,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.753784085999996
+  },
+  "834": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1280 kJ (305 kcal)",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.63085174560547,
+      "prefill_wall_ms": 93.6830350000264,
+      "vit_ms": 26.30860710144043,
+      "llm_prefill_ms": 65.49811553955078,
+      "generation_wall_ms": 828.6276960000123,
+      "generated_tokens": 12,
+      "peak_vram_mib": 8491.95166015625,
+      "preprocess_ms": 4.070767999905911,
+      "orig_tokens": 70,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.8339782589999913
+  },
+  "762": {
+    "geoprune_pre_merger_50": {
+      "prediction": "NO. 1 JALAN EURO 1\nOFF JALAN BATU TIGA\nSUNGAI BULOH SEKSYEN U",
+      "original_tokens": 1449,
+      "kept_tokens": 725,
+      "kept_ratio": 0.5003450655624568,
+      "model_ttft_ms": 352.7210998535156,
+      "prefill_wall_ms": 352.7929099999483,
+      "vit_ms": 220.86041259765625,
+      "llm_prefill_ms": 129.50936889648438,
+      "generation_wall_ms": 2260.337791999973,
+      "generated_tokens": 32,
+      "peak_vram_mib": 8764.12646484375,
+      "preprocess_ms": 34.82376700003442,
+      "orig_tokens": 1449,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.3039662599999247
+  },
+  "48": {
+    "geoprune_pre_merger_50": {
+      "prediction": "orange",
+      "original_tokens": 75,
+      "kept_tokens": 38,
+      "kept_ratio": 0.5066666666666667,
+      "model_ttft_ms": 94.00428771972656,
+      "prefill_wall_ms": 94.05677899997045,
+      "vit_ms": 26.704896926879883,
+      "llm_prefill_ms": 65.48786926269531,
+      "generation_wall_ms": 155.0735909999048,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8489.3134765625,
+      "preprocess_ms": 3.703123000036612,
+      "orig_tokens": 75,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.15962216699995224
+  },
+  "768": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Full Flavor Box and Light Box",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 177.5482177734375,
+      "prefill_wall_ms": 177.60953300000892,
+      "vit_ms": 93.17171478271484,
+      "llm_prefill_ms": 82.2845458984375,
+      "generation_wall_ms": 542.9700219999631,
+      "generated_tokens": 6,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 18.94529000003331,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5667110439999306
+  },
+  "543": {
+    "geoprune_pre_merger_50": {
+      "prediction": "14 years",
+      "original_tokens": 3796,
+      "kept_tokens": 1898,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1165.9051513671875,
+      "prefill_wall_ms": 1165.993229000037,
+      "vit_ms": 813.214599609375,
+      "llm_prefill_ms": 349.6315002441406,
+      "generation_wall_ms": 1359.076468000012,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9234.681640625,
+      "preprocess_ms": 87.22999399992659,
+      "orig_tokens": 3796,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4667877860000544
+  },
+  "484": {
+    "geoprune_pre_merger_50": {
+      "prediction": "John Grisham",
+      "original_tokens": 144,
+      "kept_tokens": 72,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.58163452148438,
+      "prefill_wall_ms": 99.6458539999594,
+      "vit_ms": 28.881919860839844,
+      "llm_prefill_ms": 68.72064208984375,
+      "generation_wall_ms": 349.01049600000533,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8502.48095703125,
+      "preprocess_ms": 5.87663800001792,
+      "orig_tokens": 144,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3567234729999882
+  }
+}

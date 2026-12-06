@@ -1,0 +1,2557 @@
+{
+  "seed": 42,
+  "requested": 250,
+  "repo": "echo840/OCRBench",
+  "config": null,
+  "split": "test",
+  "fingerprint": "7c901312e5ea5858",
+  "rows": [
+    {
+      "id": "913",
+      "image_sha256": "05cd2fa896682c84ad31b18fc87d5adc3db33463f6be5124de11afaf290d5ad1",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "( 3 x + y ) ( 3 x - y ) = 0"
+      ]
+    },
+    {
+      "id": "890",
+      "image_sha256": "843fe3d59f55e306be55db3e6fcc55e6a9da70f71dcab90d6dcf9ede81de4586",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "56.1 g",
+        "56.1g"
+      ]
+    },
+    {
+      "id": "759",
+      "image_sha256": "13800b916977c8a6b2b45e6276b272aa342bef0b8080c53f0197cfa077f92e56",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "1.00"
+      ]
+    },
+    {
+      "id": "828",
+      "image_sha256": "c4f0047497cc423fb43ebd0d63b39c1c623e6fadcc2c0e457c86d34ca7d9c557",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'BRAND NAME:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "VICEROY KING BOX AND VICEROY LIGHTS KING BOX"
+      ]
+    },
+    {
+      "id": "517",
+      "image_sha256": "78ed8c9e34ed2c6d4a134353245ffb607db6cf7bf8b0d02eb9d97a33e98e49bb",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "where is Geigy Industrial Chemicals located?\nAnswer with just the answer.",
+      "answers": [
+        "Ardsley, new york"
+      ]
+    },
+    {
+      "id": "459",
+      "image_sha256": "40ea8aa4911cf1a88b5d1c4f24ce5595d2eb60f9d0da6a1faefaf6b898e85336",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the year printed on this calendar?\nAnswer with just the answer.",
+      "answers": [
+        "2016"
+      ]
+    },
+    {
+      "id": "389",
+      "image_sha256": "7f3bc440398a8f5ee115fd5af64ded9e98217ddaa5cd792120a6d17219c14f9c",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is the author of the books name?\nAnswer with just the answer.",
+      "answers": [
+        "nikos kazantzakis"
+      ]
+    },
+    {
+      "id": "163",
+      "image_sha256": "b332aea4631e93c7d562b6e9f3e7c2f5e7fbc8252e0ee21818cdab5529aa585a",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "seem"
+      ]
+    },
+    {
+      "id": "432",
+      "image_sha256": "b59db8a277cfe9015605b6d658da85c37bbc4eacef25c9e04fe7d351fab438bf",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What's the position?\nAnswer with just the answer.",
+      "answers": [
+        "Bottom Right"
+      ]
+    },
+    {
+      "id": "604",
+      "image_sha256": "603de10608385f8f3ae57dc51cc6ce49b13c325ee478c3bc66c09b5f470eece4",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "How many girls participated in US high school lacrosse in the year 2018/19?\nAnswer with just the answer.",
+      "answers": [
+        "99750",
+        "99 750",
+        "99,750"
+      ]
+    },
+    {
+      "id": "654",
+      "image_sha256": "0cf915727953cf3444ba0b913f89935f8ab3d20e145c0b69d4796b0b7445f60a",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the total number of fans who attended the Ladbrokes Challenge Cup final?\nAnswer with just the answer.",
+      "answers": [
+        "126,052",
+        "126 052",
+        "126052"
+      ]
+    },
+    {
+      "id": "348",
+      "image_sha256": "d00a9bd5c6357018586225bdb61c48152b8ada3885a4fc9e23802c06ae6a3efa",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What company does the airplane belong to?\nAnswer with just the answer.",
+      "answers": [
+        "TRANSAVIA.COM"
+      ]
+    },
+    {
+      "id": "558",
+      "image_sha256": "31b5478ee7e972ccbcc4586d1d681c45e6a78c19d9da9f262fcf54133cc284c9",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "Who had 12.88 million followers in January 2017?\nAnswer with just the answer.",
+      "answers": [
+        "Nash Grier"
+      ]
+    },
+    {
+      "id": "281",
+      "image_sha256": "bf8382a202a55125ca54fd621e0b1192f57b0e24eb76d90b157db925f640fd91",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "oCwrntsde"
+      ]
+    },
+    {
+      "id": "114",
+      "image_sha256": "d65c6906eeac40d0fd969e9589c032852a2e27bff3caa0b7270dd361aa0982d9",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "Poppi"
+      ]
+    },
+    {
+      "id": "228",
+      "image_sha256": "417c0d7e36542ffe9da260950c3149a4ee0fe3559e5ead3bae8299032dbbdbad",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "10806"
+      ]
+    },
+    {
+      "id": "986",
+      "image_sha256": "a1fcc931777b898ec9848c1a637e9e2eccb234938d52e3f70f38ca37f600b99d",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "O D \\bot A B"
+      ]
+    },
+    {
+      "id": "32",
+      "image_sha256": "d5707a6b44d9030fdd04d04f29c170cde1255aaf0ac7ad50b262e17f75c7ac95",
+      "source": "IC13_857",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "richtungsangabe"
+      ]
+    },
+    {
+      "id": "25",
+      "image_sha256": "0f1d5e38713ac6215eabef7327ae165873422aa9abd150e80365d58a292accdd",
+      "source": "svt",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "avenue"
+      ]
+    },
+    {
+      "id": "867",
+      "image_sha256": "78b41f6255b7b6a3f7e1eed9febe9d22df0235ebd998230da0f81e8d17e3c36f",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Protein of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "27.0g",
+        "27.0 g"
+      ]
+    },
+    {
+      "id": "754",
+      "image_sha256": "613492ef3517b04464db8066a499edd152114ec4aa4bbf839fe8ae018f08d6f0",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the name of the company that issued this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "UNIHAKKA INTERNATIONAL SDN BHD"
+      ]
+    },
+    {
+      "id": "777",
+      "image_sha256": "82b88165f0d82a0eb1997d1e1f0cbf557f930952177c952f4a59efac322bf612",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for '(B) 2ND 12 MONTH PERIOD IF REQUIRED'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "01/01/95"
+      ]
+    },
+    {
+      "id": "6",
+      "image_sha256": "71d3caac14da308744f95d9a91d92d323f97a2cb1a22e095ef6211fe065520f5",
+      "source": "IIIT5K",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "MOBI"
+      ]
+    },
+    {
+      "id": "983",
+      "image_sha256": "484c925f2af1e119cb1f95543143fc4f98498abb82be0d00d4820b6b2ec16fcf",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "x > \\frac { 3 } { 2 }"
+      ]
+    },
+    {
+      "id": "549",
+      "image_sha256": "060fa810e660947edaf2e925c09bf45386d762e87f09a792233ecea93c958471",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the title of the fifth column of the table?\nAnswer with just the answer.",
+      "answers": [
+        "status"
+      ]
+    },
+    {
+      "id": "470",
+      "image_sha256": "17948b8bb49cff6ddf6d908e0d985dc6f5f85e4a023d63f42915e2102e28a75e",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the genre of this book?\nAnswer with just the answer.",
+      "answers": [
+        "Calendars"
+      ]
+    },
+    {
+      "id": "367",
+      "image_sha256": "20971136f565981e09af7d3cd51c54c94062eb1ea40ef29002ed76b8755c62b1",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "who is the author of dancers of arun?\nAnswer with just the answer.",
+      "answers": [
+        "elizabeth a. lynn"
+      ]
+    },
+    {
+      "id": "159",
+      "image_sha256": "7680373f607088205b0d4850e40e35331576d4135a563010ebf50c5355c5d38f",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "brought"
+      ]
+    },
+    {
+      "id": "429",
+      "image_sha256": "c2a6b2c3053f082cf44d29119de931c58e7dba9e57f323003acb1a4859b7435a",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is written on the sign?\nAnswer with just the answer.",
+      "answers": [
+        "stop"
+      ]
+    },
+    {
+      "id": "616",
+      "image_sha256": "cad1428d7f313bddb501e7f70f1986e4efc87cd3fe9d04a16c34afce198a6671",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "What is the per capita real Gross Domestic Product of Montana in the year 2007 (in chained 2012 US dollars)?\nAnswer with just the answer.",
+      "answers": [
+        "41856",
+        "41 856",
+        "41,856"
+      ]
+    },
+    {
+      "id": "692",
+      "image_sha256": "44cfd9f4a4f6d0151209fc86f4f95d372cf19c10d3f0902d71dfe9c9a81dbc28",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What percentage of completed rape or attempted rape against college women were reported (approx)?\nAnswer with just the answer.",
+      "answers": [
+        "fewer than 5%"
+      ]
+    },
+    {
+      "id": "344",
+      "image_sha256": "a6e611f23d93e01471d902a0d0367d2c6893a2dfc0488b7e91a15a08f7fc7fd2",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What word is written on the snake?\nAnswer with just the answer.",
+      "answers": [
+        "punchstock"
+      ]
+    },
+    {
+      "id": "574",
+      "image_sha256": "99fab9b0605f7375440304aff3f29585c01d6af55cd17c6f6e39bdb3fc52f75b",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "What was the infant mortality rate in Vietnam in 2019?\nAnswer with just the answer.",
+      "answers": [
+        "15.9"
+      ]
+    },
+    {
+      "id": "250",
+      "image_sha256": "3c34d7835ac6789cafeba790b2b59efdee94cd47c014bfba31c886f6f7362780",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "espt"
+      ]
+    },
+    {
+      "id": "142",
+      "image_sha256": "8e10ab5c2e6197a1ddbcc59446efb03a16933d8e195a1d1b45518aacc426fb9d",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "When"
+      ]
+    },
+    {
+      "id": "223",
+      "image_sha256": "eac425f7564f41ccc4d40a1949bb1c9b142cc529291e06e678ed189fe9773d2e",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "6776"
+      ]
+    },
+    {
+      "id": "964",
+      "image_sha256": "427e779bdc86e7d24bdb761e6e31e7dcd0c88bf07a2d1c585b1acf9e7115cb25",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "x - \\frac { 1 } { x } = \\frac { 8 } { 3 }"
+      ]
+    },
+    {
+      "id": "849",
+      "image_sha256": "63afaece9ec9fcc359dc02007278dbeda8a5a8c5ceb34fa2436f58950df5728e",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Protein of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "0.0g",
+        "0.0 g"
+      ]
+    },
+    {
+      "id": "758",
+      "image_sha256": "1f46c5b63b35fdabad1c53fa8ce63330e2dc60132da304b211be3013440ec4cf",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "RM 27.20"
+      ]
+    },
+    {
+      "id": "825",
+      "image_sha256": "0e10eb1a53cb38ca4e51ad25a4e081a1b054d7e7f2b330c3223e68ea7037586d",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'TEST MARKET GEOGRAPHY'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "All of Region 7."
+      ]
+    },
+    {
+      "id": "65",
+      "image_sha256": "579a634295b55883f598c26b26c68b97d78a29f3487d10b69bada881523795f9",
+      "source": "svtp",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "METHODIST"
+      ]
+    },
+    {
+      "id": "71",
+      "image_sha256": "686516a3a2f0bc786dbc31e2f1040fca04865c7d8478b60b055e07ecef565660",
+      "source": "ct80",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "mobile"
+      ]
+    },
+    {
+      "id": "89",
+      "image_sha256": "8dd5e251a17c82029ea7f4e82109229be410b2a500424ec3b4521fb5140ea93f",
+      "source": "ctw",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "GAMBOA"
+      ]
+    },
+    {
+      "id": "990",
+      "image_sha256": "aad8931e0b62a22413587a6a99720430d94e7e966f8762db78779cf54f0321b5",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "- \\frac { 3 } { 1 6 } x = 1 6"
+      ]
+    },
+    {
+      "id": "57",
+      "image_sha256": "1902794e529e06f347812f6dc8279552cf45a3da584db5c43384abb4ddee9b78",
+      "source": "IC15_1811",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "CLOSING"
+      ]
+    },
+    {
+      "id": "80",
+      "image_sha256": "b7d7f5365eec312deaed0e042232c732820ee7ad43b7e81861b3e9cd64ebc609",
+      "source": "cocotext",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "Crisp"
+      ]
+    },
+    {
+      "id": "95",
+      "image_sha256": "29446949461ebfe270e077da27f1ba2dfe198fcae67ca559ff0651002560eb45",
+      "source": "totaltext",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "Security"
+      ]
+    },
+    {
+      "id": "546",
+      "image_sha256": "fa01c6d9e7758257424164f2eeb368810a3efb950c6fa1963d24a11d47caa19b",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is Department name mentioned in this form?\nAnswer with just the answer.",
+      "answers": [
+        "Eclipse Brand"
+      ]
+    },
+    {
+      "id": "464",
+      "image_sha256": "d4df2847e4f421f1d82100f931af3ba6df3565a965f664faedfd4ce104159f36",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Who wrote this book?\nAnswer with just the answer.",
+      "answers": [
+        "Norm and Jim Wangard"
+      ]
+    },
+    {
+      "id": "352",
+      "image_sha256": "77e9d92260d679584667db38cbd8320e98ddbb011524753d649fce0bb0edf655",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what country is mentioned here?\nAnswer with just the answer.",
+      "answers": [
+        "canada"
+      ]
+    },
+    {
+      "id": "196",
+      "image_sha256": "d81505fa8887aa23f99fb3f0fae460bb47ecf0e9ac2414bee96530e807fd811e",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "saturated"
+      ]
+    },
+    {
+      "id": "410",
+      "image_sha256": "4a63b842bd821f0509a4410c6c0e1941c8db3965810885c562709e416bdc9b81",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is written on the white sign?\nAnswer with just the answer.",
+      "answers": [
+        "APPLE PIE"
+      ]
+    },
+    {
+      "id": "603",
+      "image_sha256": "98dec8762b45fae934ee86858af983b06675de74e2236e3cb055195693c1c704",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "Which year has the highest total market?\nAnswer with just the answer.",
+      "answers": [
+        "2014"
+      ]
+    },
+    {
+      "id": "665",
+      "image_sha256": "0e4a4a7198a4142646170d5046f9398ef16d65801c1b35150b0291a027ac3ed4",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "Who has more number of confirmed cases; Africa or South Asia?\nAnswer with just the answer.",
+      "answers": [
+        "south asia"
+      ]
+    },
+    {
+      "id": "300",
+      "image_sha256": "5e11a736b7a566f17637a497513856d5defae14dbfa18fec2ee31d0674089b95",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the Mosman Manly exit going to?\nAnswer with just the answer.",
+      "answers": [
+        "Chatswood Epping",
+        "Chatswood, Epping"
+      ]
+    },
+    {
+      "id": "565",
+      "image_sha256": "5176929700a2fcb31c521583f19e9048b282f8b07dd923f687db5b1bbab8808e",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "How many people were on antiretroviral therapy in 2019?\nAnswer with just the answer.",
+      "answers": [
+        "25.4"
+      ]
+    },
+    {
+      "id": "284",
+      "image_sha256": "2e23f84fc0025ba0a03bd1b5db7c0c4d52c1c900c14e3a0eb2e60a8877daebf9",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "TTREBE"
+      ]
+    },
+    {
+      "id": "104",
+      "image_sha256": "9b03a62630e933d3f896068ba77b3098ad1022dd097fbc880bcde9a0da5bcac9",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "BEACH"
+      ]
+    },
+    {
+      "id": "882",
+      "image_sha256": "d53e2b8e74fba7bce861234a7a57bc238d8545801dddaf6eccd4534fa5c2b236",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "43 g",
+        "43g"
+      ]
+    },
+    {
+      "id": "733",
+      "image_sha256": "7c7a98128b6ee121aab7b5bd0bc87b58b2accad29de52e2664274df555975089",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "when was this receipt issued? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "22/09/2017"
+      ]
+    },
+    {
+      "id": "906",
+      "image_sha256": "6dd98800fc666542d39999fc0ebad4a1fee469d3c18435a3353175af8715c8c0",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\frac { 6 . 8 } { x } = \\frac { 1 . 7 } { 4 }"
+      ]
+    },
+    {
+      "id": "238",
+      "image_sha256": "96d52e6959aa6cb764c747eeb9b386fa4926a732761c58942b5d0a019522835d",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "7962"
+      ]
+    },
+    {
+      "id": "781",
+      "image_sha256": "82b88165f0d82a0eb1997d1e1f0cbf557f930952177c952f4a59efac322bf612",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for '(C) City'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Baltimore"
+      ]
+    },
+    {
+      "id": "978",
+      "image_sha256": "5d27910938c2027d612533f5e2ce46e212430ebf0a691754e2cc2c8b6ec967ec",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "m > \\frac { 2 } { 3 }"
+      ]
+    },
+    {
+      "id": "875",
+      "image_sha256": "a3652e249f7b69b8b69a8a5a32f505198b9a1f1f24e0e5a29fa8ac542be884cf",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "17.2g",
+        "17.2 g"
+      ]
+    },
+    {
+      "id": "718",
+      "image_sha256": "fbbb6d0040444355d70d5ef5066d0fd3bc2eef2fb619e963efec6c56e3081dba",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "19.00"
+      ]
+    },
+    {
+      "id": "826",
+      "image_sha256": "a94d148d2eff75ddd2196f5f8fef62030463f7129f1a3712b6b0376c98942f43",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'TO:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "JACK REILLY"
+      ]
+    },
+    {
+      "id": "511",
+      "image_sha256": "717c28e645a9bf51a494ecbd50ff1db958b8f991f1136525dea8cb90d3c79d38",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is plotted along the x axis ?\nAnswer with just the answer.",
+      "answers": [
+        "Year of birth"
+      ]
+    },
+    {
+      "id": "473",
+      "image_sha256": "a0261a82908214793d1bf76bc035e98df280e1ab36f969ae348a846f9e6abf07",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Which year's calendar is this?\nAnswer with just the answer.",
+      "answers": [
+        "2016"
+      ]
+    },
+    {
+      "id": "387",
+      "image_sha256": "6b57eb90df39ec61c3badf3d3a889e1e0e51cf343d89ac8397c652df03d3031f",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is the company that made this game / character?\nAnswer with just the answer.",
+      "answers": [
+        "steve jackson games"
+      ]
+    },
+    {
+      "id": "166",
+      "image_sha256": "0b9a4d2b5961b21d717b321899949e4594408e17afddb1fc6639f35ddc35e26c",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "talk"
+      ]
+    },
+    {
+      "id": "405",
+      "image_sha256": "19b5723a5dadf82061c124011d962a91495e2711926f73e2cda9bb05dcaeb021",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is written on this stone carving?\nAnswer with just the answer.",
+      "answers": [
+        "ritter"
+      ]
+    },
+    {
+      "id": "618",
+      "image_sha256": "49feedc628f566061492202b1ca469cb79cc11b9875552d0ef27cd36908f3184",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "add the higher two main values together\nAnswer with just the answer.",
+      "answers": [
+        "3300",
+        "3 300",
+        "3,300"
+      ]
+    },
+    {
+      "id": "677",
+      "image_sha256": "e25515d4ae54c3a2eaad6a900ef822f446e3ed03283c00301ff017bd421a5d09",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "Which is listed fourth among the types of waste that can be recycled?\nAnswer with just the answer.",
+      "answers": [
+        "plastic"
+      ]
+    },
+    {
+      "id": "332",
+      "image_sha256": "918e729270f4385440137b7bee7a412be17005b990b25b16f03fe70a155b8346",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the first word on the television screen?\nAnswer with just the answer.",
+      "answers": [
+        "INSPIRED"
+      ]
+    },
+    {
+      "id": "591",
+      "image_sha256": "7544cc2a3f541903b645bdeb02889c50ca128dece3af3cd0293990529928e4bf",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "How much did B2C e-commerce sales revenues in China increase in 2016?\nAnswer with just the answer.",
+      "answers": [
+        "25.9"
+      ]
+    },
+    {
+      "id": "270",
+      "image_sha256": "2cb6d64afd949362e05751b703b5109118f3c0715540d1eb207a6cc692a833b4",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "rievsec"
+      ]
+    },
+    {
+      "id": "127",
+      "image_sha256": "79094fa5e181514e99f9266e94ef352ec43c444118b07b59a33e043dc8a533af",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "YOUR"
+      ]
+    },
+    {
+      "id": "203",
+      "image_sha256": "8d6f6e5d44298381e881d0259d5d6af93cb193ea75e74710f70bcdfca4026ab3",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "8548"
+      ]
+    },
+    {
+      "id": "947",
+      "image_sha256": "6562b5d1d4cabdfcaad963cb0e24f2905fe3bb49ca8ff11587126d1a7b8c3b06",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\frac { 3 - x } { 2 - x } + \\frac { 1 } { 2 - x } = 3"
+      ]
+    },
+    {
+      "id": "44",
+      "image_sha256": "48d291b2f6ade18150b84fd842da47a446a95b44a8b50a88db37aee185f532f0",
+      "source": "IC13_857",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "music"
+      ]
+    },
+    {
+      "id": "887",
+      "image_sha256": "10685899320fe3d321143e3c04dba8207552fed32d4f69a31a1eebba27823b41",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "54.6g",
+        "54.6 g"
+      ]
+    },
+    {
+      "id": "714",
+      "image_sha256": "bcadbeb9e8e49a534a6e7a15c37d9974ac6582b7ecc74418d2d2b24fd337e0d5",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "262.20"
+      ]
+    },
+    {
+      "id": "791",
+      "image_sha256": "7bf7c91c6402a76b58d106a0f754b54edce12325dc1c8a4af1c609765a4cfe83",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'IND/LOR VOLUME'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "144/14"
+      ]
+    },
+    {
+      "id": "954",
+      "image_sha256": "7cf9ffe5110d013568f2b1082dbec90b9e87b9f81e88c3744ab62d66c85ccf1b",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "V = V _ { 1 } - V _ { 2 } = 1 6 V - 4 V = 1 2 V",
+        "V = V_1 - V_2 = 1 6 V - 4 V = 1 2 V"
+      ]
+    },
+    {
+      "id": "30",
+      "image_sha256": "04e3b596cea69d8ebc3ef9a13872a2d4eb9bd264dea92817495ddab026c38a5e",
+      "source": "svt",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "fahrenheit"
+      ]
+    },
+    {
+      "id": "521",
+      "image_sha256": "dea1701621badf7b7fe2056fe154b50df6944922db6dc4f197b0a02deea62efc",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is scheduled at 7:00?\nAnswer with just the answer.",
+      "answers": [
+        "Dinner"
+      ]
+    },
+    {
+      "id": "469",
+      "image_sha256": "17948b8bb49cff6ddf6d908e0d985dc6f5f85e4a023d63f42915e2102e28a75e",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the title of this book?\nAnswer with just the answer.",
+      "answers": [
+        "Kindergarten Theme Calendar"
+      ]
+    },
+    {
+      "id": "370",
+      "image_sha256": "6b1693c79a0433e64c0c32ab5e6b7ba88d70880a6ba7c21c374df88d0636dd64",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what team is on jersey?\nAnswer with just the answer.",
+      "answers": [
+        "mets"
+      ]
+    },
+    {
+      "id": "175",
+      "image_sha256": "3d7a9ed983cc53c6e5e8f45e50889fc636d6d96ac7f009773086b7856c81ef14",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "seemed"
+      ]
+    },
+    {
+      "id": "438",
+      "image_sha256": "81d71343918ad2bd9dd401efcea04559bc13bb9bdc71f30567bca9b625271bb4",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What's the text upon the black line?\nAnswer with just the answer.",
+      "answers": [
+        "KENWORTH"
+      ]
+    },
+    {
+      "id": "643",
+      "image_sha256": "4d80d6ce1314f1a435806a30145b1398557eb08db727eb3fcb39415689823eb5",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "What is the difference in value between Jamaica and Zimbabwe?\nAnswer with just the answer.",
+      "answers": [
+        "33.8"
+      ]
+    },
+    {
+      "id": "650",
+      "image_sha256": "7c49a2315773314833312ce5b06c7c97bd7dfc226ebf4e90f07f9f5f3232c6e4",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the next step after drawing the ascender and descender, while preparing your paper?\nAnswer with just the answer.",
+      "answers": [
+        "draw the cap-height"
+      ]
+    },
+    {
+      "id": "323",
+      "image_sha256": "c112e79e4ae22e32fc98df7648bf3cf2c0138bcc7041d5c9e7bba2d291284d58",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the headline of the poster (first line)?\nAnswer with just the answer.",
+      "answers": [
+        "DEAD MAN TALKING"
+      ]
+    },
+    {
+      "id": "570",
+      "image_sha256": "556c36629ba965d0342647ce29667752c072303791c6095949ea235960b35018",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "What was the estimated annual loss caused by earthquakes in the United States as of 2015?\nAnswer with just the answer.",
+      "answers": [
+        "891.59"
+      ]
+    },
+    {
+      "id": "296",
+      "image_sha256": "74049abcd41ddd277b1a6aac8adef03ac4613eacb40a4c65bcf3dce3d61b6755",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "TMNEPEGS"
+      ]
+    },
+    {
+      "id": "103",
+      "image_sha256": "aaec4f2194c7a54bf5cd1faeaae15060bf7563e755082fc239f42213b89822c3",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "WORLD"
+      ]
+    },
+    {
+      "id": "225",
+      "image_sha256": "30a7c94b2dccff4cecd347f5d5036d3faf76ca6f99159112b16cd68255901270",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "4189"
+      ]
+    },
+    {
+      "id": "970",
+      "image_sha256": "1bc25f837210e98f6227dfdb6b94d839b27446d66a4a6d99cbfbcb2c237489be",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "x _ { 1 } = 0",
+        "x _ 1 = 0"
+      ]
+    },
+    {
+      "id": "854",
+      "image_sha256": "6768b7016ee2f61d1bd904120d83f062de0954ebc5a5fc35e28b2ef082611146",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Protein of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "15.9g",
+        "15.9 g"
+      ]
+    },
+    {
+      "id": "747",
+      "image_sha256": "f75ef1ef1f79abcdb38c0082984786e7d32c94cc8399ec731a410c693292a532",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "20.70"
+      ]
+    },
+    {
+      "id": "786",
+      "image_sha256": "a0aee3832f403986793f838709e08606f3d5f120b4e0870d319248a2e5dd2dda",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'Filter Length'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "27 mm"
+      ]
+    },
+    {
+      "id": "11",
+      "image_sha256": "4a7e3515482defd1e46fe0b63b221f685cba02b5f17a697ccbc3a969efe5207c",
+      "source": "IIIT5K",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "KARI"
+      ]
+    },
+    {
+      "id": "907",
+      "image_sha256": "c25c3af315724ebda6e11220f60cc2ff8b64e9f8a39c4c1afe83c6dfef97aac8",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "x ^ { 2 } - 4 + 2 ( x + 2 ) ( x + 1 ) = - 8 ( x + 1",
+        "x^2 - 4 + 2 ( x + 2 ) ( x + 1 ) = - 8 ( x + 1"
+      ]
+    },
+    {
+      "id": "505",
+      "image_sha256": "7f78599e293527f3732db51d36d725f0d77acdb921ca9586023f28766e05901f",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "Where is the Breakfast ?\nAnswer with just the answer.",
+      "answers": [
+        "Adam's Mark Hotel"
+      ]
+    },
+    {
+      "id": "479",
+      "image_sha256": "f6a1a213025526f474cae86e4fe9a3d2ed6ad04b32a31373b12f31f481d004d1",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Who is the author of this book?\nAnswer with just the answer.",
+      "answers": [
+        "Julie B. Carr"
+      ]
+    },
+    {
+      "id": "373",
+      "image_sha256": "cf44cd6e416e5d71ff5e0f6eb6b66edacde5141b422292820d79f326a1ae2983",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what does the button that is printed in red say?\nAnswer with just the answer.",
+      "answers": [
+        "panic"
+      ]
+    },
+    {
+      "id": "167",
+      "image_sha256": "20e084a26702f69d871261777190fa3c9564f178c7f0c1e169f37c6a0db45ef2",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "vacuum"
+      ]
+    },
+    {
+      "id": "408",
+      "image_sha256": "aa820a605b949c663e1f776f469cca4f356dbd716ffd85dc266b405e90eed46d",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is written on the black sign?\nAnswer with just the answer.",
+      "answers": [
+        "OUTOPION"
+      ]
+    },
+    {
+      "id": "633",
+      "image_sha256": "1829e97b98cdea1563798d4694aded6f04dc19ba4fb15dfecc895c1b36b3ebe5",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "For 2024, what percentage does 4G/5G make up?\nAnswer with just the answer.",
+      "answers": [
+        "92.02"
+      ]
+    },
+    {
+      "id": "686",
+      "image_sha256": "90d22b846346a8c79a09658b7d51cfb07645dd7d9b5a6a57c535baea23e0d414",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the number of people an asymptomatic person infects to if they reduced interaction by 50%, 2.5, 1.25, or 0.625?\nAnswer with just the answer.",
+      "answers": [
+        "1.25"
+      ]
+    },
+    {
+      "id": "322",
+      "image_sha256": "f20e7e6fb61e7955275e001275d67a15257ebe2b41bcd6cf3b791271c6cac348",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the first word on the sign?\nAnswer with just the answer.",
+      "answers": [
+        "CARRALL"
+      ]
+    },
+    {
+      "id": "580",
+      "image_sha256": "f28a6e47422a897f5508aba44afb1905a37183d2678bd40c58acdef0ab3ca87d",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "How many metric tons of soybeans were produced worldwide in the 2020/2021 crop year?\nAnswer with just the answer.",
+      "answers": [
+        "362.05"
+      ]
+    },
+    {
+      "id": "273",
+      "image_sha256": "24f29f24d784a55fee2bf3324c52cd3c8d3140adaf56565e7739018cfbbd01fb",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "hetha"
+      ]
+    },
+    {
+      "id": "146",
+      "image_sha256": "7068b37aa8bb60a66b85a8a39d66b428036bc2710c78c8117163ca7764e1fb73",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "Springs"
+      ]
+    },
+    {
+      "id": "220",
+      "image_sha256": "cf2e3fe8eace2df8d71e4b85adb458e147d697dc05a557a4dcbdc5a2c28fc117",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "10628"
+      ]
+    },
+    {
+      "id": "863",
+      "image_sha256": "bb63e2bbcb3fcf94e0f26e37c4281dd61e009852685f10ef93707c7e412277ad",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Sodium of per serving? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "20 mg",
+        "20mg"
+      ]
+    },
+    {
+      "id": "721",
+      "image_sha256": "e311d5b21485b43211ab63e973f7c0cc741e7474b592e84bf66206fbfebbd673",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the name of the company that issued this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "HIGH FIVE ENTERPRISE"
+      ]
+    },
+    {
+      "id": "994",
+      "image_sha256": "3d4e3af7bf31b1fd08f866f961d09a1e81d712eb1b2bed6fb783b2ebddf8a192",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\frac { 1 } { x + y } = \\frac { 1 } { 2 }"
+      ]
+    },
+    {
+      "id": "794",
+      "image_sha256": "2b9f9cac8442bc58cfc4fd7057e616f2ffe75bc62cedc3f69fcc911906218a52",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'LORILLARD ENTITIES'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Lorillard Tobacco Company"
+      ]
+    },
+    {
+      "id": "46",
+      "image_sha256": "10d9df394d71f86811992df2a0514890ce75e6ab5d01ccb26e78cb49783d6b1a",
+      "source": "IC13_857",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "lead"
+      ]
+    },
+    {
+      "id": "982",
+      "image_sha256": "ddb736a2ef049a449b0ca2f85eb8c00822c2df37cb4d4c140ecf022884cbb582",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\frac { B M } { M N } = \\frac { A M } { M E } = 1"
+      ]
+    },
+    {
+      "id": "841",
+      "image_sha256": "ae286c5f353ec21c6921fde68056d8c8b0d03de233dc0c314ff0c4119e0ffe19",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per serving? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "<0.5g",
+        "<0.5 g",
+        "less than 0.5g",
+        "less than 0.5 g"
+      ]
+    },
+    {
+      "id": "746",
+      "image_sha256": "0e398be1ec74e28729cfd0bc54c882e30cd6513931b1e8adf2e5ea53ddb7e2d5",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "when was this receipt issued? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "31/03/2017"
+      ]
+    },
+    {
+      "id": "824",
+      "image_sha256": "ab07977d2236c10f73cb66f86a03de22059d4bf9a38a27ced22667559ac70134",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'SPONSOR'S NAME:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Lorillard"
+      ]
+    },
+    {
+      "id": "541",
+      "image_sha256": "8e8d696397f06e16c26f4e6ecfd5c06cf2c9fa82aaa4341683aedad10dc7fd08",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "Who is directly coming under Executive Director?\nAnswer with just the answer.",
+      "answers": [
+        "DIRECTOR OFFICE OF BIOMEDICAL STUDIES"
+      ]
+    },
+    {
+      "id": "497",
+      "image_sha256": "e0933d6ca0de0f779f6c3f849760f0e432d3c467cf663d0c9f1c69e366e8b4c5",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the year printed on this calendar?\nAnswer with just the answer.",
+      "answers": [
+        "2016"
+      ]
+    },
+    {
+      "id": "379",
+      "image_sha256": "24a93b5f54f7eef88fe7eefed84202884e08d9c3e114455b954c327c093f6f1e",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is the website?\nAnswer with just the answer.",
+      "answers": [
+        "www.phare-conference.eu"
+      ]
+    },
+    {
+      "id": "156",
+      "image_sha256": "b97503f9d4ba2f56f1017b741356789a3666062fed41c4c801fc200c1c554a87",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "both"
+      ]
+    },
+    {
+      "id": "445",
+      "image_sha256": "aafdb0c9b3af6dc8e8f89a4698bcddd221ae63d97f944dec035c576f1f92e723",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the name of this store?\nAnswer with just the answer.",
+      "answers": [
+        "Calvin Klein"
+      ]
+    },
+    {
+      "id": "623",
+      "image_sha256": "22fbae8f6881374e2b432bada392ffe1764381425fe880582ebe7ba57a344611",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "What is the percentage share of the 0-14 years group in the total population in 2016?\nAnswer with just the answer.",
+      "answers": [
+        "19.81"
+      ]
+    },
+    {
+      "id": "699",
+      "image_sha256": "a11403973c816e4140ba991c18b5adbff9fcfb91726ecfa6bb3c5b5abaa2ca11",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "How much is the top 10% income earned by medical assistants in the U.S.?\nAnswer with just the answer.",
+      "answers": [
+        "$40,190",
+        "$40 190",
+        "$40190"
+      ]
+    },
+    {
+      "id": "305",
+      "image_sha256": "6b6e326a9f338fc930cd00b467df6cde77eddd9c2c63eee2f649cf6bdd392925",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What word is printed 3 times on the building?\nAnswer with just the answer.",
+      "answers": [
+        "DIESEL"
+      ]
+    },
+    {
+      "id": "551",
+      "image_sha256": "f68daf589a5fcb51377c7d1e8f528072f60a497b70dd74be4b0718109a9c2089",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "What country had the highest percentage of collected PET plastics and bottles?\nAnswer with just the answer.",
+      "answers": [
+        "Germany"
+      ]
+    },
+    {
+      "id": "276",
+      "image_sha256": "a1eaca7f03fb49fefe98c5e7287792e340b08809f75016c08c9e7b2c2a50ef6c",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "anbk"
+      ]
+    },
+    {
+      "id": "141",
+      "image_sha256": "420cce18efbca3122c7888c476ad841501793f196c820b6a74ee7eb2c7f8595a",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "KERN"
+      ]
+    },
+    {
+      "id": "233",
+      "image_sha256": "8f950637e428efe7adf780e95c8f423f908d23678210a1eb0b364195a1329801",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "4950"
+      ]
+    },
+    {
+      "id": "992",
+      "image_sha256": "029792a50283cc64d5eed46ce3258b3263b2d9729439a26f4ea82603fbc28b59",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "4 = \\frac { 4 \\times 3 } { 1 \\times 3 } = \\frac { 1 2 } { 3 }"
+      ]
+    },
+    {
+      "id": "27",
+      "image_sha256": "4f16dce9b9a6b0c9b0d5aa62e47e7b5e870e9115e62a45e34cc8ad1322e0e462",
+      "source": "svt",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "college"
+      ]
+    },
+    {
+      "id": "881",
+      "image_sha256": "b40a006e47d199eb7261ed07bc7b67bd52bfd61fd414d2595ea1a7953d73230c",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per serving? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "4.3g",
+        "4.3 g"
+      ]
+    },
+    {
+      "id": "704",
+      "image_sha256": "36d049e2e2ee4bcf3d9b3b2225aa27b67568716acfad893cd941f553afbe4b26",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "when was this receipt issued? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "08 JUN 2018"
+      ]
+    },
+    {
+      "id": "773",
+      "image_sha256": "82861cb14608495152b69d5eeae582e5176a8c45d765fc541e48a67ce73e59ff",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'Proposed Effective Date'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "9/8/88"
+      ]
+    },
+    {
+      "id": "974",
+      "image_sha256": "e72a23635fd15b4eddda828e36bba15917513f444aef94e61805a920d3a727cc",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "( \\frac { 2 } { 3 } ) ^ { 2 } \\cdot \\frac { 1 } { 3 } = \\frac { 4 } { 2 7 }",
+        "( \\frac { 2 } { 3 } )^2 \\cdot \\frac { 1 } { 3 } = \\frac { 4 } { 2 7 }"
+      ]
+    },
+    {
+      "id": "59",
+      "image_sha256": "35c4d22c94f6b6c965a5070ed7225d59190c378d043c873cdfb5e77567db13c1",
+      "source": "svtp",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "WORLD"
+      ]
+    },
+    {
+      "id": "73",
+      "image_sha256": "ac3e968b8133208acef9ae550c0bad530289215bcb674547f6791fb531280552",
+      "source": "ct80",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "wigan"
+      ]
+    },
+    {
+      "id": "512",
+      "image_sha256": "0721cc508f3437a3a9ec5a8d7a426573a5e734b6816b7ced1bf4bb991bfaaadd",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "When is the document dated?\nAnswer with just the answer.",
+      "answers": [
+        "January 9, 1961"
+      ]
+    },
+    {
+      "id": "486",
+      "image_sha256": "30b6831ed805d9b8d49f27721989639e1edb5cf565834823d222fadcd5fbcea2",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the year printed on this calendar?\nAnswer with just the answer.",
+      "answers": [
+        "2015"
+      ]
+    },
+    {
+      "id": "363",
+      "image_sha256": "fc72e37865a7f00a817844b99234769e2d63ef2fd61fba00c8fe42567895ca2b",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what year did this festival happen?\nAnswer with just the answer.",
+      "answers": [
+        "2013"
+      ]
+    },
+    {
+      "id": "161",
+      "image_sha256": "ab79f3e1cf6af4648cce93b8b5356e6b53fa46f253a1645ca2587d98e92440d8",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "strictures"
+      ]
+    },
+    {
+      "id": "433",
+      "image_sha256": "0ea3270f9c758e5759877d504834244c5b3c184baa0c37148a01df7651e259bb",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Which word is closest to the sitting women?\nAnswer with just the answer.",
+      "answers": [
+        "PARIBAS"
+      ]
+    },
+    {
+      "id": "642",
+      "image_sha256": "f2803f9564890670d6c5d4baa9d5c84301c5f933cbd73805cd4bf17808a87177",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "Which of the given countries has the lowest access to electricity over the years?\nAnswer with just the answer.",
+      "answers": [
+        "South Sudan"
+      ]
+    },
+    {
+      "id": "663",
+      "image_sha256": "7f2fe93783e26079bd1077df2b7e9990cf43f7536523eb0c8e5777055c9a0cd6",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "How many followers does James Anderson have on social media?\nAnswer with just the answer.",
+      "answers": [
+        "651k"
+      ]
+    },
+    {
+      "id": "331",
+      "image_sha256": "f5041d153671a8b7a9d93c3fba9d22a458004b1443578567a8b7fe28d1e5ca1a",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "How much does the product weigh?\nAnswer with just the answer.",
+      "answers": [
+        "432 G"
+      ]
+    },
+    {
+      "id": "598",
+      "image_sha256": "d83d70d95a9516e7e599669c0910506ddd0d3a5ee9a9dfac10eebd6811c5d9d9",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "How many households were in Mexico in 2017?\nAnswer with just the answer.",
+      "answers": [
+        "34.07"
+      ]
+    },
+    {
+      "id": "274",
+      "image_sha256": "5b02ba3fa63a5ac12559bb6f461bd0bb1fb8a9ec4a7cf0d1a6508d2f5a60f727",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "urcinsean"
+      ]
+    },
+    {
+      "id": "112",
+      "image_sha256": "f03c767c933327d676072a43ffbbf5f5f5d87621ab294fd9f6905948371317a3",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "WOODZILLA"
+      ]
+    },
+    {
+      "id": "214",
+      "image_sha256": "5fef64b221d44a56082c19bead3c3b2c5e1f339109c1ea4fd0e744b08d15d4b9",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "38772"
+      ]
+    },
+    {
+      "id": "925",
+      "image_sha256": "f900d4582c0e87069667bf9c527197cf398e86aff023e20a0ccb804f977a8512",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "P A + \\frac { 3 } { 5 } P M"
+      ]
+    },
+    {
+      "id": "899",
+      "image_sha256": "ca410ff8d21eba29b10c9dad69343b356b8c6ce6d8021fe53d3371590174187a",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Sodium of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "15mg",
+        "15 mg"
+      ]
+    },
+    {
+      "id": "701",
+      "image_sha256": "21c083d43069a70e57cd08d42e83e1427101405760627b2d822760b1662b8995",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the name of the company that issued this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "MR. D.I.Y. (M) SDN BHD"
+      ]
+    },
+    {
+      "id": "811",
+      "image_sha256": "116f30cdd7613d54d72d183a95f3b70d5eeeb98423df39449e93d8bd20e0808f",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'FOR'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Metal \"Pack\" Plaque"
+      ]
+    },
+    {
+      "id": "3",
+      "image_sha256": "9ac2f3d162adae7c822ab0076e039b726b5ffc1d666c6aaa2dbf4cdf5e212a61",
+      "source": "IIIT5K",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "CLOSE"
+      ]
+    },
+    {
+      "id": "87",
+      "image_sha256": "454149c169f753edc042623efb1a9dc336ccc1cb5a1babc617d0d7c6f971303d",
+      "source": "ctw",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "COUNTY"
+      ]
+    },
+    {
+      "id": "958",
+      "image_sha256": "6c480357a7a23a781dabc28eea29dc5d2934204fc5159c4d6c16a38c343e9754",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\angle A B D = 9 0 ^ { \\circ } - 6 0 ^ { \\circ } = 3 0 ^ { \\circ }",
+        "\\angle A B D = 9 0 ^ \\circ - 6 0 ^\\circ = 3 0 ^ \\circ"
+      ]
+    },
+    {
+      "id": "55",
+      "image_sha256": "00563df639b4d22a85ae118ec854514319021c392bb30db15101f79d910a2f2f",
+      "source": "IC15_1811",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "EXCITING"
+      ]
+    },
+    {
+      "id": "81",
+      "image_sha256": "470f00c105d5a139dfac20354b66b98ced9c0b7377628b07de6c7608ee8788b4",
+      "source": "cocotext",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "overnite"
+      ]
+    },
+    {
+      "id": "519",
+      "image_sha256": "4a45081f2d0ec62c5ca27125bdac92cf1d600dd501a990a4c30cae91952376b4",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the highest value on the Y axis?\nAnswer with just the answer.",
+      "answers": [
+        "300.00"
+      ]
+    },
+    {
+      "id": "462",
+      "image_sha256": "5935cd38985dabb5bace99870e7666856e277c5f2dccfe1d29d42d94a7b691ef",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the title of this book?\nAnswer with just the answer.",
+      "answers": [
+        "Classic British Cars"
+      ]
+    },
+    {
+      "id": "388",
+      "image_sha256": "f7f98fab283d9d39a885d8474c649e87c1d763acd73cacbdd9c0c6419908bd6f",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what year are the photographs from?\nAnswer with just the answer.",
+      "answers": [
+        "1895"
+      ]
+    },
+    {
+      "id": "182",
+      "image_sha256": "fe2e97d212d517aa9acbc4d7d752efd025d7b702083d8ecaec3ed45a5403d232",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "news"
+      ]
+    },
+    {
+      "id": "448",
+      "image_sha256": "2165da7f800a5ec40f6aa8dab65e0e6deb05e094b18f6a6b9091c134a002f612",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the name of the road written on the white sign?\nAnswer with just the answer.",
+      "answers": [
+        "OXFORD ST"
+      ]
+    },
+    {
+      "id": "610",
+      "image_sha256": "9418ddfc9e790b5235d69fe16037e4bc0e52fae3d0ecfec1611f04872d46bc99",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "In which year, the two lines meets?\nAnswer with just the answer.",
+      "answers": [
+        "1987"
+      ]
+    },
+    {
+      "id": "655",
+      "image_sha256": "d840860b10bdeb3db55a0b773806eca5c44e53d5faef3fc3d064340c65620705",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "what is the second last reason in the list of top 5 reasons why executives use social media?\nAnswer with just the answer.",
+      "answers": [
+        "easy access to learning and professional development"
+      ]
+    },
+    {
+      "id": "314",
+      "image_sha256": "b55fd04e0a3cd0ce894956d10ff408e10bb9f6effd6e6204e7d4ca930c3eccc8",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the cab number?\nAnswer with just the answer.",
+      "answers": [
+        "Y809"
+      ]
+    },
+    {
+      "id": "597",
+      "image_sha256": "4c2f253e054560287cc48a7335e920ff8962ef38873cf5aaee0d6275902d689b",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "How many likes did The Simpsons receive on Facebook in August 2014?\nAnswer with just the answer.",
+      "answers": [
+        "74.4"
+      ]
+    },
+    {
+      "id": "271",
+      "image_sha256": "a1df641541e37a27d13c43e4c1917152deeee96b82c2d8ec119db51beb7db1e5",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "llac"
+      ]
+    },
+    {
+      "id": "894",
+      "image_sha256": "f63d7afc7a1e68e30a613d83b6417ce6054a5417c978c3ec40342cef8c8e267a",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Sodium of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "45 mg",
+        "45mg"
+      ]
+    },
+    {
+      "id": "735",
+      "image_sha256": "00f99347f6fb1d99057f1988145a6d136400b63e1939b648d6436bbc306c5ccc",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the name of the company that issued this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "SYARIKAT PERNIAGAAN GIN KEE"
+      ]
+    },
+    {
+      "id": "117",
+      "image_sha256": "e668c527b4bf889dbb4eb413bf09a433bcf71a63b0a3278bdef77fdbeb815b72",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "appetit"
+      ]
+    },
+    {
+      "id": "956",
+      "image_sha256": "ab13f1e461f827b9d580500e267987e868d84e7f87f9eb1d4db38f1b40588782",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "( \\sin \\alpha - \\cos \\alpha ) ^ { 2 } = 1 + \\frac { 5 } { 9 } = \\frac { 1 4 } { 9 }",
+        "( \\sin \\alpha - \\cos \\alpha )^2 = 1 + \\frac { 5 } { 9 } = \\frac { 1 4 } { 9 }"
+      ]
+    },
+    {
+      "id": "224",
+      "image_sha256": "c893eaafcbf568c9720ebea47cdb4da08bbd180edfd50dbb7ec17a81fe3102b5",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "8440"
+      ]
+    },
+    {
+      "id": "830",
+      "image_sha256": "ab07977d2236c10f73cb66f86a03de22059d4bf9a38a27ced22667559ac70134",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'CONDITION OF SHIPMENT:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "GOOD"
+      ]
+    },
+    {
+      "id": "94",
+      "image_sha256": "bede8e537a4a80308a8234977636965058c5c0d549b752156e42adda8f1e04cd",
+      "source": "totaltext",
+      "category": "Irregular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "SUPER"
+      ]
+    },
+    {
+      "id": "963",
+      "image_sha256": "047619b71505feb690f04b9c4348ed3f2b97053a34a0e34d6a8e45150788e3ef",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "y _ { 2 } = \\frac { - 1 - \\sqrt { 5 } } { 2 }",
+        "y _ 2 = \\frac { - 1 - \\sqrt 5 } { 2 }"
+      ]
+    },
+    {
+      "id": "834",
+      "image_sha256": "2151e6393e30a6195b003086fb3b603eb82d951fa79131bcb6a7c2141187e450",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Calories/Energy of per serving? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "312 Cal",
+        "1295 kJ",
+        "312Cal",
+        "1295kJ"
+      ]
+    },
+    {
+      "id": "762",
+      "image_sha256": "9b44da5ececf80c2927d499339d82006b386ebe91721066c75210f2c0607f99d",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "where was this receipt issued? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150"
+      ]
+    },
+    {
+      "id": "48",
+      "image_sha256": "f84129d5cd21af6be34f6fedb3f35e2400b52768f8dac85f155cd949aa3c1cc8",
+      "source": "IC13_857",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "orange"
+      ]
+    },
+    {
+      "id": "768",
+      "image_sha256": "0e10eb1a53cb38ca4e51ad25a4e081a1b054d7e7f2b330c3223e68ea7037586d",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'TYPE OF PACKINGS:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Full Flavor Box and Light Box"
+      ]
+    },
+    {
+      "id": "543",
+      "image_sha256": "04bc9a36beb49cd9cb4520b582ee41cd5caca6788adaa5f77da54fefd5d77f7b",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the period of registry observation taken into consideration for ' bilateral arthroplasty ' ?\nAnswer with just the answer.",
+      "answers": [
+        "14 years"
+      ]
+    },
+    {
+      "id": "484",
+      "image_sha256": "6c85853dfbc136b7f458ed03f0df986a4774beeb01f17a2d1eb0ddcb3c69b891",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Who wrote this book?\nAnswer with just the answer.",
+      "answers": [
+        "John Grisham"
+      ]
+    },
+    {
+      "id": "394",
+      "image_sha256": "7c01db1b7b0a4492d2be4fc356c688b7f85909819487c95a3ac98dbfcb418423",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what does the quote say at the top of the drawing?\nAnswer with just the answer.",
+      "answers": [
+        "i'm smart!! i can do things!"
+      ]
+    },
+    {
+      "id": "165",
+      "image_sha256": "677d275d4d9dec483c2870cde22cbcbe9d44520ca3c27f42b90304b1b5e7a307",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "corners"
+      ]
+    },
+    {
+      "id": "416",
+      "image_sha256": "7e4cc441d564979e58d538aedb74fdbda4be76366521c7f80c2f13086aabb949",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the license plate number of the car?\nAnswer with just the answer.",
+      "answers": [
+        "BX62BFY",
+        "BX62 BFY"
+      ]
+    },
+    {
+      "id": "640",
+      "image_sha256": "839d9cff977af10e705113460904a5edc3b1ed0d6db6b6ab195c84cee2431084",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "Which European region has the maximum difference between the average life expectancy of the two genders?\nAnswer with just the answer.",
+      "answers": [
+        "Eastern Europe"
+      ]
+    },
+    {
+      "id": "671",
+      "image_sha256": "df323fef02bb91dc93d953e9caeb75931c98c9fd1574e57bed5dd9a3122b5365",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the size of one solar panel?\nAnswer with just the answer.",
+      "answers": [
+        "60\" x 39\"",
+        "60\"x39\""
+      ]
+    },
+    {
+      "id": "319",
+      "image_sha256": "a0e17abe61fe4d7e018d80906304984703bafd5d0e7e81ee657ebee71478709f",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the name of the company that owns the building\nAnswer with just the answer.",
+      "answers": [
+        "vodafone"
+      ]
+    },
+    {
+      "id": "566",
+      "image_sha256": "7305c754f0b3aa0f1b157c393f8d8e48a164f8762a46141c7cf4401ebd39f606",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "What was the average ticket price for Hurricanes games in 2005/06?\nAnswer with just the answer.",
+      "answers": [
+        "37.91"
+      ]
+    },
+    {
+      "id": "252",
+      "image_sha256": "a9086630c96f4023ffb9f26fd4d57fcf77360e370c774fa6d3fad7b8a9de2517",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "DOINVSDA"
+      ]
+    },
+    {
+      "id": "108",
+      "image_sha256": "9bb5ae18c4bcc246ebfd17a6e03a014a24b34e3c96f8979f1ff00f335300c2cd",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "LOVE"
+      ]
+    },
+    {
+      "id": "936",
+      "image_sha256": "f7160a6249968a4a18fc486cb0c5e29c90011305dda097771ce554d264bad735",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "( 2 ) m g R = \\frac { 1 } { 2 } m V B ^ { 2 } - \\frac { 1 } { 2 } m V D ^ { 2 }",
+        "( 2 ) m g R = \\frac { 1 } { 2 } m V B ^2 - \\frac { 1 } { 2 } m V D^2"
+      ]
+    },
+    {
+      "id": "234",
+      "image_sha256": "f8c3912bdd192aa69d8700df6c502fd4b8ee962cb148ad41886e0846d52f86db",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "1570"
+      ]
+    },
+    {
+      "id": "865",
+      "image_sha256": "1f698276299365687e4eba717642806310f690f6c60303826bb1c6715136b808",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "20.4g",
+        "20.4 g"
+      ]
+    },
+    {
+      "id": "764",
+      "image_sha256": "ae0830568edcd0fa60091792ba6acfc8f33d0622d76555f40541bfea53726dd7",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "37.90"
+      ]
+    },
+    {
+      "id": "19",
+      "image_sha256": "d9578622ee73f8b7c4a4b48c0f94ca716d837b04f827ce11b9818d112f0e2e0c",
+      "source": "svt",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "gallery"
+      ]
+    },
+    {
+      "id": "787",
+      "image_sha256": "e5231c4bdb249746b2ced379de08e846298825befb9ac3b8e099c7ce912b5e10",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'Topline'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "2 wks from start of fid."
+      ]
+    },
+    {
+      "id": "955",
+      "image_sha256": "433ed33fc2fef370e871efe20343c4bfa4695b4c8427f6d102aace2f8bc0ce2e",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\rho = \\frac { m } { V } = \\frac { 2 k g } { 2 . 5 \\times 1 0 ^ { - 3 } m ^ { 3 } } = 8 0 0 k g / m ^ { 3 }",
+        "\\rho = \\frac { m } { V } = \\frac { 2 k g } { 2 . 5 \\times 1 0 ^ { - 3 } m ^3 } = 8 0 0 k g / m^3"
+      ]
+    },
+    {
+      "id": "500",
+      "image_sha256": "843f0e8c096af0a68d65d202be419ed1ee355225ed28856bcf56fa9f61d29577",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the total intrinsic value of options exercised in 2008?\nAnswer with just the answer.",
+      "answers": [
+        "$506 million"
+      ]
+    },
+    {
+      "id": "478",
+      "image_sha256": "432b166825080e732be5fba4e142c9686c372cc098349c4bc64ab90a8748533b",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Who is the author of this book?\nAnswer with just the answer.",
+      "answers": [
+        "Robin Pickens"
+      ]
+    },
+    {
+      "id": "390",
+      "image_sha256": "7608fdbeb47f1d8cadab0c2e5b19415f4ae072ebb7cd24ef4515ec8f5c2e1f1c",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what kind of laptop is this?\nAnswer with just the answer.",
+      "answers": [
+        "macbook"
+      ]
+    },
+    {
+      "id": "169",
+      "image_sha256": "ca47a75a2cf9139f53a7a3c783a151c926550082378a36cddc3b527da3fdae2b",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "construction"
+      ]
+    },
+    {
+      "id": "441",
+      "image_sha256": "cb8d63cf01ce847de18d04911d0a8b5a44e101ab6bdd181e7e913abda88c8fcc",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what is written in white font?\nAnswer with just the answer.",
+      "answers": [
+        "YOU had one job"
+      ]
+    },
+    {
+      "id": "613",
+      "image_sha256": "c1506a80d1ff01f8f4c8210946846e67a59e4560f00a068baae3c3cf8b3e589c",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "What's the average percentage of girls through grade 8 to 10 that report being fat?\nAnswer with just the answer.",
+      "answers": [
+        "30.33"
+      ]
+    },
+    {
+      "id": "658",
+      "image_sha256": "6f0abd2f5bcca8126dca6cd6d47b872f7db65ce99081bb8a9b61da13a840065e",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "When was lithography invented?\nAnswer with just the answer.",
+      "answers": [
+        "1796"
+      ]
+    },
+    {
+      "id": "346",
+      "image_sha256": "f481ed983a90a216c78c57a057d6f4f7e795a641628f36604fac407d490b17fb",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What company is advertised on the airplane tail?\nAnswer with just the answer.",
+      "answers": [
+        "Southwest"
+      ]
+    },
+    {
+      "id": "552",
+      "image_sha256": "072dd57936239525c6bdd8058aef25b06998844128684834c92cea33878d7bfd",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the most popular social media for women?\nAnswer with just the answer.",
+      "answers": [
+        "WhatsApp"
+      ]
+    },
+    {
+      "id": "269",
+      "image_sha256": "be397896edf7902267dc83d8ce6d4c7f068df9273ce25deb788ec86fcef138a1",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "wenarr"
+      ]
+    },
+    {
+      "id": "128",
+      "image_sha256": "f8847c31ee8edd512adb8116942fbbce475fb6843f5f4a2b15f68d70b5c58a27",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "GAFFNER"
+      ]
+    },
+    {
+      "id": "216",
+      "image_sha256": "b7beb618185a7786641708e717692a8f86b63f9e8896859cd7d8eb51bef81995",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "52868"
+      ]
+    },
+    {
+      "id": "998",
+      "image_sha256": "a186cff17fc180c0d66a40692e439ce5fd184a6510f40a58367c9c801c8842ba",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "\\angle B A C = \\frac { 1 } { 2 } \\angle B O C"
+      ]
+    },
+    {
+      "id": "855",
+      "image_sha256": "80ba3935ae124f5b21187fbf62833fc390a4cb5cda5ae949f9665925d23546e3",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Calories/Energy of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "820 kcal",
+        "820kcal"
+      ]
+    },
+    {
+      "id": "738",
+      "image_sha256": "c60b21c68763545af392d4602ec40c671cd01da0427d72b17093a4323f522538",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the name of the company that issued this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "UNIHAKKA INTERNATIONAL SDN BHD"
+      ]
+    },
+    {
+      "id": "780",
+      "image_sha256": "82b88165f0d82a0eb1997d1e1f0cbf557f930952177c952f4a59efac322bf612",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for '(B) TITLE'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Assoc. Dean for Research"
+      ]
+    },
+    {
+      "id": "0",
+      "image_sha256": "5fe49fab7170fabe1323f51ea47e88e43b1ee650a4be98dcb47a3a80707a32b8",
+      "source": "IIIT5K",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "CENTRE"
+      ]
+    },
+    {
+      "id": "931",
+      "image_sha256": "b2d00be91737b99c44981fcd000e9605ef378ba490ca7cacd0ae4111ad8c437d",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "A O = O C = O B = O D"
+      ]
+    },
+    {
+      "id": "545",
+      "image_sha256": "cb27426769937a56cdb9714bee9c2a1a9bf375309a188531a24d50feb61e40d3",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the age limit of the Screening Criteria?\nAnswer with just the answer.",
+      "answers": [
+        "21-49 years of age"
+      ]
+    },
+    {
+      "id": "453",
+      "image_sha256": "eb1c39d25473c236418aab5c9b6991c43521b0ef3956c9a2d217d3d128847729",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the title of this book?\nAnswer with just the answer.",
+      "answers": [
+        "Pooped Puppies"
+      ]
+    },
+    {
+      "id": "382",
+      "image_sha256": "e1ab0e1bc1bcfaf2fef30989a4be3b92e815dd7842aee51c8fc271d12496a704",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "who's the author of this book?\nAnswer with just the answer.",
+      "answers": [
+        "rachel kramer bussel"
+      ]
+    },
+    {
+      "id": "194",
+      "image_sha256": "3598c81917a0dbef0f551042da4f18c3b6fb20b967dd902606dc4c7bf70cfcf8",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "Dover"
+      ]
+    },
+    {
+      "id": "420",
+      "image_sha256": "b8df267a2ed20619c8f9a62b1e0352da25b32bfcc2e46f2649baf2b2cd40bf58",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the name of this street?\nAnswer with just the answer.",
+      "answers": [
+        "wallace"
+      ]
+    },
+    {
+      "id": "621",
+      "image_sha256": "d062e527e08e781ac5ba495a4ba0351a8fd53977c81290ce92ab45b7157c98b8",
+      "source": "ChartQA_Human",
+      "category": "Doc-oriented VQA",
+      "question": "What's the sum of the two middle bars in this chart?\nAnswer with just the answer.",
+      "answers": [
+        "2112",
+        "2 112",
+        "2,112"
+      ]
+    },
+    {
+      "id": "696",
+      "image_sha256": "6f7c4e54d5ede4baba22b25697c405d3c2ee0166a3c41b0a8a62100b6d629207",
+      "source": "infographicVQA",
+      "category": "Doc-oriented VQA",
+      "question": "What is the meaning of the symbol \"Fruit\" in Doodles?\nAnswer with just the answer.",
+      "answers": [
+        "is sensual"
+      ]
+    },
+    {
+      "id": "338",
+      "image_sha256": "c1780d51f97cf5446c6281010df26432ff7b02801087e89eae24c44ca67d2578",
+      "source": "STVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the full name of the store with the red background?\nAnswer with just the answer.",
+      "answers": [
+        "The Gift Shop"
+      ]
+    },
+    {
+      "id": "562",
+      "image_sha256": "0063b987778529fb18b5e2f67c76a01fb101d91a465e522adc71d67d25689579",
+      "source": "ChartQA",
+      "category": "Doc-oriented VQA",
+      "question": "How many patients came from the neighboring state of Mexico?\nAnswer with just the answer.",
+      "answers": [
+        "63086",
+        "63 086",
+        "63,086"
+      ]
+    },
+    {
+      "id": "257",
+      "image_sha256": "1088b19da6cdbf822fa310135661eb31159382e0608435a29c5f054abe5f394b",
+      "source": "NonSemanticText",
+      "category": "Non-Semantic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "OALFVR"
+      ]
+    },
+    {
+      "id": "131",
+      "image_sha256": "f9eae7bffde073abb75f15b4cf60eb28d5b81d9524a53c518cd804d6191fa3f6",
+      "source": "WordArt",
+      "category": "Artistic Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "willie"
+      ]
+    },
+    {
+      "id": "866",
+      "image_sha256": "b0f649b7d1db682872b9d2e35519be4058baa4a2c8ec15134be040c1866484b6",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per serving? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "7.9g",
+        "7.9 g"
+      ]
+    },
+    {
+      "id": "739",
+      "image_sha256": "18025c5ea1d13ee03603d83fb4475f33b98b6e5559e1502b69327e087b91832b",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "where was this receipt issued? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "A-G-06, DATARAN GLOMAC, JALAN SS6/5A, PUSAT BANDAR KELANA JAYA, 47301 PETALING JAYA, SELANGOR, MALAYSIA"
+      ]
+    },
+    {
+      "id": "217",
+      "image_sha256": "5199b9c8167ad0bfc1d8375720fb993152d0b9100315f76f47ac5933f52a8bf4",
+      "source": "ORAND",
+      "category": "Digit String Recognition",
+      "question": "what is the number in the image?\nAnswer with just the answer.",
+      "answers": [
+        "13581"
+      ]
+    },
+    {
+      "id": "908",
+      "image_sha256": "e86cb0623b06bf876274d3efc6e65fc468c792b5d499ae4f0b719edf4d9de73d",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "1 0 \\div \\frac { 2 } { 2 5 } = 1 2 5 ( g )"
+      ]
+    },
+    {
+      "id": "796",
+      "image_sha256": "ba9a0f2a49caa0097f5d4da023b399bd4f79c35f6c67ed0b398c90b5157fb3d1",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'PRODUCT:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "NEWPORT"
+      ]
+    },
+    {
+      "id": "40",
+      "image_sha256": "444b1267d1711e506947065a9a218b2aa4faf8c0ba1cbda4c07cf0625608df4d",
+      "source": "IC13_857",
+      "category": "Regular Text Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "copies"
+      ]
+    },
+    {
+      "id": "844",
+      "image_sha256": "7abd2857492ffcc1d142b92c2fe6ec918dd64e88e113a2f94ba0e3abad1f6b92",
+      "source": "POIE",
+      "category": "Key Information Extraction",
+      "question": "what is the value for Total carbohydrate of per 100g/ml? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "18.6g",
+        "18.6 g"
+      ]
+    },
+    {
+      "id": "930",
+      "image_sha256": "d09edf394269bddc5553e4180b6f23f5b757aa71a25ff8d3139a5b63bd8fed86",
+      "source": "HME100k",
+      "category": "Handwritten Mathematical Expression Recognition",
+      "question": "Please write out the expression of the formula in the image using LaTeX format.\nAnswer with just the answer.",
+      "answers": [
+        "a = \\frac { 9 5 } { 8 6 1 }"
+      ]
+    },
+    {
+      "id": "736",
+      "image_sha256": "0e02c829c3485d973c574612e292d553b7a2c153121b1734bcf93485b1f304dd",
+      "source": "SROIE",
+      "category": "Key Information Extraction",
+      "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "26.58"
+      ]
+    },
+    {
+      "id": "540",
+      "image_sha256": "5a9c6730e74ae7ed5ff9de8d4559c8fd8aaf7f6d27ac7f715b70ea78cf87b0b7",
+      "source": "docVQA",
+      "category": "Doc-oriented VQA",
+      "question": "what is chain contact/title ?\nAnswer with just the answer.",
+      "answers": [
+        "Stephanie White/CEO"
+      ]
+    },
+    {
+      "id": "492",
+      "image_sha256": "dfea20ca48c40c0bf5a364f062a928397253c9b8299a73946527e0ccd1dafd9c",
+      "source": "ocrVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "Which year's calendar is this?\nAnswer with just the answer.",
+      "answers": [
+        "2016"
+      ]
+    },
+    {
+      "id": "371",
+      "image_sha256": "09b6cd6e06866a5f535f9277295f048142f80cde9cee32f87634f8fc8133726a",
+      "source": "textVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "what can be seen written on the bags?\nAnswer with just the answer.",
+      "answers": [
+        "british"
+      ]
+    },
+    {
+      "id": "187",
+      "image_sha256": "4f6051a6072a7237da17da339e91309f951defcbc7f2e18842fdfa05005a3761",
+      "source": "IAM",
+      "category": "Handwriting Recognition",
+      "question": "what is written in the image?\nAnswer with just the answer.",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "id": "412",
+      "image_sha256": "6cced1cbb7477ac3fa5cede556639d2be0b066fbefe649a67c8ba83fe21216a3",
+      "source": "ESTVQA",
+      "category": "Scene Text-centric VQA",
+      "question": "What is the train number?\nAnswer with just the answer.",
+      "answers": [
+        "75069"
+      ]
+    },
+    {
+      "id": "798",
+      "image_sha256": "f942f513280f1b11ab8973292825ec1ccf8521db4f5cd991dfa01fe1cc1ce37f",
+      "source": "FUNSD",
+      "category": "Key Information Extraction",
+      "question": "what is the value for 'COMPANY:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+      "answers": [
+        "Lorillard Tobacco Company"
+      ]
+    }
+  ]
+}

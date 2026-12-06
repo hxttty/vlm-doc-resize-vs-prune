@@ -1,0 +1,14 @@
+{
+  "roofline": {
+    "status": "complete",
+    "seconds": 139.08984200700002
+  },
+  "geoprune_space": {
+    "status": "complete",
+    "seconds": 405.55790264100006
+  },
+  "litmus_eval": {
+    "status": "complete",
+    "seconds": 3863.5861317739996
+  }
+}

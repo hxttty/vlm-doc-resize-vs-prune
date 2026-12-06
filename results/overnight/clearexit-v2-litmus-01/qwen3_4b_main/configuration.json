@@ -1,0 +1,156 @@
+{
+  "run_id": "clearexit-v2-litmus-01",
+  "seed": 42,
+  "quick_smoke": false,
+  "backend": "sdpa",
+  "code_sha256": "0d3eb485b98e6db33d8c86e58c53b5ea74289199f31c2ac50544ad2c54c36ec4",
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": null,
+  "depth": 24,
+  "taps": [
+    5,
+    11,
+    17
+  ],
+  "vision_feature_layer": null,
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "transformers": "5.26.0",
+  "processor": "Qwen3VLProcessor",
+  "sdpa_kernel": "FLASH_ATTENTION",
+  "max_new_tokens": 32,
+  "methods": [
+    {
+      "name": "naive_resize_50",
+      "scorer": "full",
+      "stages": [],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "naive_resize_adapt_50",
+      "scorer": "full",
+      "stages": [],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 256,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "uniform_grid_50",
+      "scorer": "vit_uniform",
+      "stages": [
+        [
+          5,
+          0.8
+        ],
+        [
+          11,
+          0.5
+        ]
+      ],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "random_early_50",
+      "scorer": "random_early",
+      "stages": [
+        [
+          5,
+          0.8
+        ],
+        [
+          11,
+          0.5
+        ]
+      ],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "pixelprune_tau0",
+      "scorer": "full",
+      "stages": [],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "pixelprune_tau_50",
+      "scorer": "full",
+      "stages": [],
+      "use_early_window": false,
+      "use_grad": false,
+      "use_anchors": false,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    }
+  ],
+  "datasets": {
+    "DocVQA": 200,
+    "ChartQA": 200,
+    "OCRBench": 400,
+    "TextVQA": 200
+  },
+  "pixelprune": {
+    "transformers": "5.26.0",
+    "mode": "native_hf_bridge",
+    "api_differences": [
+      "vision.fast_pos_embed_interpolate missing",
+      "vision.rot_pos_emb missing",
+      "get_rope_index(input_ids: torch.LongTensor, mm_token_type_ids: torch.IntTensor, image_grid_thw: torch.LongTensor | None = None, video_grid_thw: torch.LongTensor | None = None, attention_mask: torch.Tensor | None = None, **kwargs) -> tuple[torch.Tensor, torch.Tensor]",
+      "text cache argument is cache"
+    ],
+    "selector": "pred_2d",
+    "metric": "max",
+    "anchored": true,
+    "vit_prune_layer": 0,
+    "selector_device": "cpu",
+    "calibration_images": 24
+  },
+  "resize": {
+    "area_ratio": 0.5,
+    "group_pixels": 32,
+    "adaptive_min_tokens": 256
+  }
+}

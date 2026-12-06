@@ -1,0 +1,5 @@
+- Cross-GPU prefill knees (96/160/352 on T4/L4/V100) invert datasheet ridge ratios.
+- Small-page bypass yields 43 of 45 net OCRBench gains and cuts latency by 4.76 ms.
+- Qwen3-VL-8B sweep separates sub-ms floors (64-96) from a paid 256-token floor.
+- Tighter budgets shift matched-K gaps toward scaling (ClearExit Holm p > 0.05).
+- On 70 large scans at 50%, PixelPrune cuts p95 from 5.31 to 3.43 s (Holm p=0.034).

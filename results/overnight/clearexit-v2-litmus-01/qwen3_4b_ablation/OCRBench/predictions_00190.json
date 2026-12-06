@@ -1,0 +1,192 @@
+{
+  "394": {
+    "geoprune_pre_merger_50": {
+      "prediction": "i'm smart!! i can do things!",
+      "original_tokens": 768,
+      "kept_tokens": 384,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 180.0137939453125,
+      "prefill_wall_ms": 180.09499799995865,
+      "vit_ms": 94.8111343383789,
+      "llm_prefill_ms": 83.10374450683594,
+      "generation_wall_ms": 735.1940910000394,
+      "generated_tokens": 9,
+      "peak_vram_mib": 8627.5888671875,
+      "preprocess_ms": 13.23830100000123,
+      "orig_tokens": 768,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.7524508749999086
+  },
+  "165": {
+    "geoprune_pre_merger_50": {
+      "prediction": "corners",
+      "original_tokens": 66,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.36128234863281,
+      "prefill_wall_ms": 94.41372900005263,
+      "vit_ms": 26.524608612060547,
+      "llm_prefill_ms": 66.00498962402344,
+      "generation_wall_ms": 217.06922100008796,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8487.9228515625,
+      "preprocess_ms": 3.767982999988817,
+      "orig_tokens": 66,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22171768399994107
+  },
+  "416": {
+    "geoprune_pre_merger_50": {
+      "prediction": "BX62 FKY",
+      "original_tokens": 192,
+      "kept_tokens": 96,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.89993286132812,
+      "prefill_wall_ms": 96.95846099998562,
+      "vit_ms": 28.56550407409668,
+      "llm_prefill_ms": 66.4801254272461,
+      "generation_wall_ms": 409.2400340000495,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8512.10498046875,
+      "preprocess_ms": 6.785949000004621,
+      "orig_tokens": 192,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.4182143759999235
+  },
+  "640": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Eastern Europe",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 122.60211181640625,
+      "prefill_wall_ms": 122.66356899999664,
+      "vit_ms": 50.460670471191406,
+      "llm_prefill_ms": 70.14093017578125,
+      "generation_wall_ms": 250.600406999979,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.472020000041994,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.26472351600000366
+  },
+  "671": {
+    "geoprune_pre_merger_50": {
+      "prediction": "60' X 39'",
+      "original_tokens": 3565,
+      "kept_tokens": 1783,
+      "kept_ratio": 0.500140252454418,
+      "model_ttft_ms": 1073.8502197265625,
+      "prefill_wall_ms": 1073.9663699999937,
+      "vit_ms": 744.6353759765625,
+      "llm_prefill_ms": 325.9770812988281,
+      "generation_wall_ms": 1571.8295880000142,
+      "generated_tokens": 8,
+      "peak_vram_mib": 9188.36865234375,
+      "preprocess_ms": 83.05972599998768,
+      "orig_tokens": 3565,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.6750817779999352
+  },
+  "319": {
+    "geoprune_pre_merger_50": {
+      "prediction": "vodafone",
+      "original_tokens": 368,
+      "kept_tokens": 184,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 115.7787857055664,
+      "prefill_wall_ms": 115.84058599999025,
+      "vit_ms": 44.260353088378906,
+      "llm_prefill_ms": 69.4804458618164,
+      "generation_wall_ms": 240.16499900005783,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8547.39208984375,
+      "preprocess_ms": 10.715665000020635,
+      "orig_tokens": 368,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.25349752699992223
+  },
+  "566": {
+    "geoprune_pre_merger_50": {
+      "prediction": "37.91",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 123.91356658935547,
+      "prefill_wall_ms": 123.97067699998843,
+      "vit_ms": 51.692543029785156,
+      "llm_prefill_ms": 70.17676544189453,
+      "generation_wall_ms": 435.43216000000484,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.251553000079184,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.44955118500001845
+  },
+  "252": {
+    "geoprune_pre_merger_50": {
+      "prediction": "doinvsda",
+      "original_tokens": 72,
+      "kept_tokens": 36,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.15145874023438,
+      "prefill_wall_ms": 96.21005400003924,
+      "vit_ms": 27.101184844970703,
+      "llm_prefill_ms": 67.07711791992188,
+      "generation_wall_ms": 343.26476499995806,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8488.771484375,
+      "preprocess_ms": 3.917273000070054,
+      "orig_tokens": 72,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3481452180000133
+  },
+  "108": {
+    "geoprune_pre_merger_50": {
+      "prediction": "love",
+      "original_tokens": 108,
+      "kept_tokens": 54,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.17491149902344,
+      "prefill_wall_ms": 96.23131099999682,
+      "vit_ms": 27.245567321777344,
+      "llm_prefill_ms": 67.10374450683594,
+      "generation_wall_ms": 157.63318500000878,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8495.2646484375,
+      "preprocess_ms": 5.015507000052821,
+      "orig_tokens": 108,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.1640773880000097
+  },
+  "936": {
+    "geoprune_pre_merger_50": {
+      "prediction": "(2) $ mgR = \\frac{1}{2}mv_{B}^{2} - \\frac{3}{2}mv_{D",
+      "original_tokens": 84,
+      "kept_tokens": 42,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.56079864501953,
+      "prefill_wall_ms": 95.61802299992905,
+      "vit_ms": 27.041791915893555,
+      "llm_prefill_ms": 66.67571258544922,
+      "generation_wall_ms": 2000.692355999945,
+      "generated_tokens": 32,
+      "peak_vram_mib": 8492.20068359375,
+      "preprocess_ms": 4.02464300009342,
+      "orig_tokens": 84,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.0056782370000974
+  }
+}

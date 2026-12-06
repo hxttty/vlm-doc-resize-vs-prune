@@ -1,0 +1,7 @@
+{
+  "run_id": "clearexit-v2-litmus-01",
+  "seed": 42,
+  "quick_smoke": false,
+  "backend": "sdpa",
+  "code_sha256": "0d3eb485b98e6db33d8c86e58c53b5ea74289199f31c2ac50544ad2c54c36ec4"
+}

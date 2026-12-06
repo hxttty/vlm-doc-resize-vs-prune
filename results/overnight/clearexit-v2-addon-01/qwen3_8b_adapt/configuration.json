@@ -1,0 +1,111 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": null,
+  "depth": 27,
+  "taps": [
+    8,
+    16,
+    24
+  ],
+  "vision_feature_layer": null,
+  "backend": "sdpa",
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.26.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "processor": "Qwen3VLProcessor",
+  "seed": 42,
+  "quick_smoke": false,
+  "methods": [
+    {
+      "name": "divprune_adapt_50",
+      "scorer": "divprune",
+      "stages": [
+        [
+          26,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 256,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "previt_grad_adapt_50",
+      "scorer": "previt_grad",
+      "stages": [
+        [
+          -1,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 256,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "clearexit_adapt_50",
+      "scorer": "clearexit_v2",
+      "stages": [
+        [
+          8,
+          0.8
+        ],
+        [
+          16,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 256,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    },
+    {
+      "name": "clearexit_L8_adapt_50",
+      "scorer": "clearexit_v2",
+      "stages": [
+        [
+          8,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 256,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false,
+      "anchor_ratio": 0.1,
+      "grad_weight": 1.0
+    }
+  ],
+  "datasets": {
+    "OCRBench": 250,
+    "DocVQA": 120,
+    "ChartQA": 120,
+    "MMBench": 120
+  },
+  "code_sha256": "204671a6493e5fa744b968e96f9c71f91b1877a1970837a54ffacb275a1cb023",
+  "max_new_tokens": 32
+}

@@ -1,0 +1,89 @@
+{
+  "method": "geoprune_50",
+  "datasets": {
+    "DocVQA": {
+      "1088": {
+        "match": true,
+        "differences": {}
+      },
+      "2949": {
+        "match": true,
+        "differences": {}
+      },
+      "2287": {
+        "match": true,
+        "differences": {}
+      },
+      "1778": {
+        "match": true,
+        "differences": {}
+      },
+      "2874": {
+        "match": true,
+        "differences": {}
+      },
+      "1740": {
+        "match": true,
+        "differences": {}
+      },
+      "3510": {
+        "match": true,
+        "differences": {}
+      },
+      "5133": {
+        "match": true,
+        "differences": {}
+      },
+      "695": {
+        "match": true,
+        "differences": {}
+      },
+      "2268": {
+        "match": true,
+        "differences": {}
+      }
+    },
+    "OCRBench": {
+      "913": {
+        "match": true,
+        "differences": {}
+      },
+      "890": {
+        "match": true,
+        "differences": {}
+      },
+      "759": {
+        "match": true,
+        "differences": {}
+      },
+      "828": {
+        "match": true,
+        "differences": {}
+      },
+      "517": {
+        "match": true,
+        "differences": {}
+      },
+      "459": {
+        "match": true,
+        "differences": {}
+      },
+      "389": {
+        "match": true,
+        "differences": {}
+      },
+      "163": {
+        "match": true,
+        "differences": {}
+      },
+      "432": {
+        "match": true,
+        "differences": {}
+      },
+      "604": {
+        "match": true,
+        "differences": {}
+      }
+    }
+  }
+}

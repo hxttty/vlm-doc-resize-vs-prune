@@ -1,0 +1,192 @@
+{
+  "448": {
+    "geoprune_pre_merger_50": {
+      "prediction": "OXFORD ST.",
+      "original_tokens": 192,
+      "kept_tokens": 96,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 97.85075378417969,
+      "prefill_wall_ms": 97.90683899996111,
+      "vit_ms": 28.904447555541992,
+      "llm_prefill_ms": 67.0167007446289,
+      "generation_wall_ms": 405.66576099990925,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8512.10498046875,
+      "preprocess_ms": 6.807137000009789,
+      "orig_tokens": 192,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.41471659599994837
+  },
+  "610": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1988",
+      "original_tokens": 432,
+      "kept_tokens": 216,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 121.56233978271484,
+      "prefill_wall_ms": 121.62994000004801,
+      "vit_ms": 50.509822845458984,
+      "llm_prefill_ms": 69.1619873046875,
+      "generation_wall_ms": 371.7192840000507,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8560.2236328125,
+      "preprocess_ms": 11.986901000000216,
+      "orig_tokens": 432,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.3864936850000049
+  },
+  "655": {
+    "geoprune_pre_merger_50": {
+      "prediction": "they wish to find out what others think of products, vendors or approaches",
+      "original_tokens": 3658,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1105.4473876953125,
+      "prefill_wall_ms": 1105.5358419999948,
+      "vit_ms": 772.5834350585938,
+      "llm_prefill_ms": 329.66656494140625,
+      "generation_wall_ms": 2005.7668330000524,
+      "generated_tokens": 14,
+      "peak_vram_mib": 9207.0146484375,
+      "preprocess_ms": 85.50671900002271,
+      "orig_tokens": 3658,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.1112867869999263
+  },
+  "314": {
+    "geoprune_pre_merger_50": {
+      "prediction": "426-5282",
+      "original_tokens": 176,
+      "kept_tokens": 88,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 98.18927764892578,
+      "prefill_wall_ms": 98.24834900007318,
+      "vit_ms": 30.814239501953125,
+      "llm_prefill_ms": 65.47456359863281,
+      "generation_wall_ms": 587.0622220000996,
+      "generated_tokens": 8,
+      "peak_vram_mib": 8508.8974609375,
+      "preprocess_ms": 6.559973000094033,
+      "orig_tokens": 176,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.5957071800000904
+  },
+  "597": {
+    "geoprune_pre_merger_50": {
+      "prediction": "74.4",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 121.13046264648438,
+      "prefill_wall_ms": 121.18925499999023,
+      "vit_ms": 50.42278289794922,
+      "llm_prefill_ms": 68.80255889892578,
+      "generation_wall_ms": 367.86945000005744,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.25068699991516,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.38183413400008703
+  },
+  "271": {
+    "geoprune_pre_merger_50": {
+      "prediction": "llac",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.99718475341797,
+      "prefill_wall_ms": 95.0497029999724,
+      "vit_ms": 26.649599075317383,
+      "llm_prefill_ms": 66.54351806640625,
+      "generation_wall_ms": 217.94458299996222,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8488.48828125,
+      "preprocess_ms": 3.699118999975326,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22248472700005095
+  },
+  "894": {
+    "geoprune_pre_merger_50": {
+      "prediction": "700 mg",
+      "original_tokens": 132,
+      "kept_tokens": 66,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.76179504394531,
+      "prefill_wall_ms": 95.81416200001058,
+      "vit_ms": 27.54038429260254,
+      "llm_prefill_ms": 66.37977600097656,
+      "generation_wall_ms": 345.8988639999916,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8501.36962890625,
+      "preprocess_ms": 5.702696999946966,
+      "orig_tokens": 132,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.35330105899993214
+  },
+  "735": {
+    "geoprune_pre_merger_50": {
+      "prediction": "SYARIKAT PERNIAGAAN GIN KEE",
+      "original_tokens": 1798,
+      "kept_tokens": 899,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 466.17840576171875,
+      "prefill_wall_ms": 466.2511059999588,
+      "vit_ms": 286.5059814453125,
+      "llm_prefill_ms": 177.291259765625,
+      "generation_wall_ms": 1336.0227079999731,
+      "generated_tokens": 14,
+      "peak_vram_mib": 8834.09765625,
+      "preprocess_ms": 42.29758399992534,
+      "orig_tokens": 1798,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3869981479999751
+  },
+  "117": {
+    "geoprune_pre_merger_50": {
+      "prediction": "appetit",
+      "original_tokens": 98,
+      "kept_tokens": 49,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 97.8399658203125,
+      "prefill_wall_ms": 97.89801199997328,
+      "vit_ms": 29.41747283935547,
+      "llm_prefill_ms": 66.42483520507812,
+      "generation_wall_ms": 281.950783999946,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8493.2587890625,
+      "preprocess_ms": 4.798249000032229,
+      "orig_tokens": 98,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.28811084300002676
+  },
+  "956": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$( \\sin \\alpha - \\cos \\alpha ) ^ { 2 } = 1 + \\frac { 5 } { 4 } =",
+      "original_tokens": 84,
+      "kept_tokens": 42,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.9900131225586,
+      "prefill_wall_ms": 95.04679099995883,
+      "vit_ms": 26.75200080871582,
+      "llm_prefill_ms": 66.408447265625,
+      "generation_wall_ms": 2034.7356959999843,
+      "generated_tokens": 32,
+      "peak_vram_mib": 8492.20068359375,
+      "preprocess_ms": 4.080057999999553,
+      "orig_tokens": 84,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.0398492120000355
+  }
+}

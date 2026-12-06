@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Third-party upstream clones & local caches
+third_party/
+.cache/
+
+# LaTeX build intermediates
+manuscript/*.aux
+manuscript/*.bbl.bak
+manuscript/*.blg
+manuscript/*.fdb_latexmk
+manuscript/*.fls
+manuscript/*.log
+manuscript/*.out
+manuscript/*.spl
+manuscript/*.synctex.gz
+manuscript/missfont.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

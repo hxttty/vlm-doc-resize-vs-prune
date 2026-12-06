@@ -1,0 +1,192 @@
+{
+  "44": {
+    "geoprune_pre_merger_50": {
+      "prediction": "music",
+      "original_tokens": 65,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5076923076923077,
+      "model_ttft_ms": 94.7540512084961,
+      "prefill_wall_ms": 94.81018799999674,
+      "vit_ms": 26.664960861206055,
+      "llm_prefill_ms": 66.27532958984375,
+      "generation_wall_ms": 156.28751799999918,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8487.8994140625,
+      "preprocess_ms": 3.6327450000044337,
+      "orig_tokens": 65,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.16070211999999628
+  },
+  "887": {
+    "geoprune_pre_merger_50": {
+      "prediction": "31%",
+      "original_tokens": 72,
+      "kept_tokens": 36,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.4994888305664,
+      "prefill_wall_ms": 94.55023200007417,
+      "vit_ms": 26.403839111328125,
+      "llm_prefill_ms": 66.30400085449219,
+      "generation_wall_ms": 278.06938800006265,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8493.10009765625,
+      "preprocess_ms": 4.207101999895713,
+      "orig_tokens": 72,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.2834862780000549
+  },
+  "714": {
+    "geoprune_pre_merger_50": {
+      "prediction": "RM262.20",
+      "original_tokens": 1484,
+      "kept_tokens": 742,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 365.7747802734375,
+      "prefill_wall_ms": 365.8395149999478,
+      "vit_ms": 227.9905242919922,
+      "llm_prefill_ms": 135.02053833007812,
+      "generation_wall_ms": 797.4650669999619,
+      "generated_tokens": 7,
+      "peak_vram_mib": 8771.142578125,
+      "preprocess_ms": 35.11928499995065,
+      "orig_tokens": 1484,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.8395943280000893
+  },
+  "791": {
+    "geoprune_pre_merger_50": {
+      "prediction": "144/14",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 178.0938262939453,
+      "prefill_wall_ms": 178.15788199993676,
+      "vit_ms": 92.71084594726562,
+      "llm_prefill_ms": 83.35564422607422,
+      "generation_wall_ms": 553.04708999995,
+      "generated_tokens": 6,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 18.81537099995967,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5763270029999603
+  },
+  "954": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$V _ { 1 } - V _ { 2 } = 1 6 V - 4 V = 1 2 V$$",
+      "original_tokens": 66,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.82617950439453,
+      "prefill_wall_ms": 99.88218199998755,
+      "vit_ms": 29.489152908325195,
+      "llm_prefill_ms": 68.42777252197266,
+      "generation_wall_ms": 2047.7552009999727,
+      "generated_tokens": 31,
+      "peak_vram_mib": 8489.6533203125,
+      "preprocess_ms": 3.8954709999643455,
+      "orig_tokens": 66,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 2.052676543000075
+  },
+  "30": {
+    "geoprune_pre_merger_50": {
+      "prediction": "FAHRENHEIT",
+      "original_tokens": 68,
+      "kept_tokens": 34,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.73776245117188,
+      "prefill_wall_ms": 95.7914800000026,
+      "vit_ms": 26.860544204711914,
+      "llm_prefill_ms": 66.97267150878906,
+      "generation_wall_ms": 405.2918430001,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8488.2060546875,
+      "preprocess_ms": 3.87203299999328,
+      "orig_tokens": 68,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.41013427600000796
+  },
+  "521": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Dinner",
+      "original_tokens": 3850,
+      "kept_tokens": 1925,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1190.2626953125,
+      "prefill_wall_ms": 1190.3477789999215,
+      "vit_ms": 841.1719970703125,
+      "llm_prefill_ms": 345.9665832519531,
+      "generation_wall_ms": 1315.0241229999438,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9245.5087890625,
+      "preprocess_ms": 88.552854999989,
+      "orig_tokens": 3850,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4224273490000314
+  },
+  "469": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Kindergarten Theme Calendar",
+      "original_tokens": 160,
+      "kept_tokens": 80,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.9808349609375,
+      "prefill_wall_ms": 97.03621099993143,
+      "vit_ms": 28.52454376220703,
+      "llm_prefill_ms": 66.65625762939453,
+      "generation_wall_ms": 344.0110650000179,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8505.6884765625,
+      "preprocess_ms": 6.212879000031535,
+      "orig_tokens": 160,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3517799669999704
+  },
+  "370": {
+    "geoprune_pre_merger_50": {
+      "prediction": "mets",
+      "original_tokens": 672,
+      "kept_tokens": 336,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 149.472412109375,
+      "prefill_wall_ms": 149.53794199993808,
+      "vit_ms": 77.53215789794922,
+      "llm_prefill_ms": 69.88697814941406,
+      "generation_wall_ms": 273.1775149999294,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8608.3408203125,
+      "preprocess_ms": 16.241420000028484,
+      "orig_tokens": 672,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.29393447899997227
+  },
+  "175": {
+    "geoprune_pre_merger_50": {
+      "prediction": "seemal",
+      "original_tokens": 75,
+      "kept_tokens": 38,
+      "kept_ratio": 0.5066666666666667,
+      "model_ttft_ms": 95.34719848632812,
+      "prefill_wall_ms": 95.40268699993248,
+      "vit_ms": 26.93017578125,
+      "llm_prefill_ms": 66.59993743896484,
+      "generation_wall_ms": 279.7893810000005,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8489.3134765625,
+      "preprocess_ms": 3.8264789999402637,
+      "orig_tokens": 75,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.2845453360000647
+  }
+}

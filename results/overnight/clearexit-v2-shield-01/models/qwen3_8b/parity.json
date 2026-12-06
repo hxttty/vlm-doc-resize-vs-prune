@@ -1,0 +1,10 @@
+{
+  "kept_tokens": 216,
+  "max_abs_logit_error": 0.0,
+  "cached_step_max_abs_error": 0.0,
+  "pruned": {
+    "kept_tokens": 108,
+    "max_abs_logit_error": 0.0,
+    "cached_step_max_abs_error": 0.0
+  }
+}

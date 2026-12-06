@@ -1,0 +1,192 @@
+{
+  "5135": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Assistant Director",
+      "original_tokens": 4104,
+      "kept_tokens": 2052,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1289.136962890625,
+      "prefill_wall_ms": 1289.2259590000208,
+      "vit_ms": 926.6974487304688,
+      "llm_prefill_ms": 359.31854248046875,
+      "generation_wall_ms": 1413.1578570000443,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9296.43310546875,
+      "preprocess_ms": 95.69350800001075,
+      "orig_tokens": 4104,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5583437010000125
+  },
+  "1296": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Christopher",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1101.368408203125,
+      "prefill_wall_ms": 1101.451185999963,
+      "vit_ms": 772.73193359375,
+      "llm_prefill_ms": 325.61767578125,
+      "generation_wall_ms": 1165.1795930000048,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 86.26264600002287,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.2693504510000366
+  },
+  "3865": {
+    "geoprune_pre_merger_50": {
+      "prediction": "-639",
+      "original_tokens": 1430,
+      "kept_tokens": 715,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 349.87347412109375,
+      "prefill_wall_ms": 349.9538149999921,
+      "vit_ms": 216.91290283203125,
+      "llm_prefill_ms": 130.60812377929688,
+      "generation_wall_ms": 601.4708629999745,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8760.3154296875,
+      "preprocess_ms": 34.72551200002272,
+      "orig_tokens": 1430,
+      "score": 0.5
+    },
+    "_evaluation_seconds": 0.6605276270000218
+  },
+  "5145": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Walter F. Wrenn, Jr.",
+      "original_tokens": 3920,
+      "kept_tokens": 1960,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1210.90478515625,
+      "prefill_wall_ms": 1210.9923649999814,
+      "vit_ms": 861.5270385742188,
+      "llm_prefill_ms": 346.3403625488281,
+      "generation_wall_ms": 1830.274638999981,
+      "generated_tokens": 10,
+      "peak_vram_mib": 9259.5419921875,
+      "preprocess_ms": 90.69118600001502,
+      "orig_tokens": 3920,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.9680398790000027
+  },
+  "1649": {
+    "geoprune_pre_merger_50": {
+      "prediction": "National Corporation for Housing Partnerships",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1106.1871337890625,
+      "prefill_wall_ms": 1106.2796450000292,
+      "vit_ms": 773.043212890625,
+      "llm_prefill_ms": 330.1365661621094,
+      "generation_wall_ms": 1470.1061229999937,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 87.43738599997641,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5830484530000035
+  },
+  "2398": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Marathon",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1106.5875244140625,
+      "prefill_wall_ms": 1106.6841599999862,
+      "vit_ms": 771.768310546875,
+      "llm_prefill_ms": 331.90399169921875,
+      "generation_wall_ms": 1230.9030780000398,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9206.814453125,
+      "preprocess_ms": 85.52411100004065,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3363825440000028
+  },
+  "3219": {
+    "geoprune_pre_merger_50": {
+      "prediction": "University of Belgrade",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1102.9884033203125,
+      "prefill_wall_ms": 1103.0739089999884,
+      "vit_ms": 772.7738647460938,
+      "llm_prefill_ms": 327.2642517089844,
+      "generation_wall_ms": 1351.6605679999998,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 85.27774300000601,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4628849079999782
+  },
+  "4040": {
+    "geoprune_pre_merger_50": {
+      "prediction": "\"We Work for Smokers\"",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1119.6656494140625,
+      "prefill_wall_ms": 1119.7553770000468,
+      "vit_ms": 785.64453125,
+      "llm_prefill_ms": 331.03973388671875,
+      "generation_wall_ms": 1486.3332850000006,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9217.439453125,
+      "preprocess_ms": 87.02009199998884,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5926519129999974
+  },
+  "2605": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Minnesota",
+      "original_tokens": 171,
+      "kept_tokens": 86,
+      "kept_ratio": 0.5029239766081871,
+      "model_ttft_ms": 99.1648941040039,
+      "prefill_wall_ms": 99.2235859999937,
+      "vit_ms": 30.872575759887695,
+      "llm_prefill_ms": 66.25587463378906,
+      "generation_wall_ms": 160.74852100001635,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8507.89404296875,
+      "preprocess_ms": 6.46394800003236,
+      "orig_tokens": 171,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.17062795300000744
+  },
+  "4573": {
+    "geoprune_pre_merger_50": {
+      "prediction": "10 mg.",
+      "original_tokens": 3604,
+      "kept_tokens": 1802,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1084.9522705078125,
+      "prefill_wall_ms": 1085.0468190000129,
+      "vit_ms": 759.8325805664062,
+      "llm_prefill_ms": 322.0664367675781,
+      "generation_wall_ms": 1335.537941000041,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9196.18701171875,
+      "preprocess_ms": 85.10246899999174,
+      "orig_tokens": 3604,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4388630979999562
+  }
+}

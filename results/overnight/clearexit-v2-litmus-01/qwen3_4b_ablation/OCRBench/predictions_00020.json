@@ -1,0 +1,192 @@
+{
+  "754": {
+    "geoprune_pre_merger_50": {
+      "prediction": "UNIHAKKA INTERNATIONAL SDN BHD",
+      "original_tokens": 1632,
+      "kept_tokens": 816,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 414.4146728515625,
+      "prefill_wall_ms": 414.49056300007214,
+      "vit_ms": 256.7403564453125,
+      "llm_prefill_ms": 155.0233612060547,
+      "generation_wall_ms": 962.8137350000543,
+      "generated_tokens": 9,
+      "peak_vram_mib": 8800.81591796875,
+      "preprocess_ms": 38.352325000005294,
+      "orig_tokens": 1632,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.0078001409999615
+  },
+  "777": {
+    "geoprune_pre_merger_50": {
+      "prediction": "01/01/95 12/31/95 $ 212,481",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 179.389404296875,
+      "prefill_wall_ms": 179.45541099993534,
+      "vit_ms": 93.44306945800781,
+      "llm_prefill_ms": 83.84716796875,
+      "generation_wall_ms": 1821.5946659998963,
+      "generated_tokens": 26,
+      "peak_vram_mib": 8622.7783203125,
+      "preprocess_ms": 19.075809000014488,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.8458481919999485
+  },
+  "6": {
+    "geoprune_pre_merger_50": {
+      "prediction": "mobi",
+      "original_tokens": 65,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5076923076923077,
+      "model_ttft_ms": 96.3260498046875,
+      "prefill_wall_ms": 96.37872300004346,
+      "vit_ms": 28.828672409057617,
+      "llm_prefill_ms": 65.54214477539062,
+      "generation_wall_ms": 217.33006300007673,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8487.8994140625,
+      "preprocess_ms": 3.497431000027973,
+      "orig_tokens": 65,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22162173900005655
+  },
+  "983": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$x > \\frac { 3 } { 2 }$$",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.60284423828125,
+      "prefill_wall_ms": 93.65564000006543,
+      "vit_ms": 26.368000030517578,
+      "llm_prefill_ms": 65.45613098144531,
+      "generation_wall_ms": 941.4255180000737,
+      "generated_tokens": 14,
+      "peak_vram_mib": 8490.220703125,
+      "preprocess_ms": 3.671115000088321,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.9459389060000376
+  },
+  "549": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Status",
+      "original_tokens": 3763,
+      "kept_tokens": 1882,
+      "kept_ratio": 0.5001328727079458,
+      "model_ttft_ms": 1150.022705078125,
+      "prefill_wall_ms": 1150.1138590000437,
+      "vit_ms": 814.3493041992188,
+      "llm_prefill_ms": 332.5542297363281,
+      "generation_wall_ms": 1212.3119960000395,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9228.06591796875,
+      "preprocess_ms": 88.41182100002243,
+      "orig_tokens": 3763,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.319988475999935
+  },
+  "470": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Calendars",
+      "original_tokens": 160,
+      "kept_tokens": 80,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 97.9908447265625,
+      "prefill_wall_ms": 98.06709299994054,
+      "vit_ms": 30.60736083984375,
+      "llm_prefill_ms": 65.54112243652344,
+      "generation_wall_ms": 220.07548999999926,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8505.6884765625,
+      "preprocess_ms": 6.214795999994749,
+      "orig_tokens": 160,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22782006099998853
+  },
+  "367": {
+    "geoprune_pre_merger_50": {
+      "prediction": "elizabeth a. lynn",
+      "original_tokens": 640,
+      "kept_tokens": 320,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 146.36851501464844,
+      "prefill_wall_ms": 146.43996299992068,
+      "vit_ms": 75.16876983642578,
+      "llm_prefill_ms": 69.11590576171875,
+      "generation_wall_ms": 511.3864229999763,
+      "generated_tokens": 6,
+      "peak_vram_mib": 8601.92578125,
+      "preprocess_ms": 15.878102999977273,
+      "orig_tokens": 640,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5325833489999923
+  },
+  "159": {
+    "geoprune_pre_merger_50": {
+      "prediction": "brought",
+      "original_tokens": 78,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.19535827636719,
+      "prefill_wall_ms": 94.2500349999591,
+      "vit_ms": 26.615808486938477,
+      "llm_prefill_ms": 65.73670196533203,
+      "generation_wall_ms": 215.19067299993822,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8489.619140625,
+      "preprocess_ms": 4.079115999957139,
+      "orig_tokens": 78,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.22031474199991408
+  },
+  "429": {
+    "geoprune_pre_merger_50": {
+      "prediction": "stop",
+      "original_tokens": 300,
+      "kept_tokens": 150,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 107.82575988769531,
+      "prefill_wall_ms": 107.88277500000731,
+      "vit_ms": 39.2017936706543,
+      "llm_prefill_ms": 66.61222076416016,
+      "generation_wall_ms": 168.8578900000266,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8533.75927734375,
+      "preprocess_ms": 6.713596999929905,
+      "orig_tokens": 300,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.17803318500000387
+  },
+  "616": {
+    "geoprune_pre_merger_50": {
+      "prediction": "41856",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 120.6648941040039,
+      "prefill_wall_ms": 120.72143299997151,
+      "vit_ms": 50.64396667480469,
+      "llm_prefill_ms": 68.10111999511719,
+      "generation_wall_ms": 426.19723600000725,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8558.822265625,
+      "preprocess_ms": 11.199233999946046,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.4402149800000643
+  }
+}

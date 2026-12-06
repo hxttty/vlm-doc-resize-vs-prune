@@ -1,0 +1,192 @@
+{
+  "642": {
+    "geoprune_pre_merger_50": {
+      "prediction": "South Sudan",
+      "original_tokens": 513,
+      "kept_tokens": 257,
+      "kept_ratio": 0.5009746588693957,
+      "model_ttft_ms": 128.76416015625,
+      "prefill_wall_ms": 128.83438400001523,
+      "vit_ms": 57.84473419189453,
+      "llm_prefill_ms": 68.75852966308594,
+      "generation_wall_ms": 252.08884999995007,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8576.46484375,
+      "preprocess_ms": 14.009886000053484,
+      "orig_tokens": 513,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.26887788200008345
+  },
+  "663": {
+    "geoprune_pre_merger_50": {
+      "prediction": "651K",
+      "original_tokens": 3160,
+      "kept_tokens": 1580,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 894.0304565429688,
+      "prefill_wall_ms": 894.1257400000495,
+      "vit_ms": 623.088623046875,
+      "llm_prefill_ms": 268.0780944824219,
+      "generation_wall_ms": 1143.5808109999925,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9107.16748046875,
+      "preprocess_ms": 74.29849300001479,
+      "orig_tokens": 3160,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.236807472999999
+  },
+  "331": {
+    "geoprune_pre_merger_50": {
+      "prediction": "15 oz (432 g)",
+      "original_tokens": 1200,
+      "kept_tokens": 600,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 289.3064270019531,
+      "prefill_wall_ms": 289.38414499998544,
+      "vit_ms": 174.7783660888672,
+      "llm_prefill_ms": 112.29388427734375,
+      "generation_wall_ms": 852.3471419999851,
+      "generated_tokens": 9,
+      "peak_vram_mib": 8714.2021484375,
+      "preprocess_ms": 29.585033999978805,
+      "orig_tokens": 1200,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.8895867009999847
+  },
+  "598": {
+    "geoprune_pre_merger_50": {
+      "prediction": "34.07",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 127.71561431884766,
+      "prefill_wall_ms": 127.80018899991319,
+      "vit_ms": 51.0382080078125,
+      "llm_prefill_ms": 74.42022705078125,
+      "generation_wall_ms": 458.4109139999555,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.86657000005198,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.4730283479999571
+  },
+  "274": {
+    "geoprune_pre_merger_50": {
+      "prediction": "urcinesean",
+      "original_tokens": 68,
+      "kept_tokens": 34,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 102.08118438720703,
+      "prefill_wall_ms": 102.14353399999254,
+      "vit_ms": 28.251136779785156,
+      "llm_prefill_ms": 71.7649917602539,
+      "generation_wall_ms": 363.70455199994467,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8488.2060546875,
+      "preprocess_ms": 4.059288999997079,
+      "orig_tokens": 68,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.36879886799999895
+  },
+  "112": {
+    "geoprune_pre_merger_50": {
+      "prediction": "woodzilla",
+      "original_tokens": 68,
+      "kept_tokens": 34,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 101.52918243408203,
+      "prefill_wall_ms": 101.59454999995887,
+      "vit_ms": 28.719104766845703,
+      "llm_prefill_ms": 70.60684967041016,
+      "generation_wall_ms": 230.69792199999029,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8488.2060546875,
+      "preprocess_ms": 4.093808999982684,
+      "orig_tokens": 68,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.23591825799996968
+  },
+  "214": {
+    "geoprune_pre_merger_50": {
+      "prediction": "38772",
+      "original_tokens": 78,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 99.14185333251953,
+      "prefill_wall_ms": 99.19848099991668,
+      "vit_ms": 28.112960815429688,
+      "llm_prefill_ms": 69.0483169555664,
+      "generation_wall_ms": 413.03609899989624,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8489.8359375,
+      "preprocess_ms": 3.9653239999779544,
+      "orig_tokens": 78,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.41792279699996016
+  },
+  "925": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$8 1 8 + \\frac { 3 } { 8 } P M$$",
+      "original_tokens": 78,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.57257843017578,
+      "prefill_wall_ms": 96.62813800002823,
+      "vit_ms": 27.160480499267578,
+      "llm_prefill_ms": 67.5738525390625,
+      "generation_wall_ms": 1345.2997580000101,
+      "generated_tokens": 20,
+      "peak_vram_mib": 8491.35205078125,
+      "preprocess_ms": 3.86811700002454,
+      "orig_tokens": 78,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.3500214580000147
+  },
+  "899": {
+    "geoprune_pre_merger_50": {
+      "prediction": "15mg",
+      "original_tokens": 136,
+      "kept_tokens": 68,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 100.04908752441406,
+      "prefill_wall_ms": 100.1050889999533,
+      "vit_ms": 30.420991897583008,
+      "llm_prefill_ms": 67.83385467529297,
+      "generation_wall_ms": 287.3175039999296,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8501.93505859375,
+      "preprocess_ms": 5.7586220000303,
+      "orig_tokens": 136,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.29496246799999426
+  },
+  "701": {
+    "geoprune_pre_merger_50": {
+      "prediction": "MR. D.I.Y. (M) SDN BHD",
+      "original_tokens": 1904,
+      "kept_tokens": 952,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 500.75616455078125,
+      "prefill_wall_ms": 500.84510399994997,
+      "vit_ms": 315.6869201660156,
+      "llm_prefill_ms": 182.35903930664062,
+      "generation_wall_ms": 1315.9629809999842,
+      "generated_tokens": 13,
+      "peak_vram_mib": 8855.349609375,
+      "preprocess_ms": 44.660835000058796,
+      "orig_tokens": 1904,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3702726080000502
+  }
+}

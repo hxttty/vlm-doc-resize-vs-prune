@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "sources": {
+    "DocVQA": {
+      "repo": "lmms-lab/DocVQA",
+      "config": "DocVQA",
+      "split": "validation",
+      "fingerprint": "f41f041762d91a04",
+      "size": 5349
+    },
+    "ChartQA": {
+      "repo": "lmms-lab/ChartQA",
+      "config": null,
+      "split": "test",
+      "fingerprint": "c22391d4590cdabc",
+      "size": 2500
+    },
+    "OCRBench": {
+      "repo": "echo840/OCRBench",
+      "config": null,
+      "split": "test",
+      "fingerprint": "7c901312e5ea5858",
+      "size": 1000
+    },
+    "TextVQA": {
+      "repo": "lmms-lab/textvqa",
+      "config": null,
+      "split": "validation",
+      "fingerprint": "fb504e347737c31a",
+      "size": 5000
+    },
+    "ChartQA_val": {
+      "repo": "HuggingFaceM4/ChartQA",
+      "config": null,
+      "split": "val",
+      "fingerprint": "e68c7aa8cf10bfeb",
+      "size": 1920
+    }
+  },
+  "legacy_sha256": "ec24ef4e2dd6954587168502f0902a8f06857c594911b537f971a31755ee126c",
+  "density": "Mean luminance range in 8x8 blocks of a bilinear 128x128 grayscale thumbnail",
+  "calibration": "Image column only: 22 DocVQA validation, 21 ChartQA val, 21 TextVQA validation. Excluded all OCRBench-1000, legacy, panel and extra-tail RGB hashes."
+}

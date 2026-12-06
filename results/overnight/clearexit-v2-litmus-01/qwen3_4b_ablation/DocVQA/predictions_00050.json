@@ -1,0 +1,192 @@
+{
+  "398": {
+    "geoprune_pre_merger_50": {
+      "prediction": "33",
+      "original_tokens": 3763,
+      "kept_tokens": 1882,
+      "kept_ratio": 0.5001328727079458,
+      "model_ttft_ms": 1142.2237548828125,
+      "prefill_wall_ms": 1142.3087980000446,
+      "vit_ms": 809.0654907226562,
+      "llm_prefill_ms": 330.1929016113281,
+      "generation_wall_ms": 1264.7824809999975,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9228.06591796875,
+      "preprocess_ms": 88.1599610000876,
+      "orig_tokens": 3763,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3725044319999142
+  },
+  "4279": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Learnings",
+      "original_tokens": 3604,
+      "kept_tokens": 1802,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1077.200927734375,
+      "prefill_wall_ms": 1077.2929889999432,
+      "vit_ms": 752.5253295898438,
+      "llm_prefill_ms": 321.6291809082031,
+      "generation_wall_ms": 1201.8203000000085,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9196.18701171875,
+      "preprocess_ms": 84.71799300002658,
+      "orig_tokens": 3604,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.304114428000048
+  },
+  "86": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Dr. Joseph C. Hwang",
+      "original_tokens": 6767,
+      "kept_tokens": 3384,
+      "kept_ratio": 0.5000738879858135,
+      "model_ttft_ms": 2599.2294921875,
+      "prefill_wall_ms": 2599.339772999997,
+      "vit_ms": 1992.2615966796875,
+      "llm_prefill_ms": 603.0551147460938,
+      "generation_wall_ms": 3024.673430000007,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9830.34619140625,
+      "preprocess_ms": 181.06744500005334,
+      "orig_tokens": 6767,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 3.2925632580000865
+  },
+  "4479": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Bonnie Reese, Mary Ann Usrey",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1106.4364013671875,
+      "prefill_wall_ms": 1106.5288589999227,
+      "vit_ms": 778.0361938476562,
+      "llm_prefill_ms": 325.50299072265625,
+      "generation_wall_ms": 1606.062907999899,
+      "generated_tokens": 8,
+      "peak_vram_mib": 9217.439453125,
+      "preprocess_ms": 94.37319800008481,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.7188515079999434
+  },
+  "4707": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Yes",
+      "original_tokens": 3850,
+      "kept_tokens": 1925,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1174.4573974609375,
+      "prefill_wall_ms": 1174.552710999933,
+      "vit_ms": 835.968017578125,
+      "llm_prefill_ms": 335.4972229003906,
+      "generation_wall_ms": 1237.1656330000178,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9245.5087890625,
+      "preprocess_ms": 96.60752699994646,
+      "orig_tokens": 3850,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3919759320000367
+  },
+  "3590": {
+    "geoprune_pre_merger_50": {
+      "prediction": "4.5.2",
+      "original_tokens": 3604,
+      "kept_tokens": 1802,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1073.7239990234375,
+      "prefill_wall_ms": 1073.8200999999208,
+      "vit_ms": 751.1234741210938,
+      "llm_prefill_ms": 319.6907653808594,
+      "generation_wall_ms": 1384.477889999971,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9196.18701171875,
+      "preprocess_ms": 83.92937799999345,
+      "orig_tokens": 3604,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.5289184060000025
+  },
+  "4733": {
+    "geoprune_pre_merger_50": {
+      "prediction": "where foaming is likely to occur",
+      "original_tokens": 3905,
+      "kept_tokens": 1953,
+      "kept_ratio": 0.5001280409731114,
+      "model_ttft_ms": 1194.871826171875,
+      "prefill_wall_ms": 1194.9645159999136,
+      "vit_ms": 852.0724487304688,
+      "llm_prefill_ms": 339.8287353515625,
+      "generation_wall_ms": 1626.7084589999286,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9256.53662109375,
+      "preprocess_ms": 90.90022800000952,
+      "orig_tokens": 3905,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.7772728200000074
+  },
+  "4661": {
+    "geoprune_pre_merger_50": {
+      "prediction": "ATTACHMENT",
+      "original_tokens": 3905,
+      "kept_tokens": 1953,
+      "kept_ratio": 0.5001280409731114,
+      "model_ttft_ms": 1197.0389404296875,
+      "prefill_wall_ms": 1197.1375569999054,
+      "vit_ms": 853.91455078125,
+      "llm_prefill_ms": 340.1134033203125,
+      "generation_wall_ms": 1384.2439659999854,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9256.53662109375,
+      "preprocess_ms": 102.0432579999806,
+      "orig_tokens": 3905,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5319024860000354
+  },
+  "2223": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Discussion",
+      "original_tokens": 3976,
+      "kept_tokens": 1988,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1224.8929443359375,
+      "prefill_wall_ms": 1224.9870300000794,
+      "vit_ms": 876.3238525390625,
+      "llm_prefill_ms": 345.5119323730469,
+      "generation_wall_ms": 1288.5509080000475,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9270.77001953125,
+      "preprocess_ms": 118.00791500002106,
+      "orig_tokens": 3976,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4705672869999944
+  },
+  "2702": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Ireland",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1111.5509033203125,
+      "prefill_wall_ms": 1111.6406830000187,
+      "vit_ms": 781.549560546875,
+      "llm_prefill_ms": 327.0205383300781,
+      "generation_wall_ms": 1240.2375430000347,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9217.439453125,
+      "preprocess_ms": 94.76285700009157,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.354459023000004
+  }
+}

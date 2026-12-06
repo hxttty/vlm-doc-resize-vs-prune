@@ -1,0 +1,192 @@
+{
+  "686": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1.25, 2.5, 0.625, 0",
+      "original_tokens": 918,
+      "kept_tokens": 459,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 231.4764404296875,
+      "prefill_wall_ms": 231.54435700007525,
+      "vit_ms": 119.15058898925781,
+      "llm_prefill_ms": 110.14041900634766,
+      "generation_wall_ms": 1414.5053860000871,
+      "generated_tokens": 19,
+      "peak_vram_mib": 8657.6650390625,
+      "preprocess_ms": 22.809851000033632,
+      "orig_tokens": 918,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4426188290000255
+  },
+  "322": {
+    "geoprune_pre_merger_50": {
+      "prediction": "CARRALL",
+      "original_tokens": 64,
+      "kept_tokens": 32,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.26649475097656,
+      "prefill_wall_ms": 94.32049999998071,
+      "vit_ms": 26.13145637512207,
+      "llm_prefill_ms": 66.22096252441406,
+      "generation_wall_ms": 276.6014369999539,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8488.07275390625,
+      "preprocess_ms": 3.3315609999817752,
+      "orig_tokens": 64,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.28107558099998187
+  },
+  "580": {
+    "geoprune_pre_merger_50": {
+      "prediction": "362.05",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 120.2706527709961,
+      "prefill_wall_ms": 120.33178600006522,
+      "vit_ms": 49.9128303527832,
+      "llm_prefill_ms": 68.46463775634766,
+      "generation_wall_ms": 484.92358200007857,
+      "generated_tokens": 6,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.204835000057756,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.4988628740001104
+  },
+  "273": {
+    "geoprune_pre_merger_50": {
+      "prediction": "hetha",
+      "original_tokens": 72,
+      "kept_tokens": 36,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.49520111083984,
+      "prefill_wall_ms": 93.54815799997596,
+      "vit_ms": 26.32601547241211,
+      "llm_prefill_ms": 65.40806579589844,
+      "generation_wall_ms": 274.8209760000009,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8488.771484375,
+      "preprocess_ms": 3.698038999914388,
+      "orig_tokens": 72,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.27934098499997617
+  },
+  "146": {
+    "geoprune_pre_merger_50": {
+      "prediction": "springs",
+      "original_tokens": 253,
+      "kept_tokens": 127,
+      "kept_ratio": 0.5019762845849802,
+      "model_ttft_ms": 102.74527740478516,
+      "prefill_wall_ms": 102.80015600005754,
+      "vit_ms": 34.072608947753906,
+      "llm_prefill_ms": 66.68697357177734,
+      "generation_wall_ms": 223.85334500006593,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8524.33544921875,
+      "preprocess_ms": 8.162825999988854,
+      "orig_tokens": 253,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.2343993550000505
+  },
+  "220": {
+    "geoprune_pre_merger_50": {
+      "prediction": "10628",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.53968048095703,
+      "prefill_wall_ms": 93.58668100003342,
+      "vit_ms": 26.33830451965332,
+      "llm_prefill_ms": 65.4571533203125,
+      "generation_wall_ms": 396.4987329999303,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8488.705078125,
+      "preprocess_ms": 3.7198619999117,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.40107328200008396
+  },
+  "863": {
+    "geoprune_pre_merger_50": {
+      "prediction": "20 mg",
+      "original_tokens": 143,
+      "kept_tokens": 72,
+      "kept_ratio": 0.5034965034965035,
+      "model_ttft_ms": 97.08377838134766,
+      "prefill_wall_ms": 97.14035100000729,
+      "vit_ms": 29.57619285583496,
+      "llm_prefill_ms": 65.75308990478516,
+      "generation_wall_ms": 278.13180999999076,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8502.28125,
+      "preprocess_ms": 5.7860670000309256,
+      "orig_tokens": 143,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.28573216000006596
+  },
+  "721": {
+    "geoprune_pre_merger_50": {
+      "prediction": "HIGH FIVE ENTERPRISE",
+      "original_tokens": 3796,
+      "kept_tokens": 1898,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1153.7850341796875,
+      "prefill_wall_ms": 1153.87383399991,
+      "vit_ms": 814.25,
+      "llm_prefill_ms": 336.28057861328125,
+      "generation_wall_ms": 1519.5873839999194,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9234.681640625,
+      "preprocess_ms": 87.77271600001768,
+      "orig_tokens": 3796,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.622627906000048
+  },
+  "994": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$\\frac { 1 } { x + y } = \\frac { 1 } { 2 }$$",
+      "original_tokens": 77,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5064935064935064,
+      "model_ttft_ms": 93.82777404785156,
+      "prefill_wall_ms": 93.88214099999459,
+      "vit_ms": 26.52979278564453,
+      "llm_prefill_ms": 65.50527954101562,
+      "generation_wall_ms": 1544.6304170000076,
+      "generated_tokens": 24,
+      "peak_vram_mib": 8491.32861328125,
+      "preprocess_ms": 3.8053429999536093,
+      "orig_tokens": 77,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5492954029999737
+  },
+  "794": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Lorillard Tobacco Company",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 176.9208984375,
+      "prefill_wall_ms": 177.00455800002146,
+      "vit_ms": 91.6305923461914,
+      "llm_prefill_ms": 83.27986907958984,
+      "generation_wall_ms": 480.95267999997304,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 18.87941300003604,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5032997690000229
+  }
+}

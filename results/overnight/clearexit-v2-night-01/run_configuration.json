@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "quick_smoke": false,
+  "backend": "sdpa",
+  "code_sha256": "7312e594ff6f08538df2078eee6ec1aa88bf2c84cb469ba965fef1a4d0fdd1fd"
+}

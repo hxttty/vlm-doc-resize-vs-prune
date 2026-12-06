@@ -1,0 +1,3810 @@
+{
+  "seed": 42,
+  "requested": 200,
+  "repo": "lmms-lab/textvqa",
+  "config": null,
+  "split": "validation",
+  "fingerprint": "fb504e347737c31a",
+  "rows": [
+    {
+      "id": "1383",
+      "image_sha256": "dcdf831fd6914dd3682a282cef22edb6fb185ddc91936f9fb6381e4247332588",
+      "source": "",
+      "category": "",
+      "question": "what type of laptop is this?\nAnswer with just the answer.",
+      "answers": [
+        "macbook air",
+        "macbook",
+        "macbook air",
+        "macbook air",
+        "macbook air",
+        "macbook air",
+        "macbook air",
+        "macbook air",
+        "macbook air",
+        "macbook air"
+      ]
+    },
+    {
+      "id": "1881",
+      "image_sha256": "84515910b3a5f07ce27054dede7bc62250f1c775847309a8f9222441fde5c9d6",
+      "source": "",
+      "category": "",
+      "question": "how many wheels does this van have?\nAnswer with just the answer.",
+      "answers": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "yebisu",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "id": "4901",
+      "image_sha256": "bf8def6c88e0492ab6eec803ed034ae04a6b9ec51797e300b44b31bc7b2c574b",
+      "source": "",
+      "category": "",
+      "question": "what county in alaska is this vehicle from based on its plates?\nAnswer with just the answer.",
+      "answers": [
+        "lithia",
+        "lithia",
+        "lithia",
+        "lithia",
+        "lithia",
+        "wonderful hobby life",
+        "usa",
+        "lithia",
+        "lithia",
+        "lithia"
+      ]
+    },
+    {
+      "id": "1524",
+      "image_sha256": "de69040e7d53d717e564fd4e6c7ff920728c6af6273245f2004e6e054e9e9623",
+      "source": "",
+      "category": "",
+      "question": "this is book material?\nAnswer with just the answer.",
+      "answers": [
+        "yes",
+        "unanswerable",
+        "yes",
+        "god",
+        "not a question",
+        "unanswerable",
+        "yes",
+        "not a question",
+        "yes",
+        "answering does not require reading text in the image"
+      ]
+    },
+    {
+      "id": "4654",
+      "image_sha256": "a5cfd6e5a3875ec1a1f0f2824751f1bed17b1ef9940f3ef0075bfb5a429652d0",
+      "source": "",
+      "category": "",
+      "question": "what kind of contents is in the soup?\nAnswer with just the answer.",
+      "answers": [
+        "chicken noodle soup",
+        "chicken noodle",
+        "condensed",
+        "chicken noodle soup",
+        "chicken noodle",
+        "chicken noodle soup",
+        "chicken noodle soup",
+        "chicken noodle",
+        "chicken noodle",
+        "chicken noodle soup"
+      ]
+    },
+    {
+      "id": "960",
+      "image_sha256": "33c0e08b097f3cce7158d06dd5db45c773a5ebc455362fedbbe746ea20012abc",
+      "source": "",
+      "category": "",
+      "question": "what brand is the watch?\nAnswer with just the answer.",
+      "answers": [
+        "ice",
+        "ice",
+        "ice",
+        "ce",
+        "ice",
+        "ice",
+        "ice",
+        "ice",
+        "ice",
+        "ice"
+      ]
+    },
+    {
+      "id": "431",
+      "image_sha256": "916eb03ce03170919bed64c6cafc3a1f196bd27eeaab8c62b0926ab824b8783b",
+      "source": "",
+      "category": "",
+      "question": "what beer is that?\nAnswer with just the answer.",
+      "answers": [
+        "dolita",
+        "bolita",
+        "dolita",
+        "bolita",
+        "bolita",
+        "cigar city",
+        "bolita",
+        "bolita",
+        "bolita",
+        "bonita"
+      ]
+    },
+    {
+      "id": "376",
+      "image_sha256": "b80fef5ebbcbb46ce113f3169c7c564ba6137802442a221a5c9d36df97790f5e",
+      "source": "",
+      "category": "",
+      "question": "what company makes this beer?\nAnswer with just the answer.",
+      "answers": [
+        "united stereo tapes",
+        "black beer",
+        "monteith's",
+        "monteiths",
+        "monteith's",
+        "monteith's brewing co.",
+        "monteith's brewing co.",
+        "monteith's brewing co.",
+        "monteith's brewing co",
+        "monteith's"
+      ]
+    },
+    {
+      "id": "297",
+      "image_sha256": "579f4832c3a43ff6b5365a77217a2725688d60c649133dc7997b6d41a308bc8e",
+      "source": "",
+      "category": "",
+      "question": "who makes this watch?\nAnswer with just the answer.",
+      "answers": [
+        "natan",
+        "natan",
+        "natan",
+        "natan",
+        "natan",
+        "natan",
+        "natan",
+        "natan",
+        "natan",
+        "natan"
+      ]
+    },
+    {
+      "id": "716",
+      "image_sha256": "b17612982a4858c2dc21a617da6df3eed9bc8bcc55ee22f5a52ca4d6eed9b11d",
+      "source": "",
+      "category": "",
+      "question": "what was this chicken raised without?\nAnswer with just the answer.",
+      "answers": [
+        "antibiotics",
+        "antibiotics",
+        "antibiotics",
+        "antibiotics",
+        "antibiotics",
+        "antibiotics",
+        "antibiotics",
+        "antibiotics",
+        "antibotics",
+        "antibiotics"
+      ]
+    },
+    {
+      "id": "3987",
+      "image_sha256": "6a45ad675939b97ca6fbb013be00969c3c875fd02e5b5197a1bc90a461d0bae1",
+      "source": "",
+      "category": "",
+      "question": "which assembly area is this?\nAnswer with just the answer.",
+      "answers": [
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23"
+      ]
+    },
+    {
+      "id": "1334",
+      "image_sha256": "34856837a5567c6993334da790bc1e4aec2438c0df43de31e24fa62fd6abedc2",
+      "source": "",
+      "category": "",
+      "question": "what number is orange on the right?\nAnswer with just the answer.",
+      "answers": [
+        "9",
+        "9",
+        "9",
+        "3",
+        "4",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "id": "1173",
+      "image_sha256": "cc4f99815f43ba2eef40179d00292b54ff26c9baadda5be935d0488ec0af7aad",
+      "source": "",
+      "category": "",
+      "question": "what city is on this paper?\nAnswer with just the answer.",
+      "answers": [
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax",
+        "fairfax"
+      ]
+    },
+    {
+      "id": "1859",
+      "image_sha256": "09ea7b5fb296db6eefeb228aed5505359f1bc2a9b040858b6f53cce2a70c1409",
+      "source": "",
+      "category": "",
+      "question": "what time is on the clock?\nAnswer with just the answer.",
+      "answers": [
+        "4:02",
+        "12:20",
+        "4:04",
+        "answering does not require reading text in the image",
+        "1:20",
+        "4:03",
+        "4:03",
+        "4:02 pm",
+        "4:02",
+        "4:04"
+      ]
+    },
+    {
+      "id": "4175",
+      "image_sha256": "da1eab62ecb4b89be766d0a7be68b6c98a07041501669d4959dda78bc561dca5",
+      "source": "",
+      "category": "",
+      "question": "what is this vehicle's license plate?\nAnswer with just the answer.",
+      "answers": [
+        "cyj650",
+        "cm ja58",
+        "cy j650",
+        "cy j650",
+        "cy j650",
+        "cy j568",
+        "cy j658",
+        "cyj650",
+        "cy j650",
+        "cy j658"
+      ]
+    },
+    {
+      "id": "4182",
+      "image_sha256": "57658619801fc8291923bc728be8c6d5ba0e816ca7716802a2a5fb297e020d1e",
+      "source": "",
+      "category": "",
+      "question": "what year is this wine?\nAnswer with just the answer.",
+      "answers": [
+        "2013",
+        "2013",
+        "2013",
+        "2013",
+        "2013",
+        "2013",
+        "2013",
+        "2013",
+        "2013",
+        "2013"
+      ]
+    },
+    {
+      "id": "1250",
+      "image_sha256": "11f6bd475ffb40649327813503b867c6fea2c9d41631e0cfb0811cd84a4b487c",
+      "source": "",
+      "category": "",
+      "question": "what is the brand of the watch?\nAnswer with just the answer.",
+      "answers": [
+        "raymond weil",
+        "raymond weil",
+        "raymond weil",
+        "raymond weil",
+        "raymond weil",
+        "raymond weil",
+        "american hard rubber co",
+        "raymond weil",
+        "raymond weil",
+        "raymond weil geneve"
+      ]
+    },
+    {
+      "id": "3161",
+      "image_sha256": "55a9022b2812c6fa634c5437c2f4bb2f87d78a1b78bef9ebdaaccb201300d252",
+      "source": "",
+      "category": "",
+      "question": "what number is on the fridge?\nAnswer with just the answer.",
+      "answers": [
+        "1081",
+        "1081",
+        "5",
+        "1081",
+        "1081",
+        "1081",
+        "1081",
+        "1081",
+        "1081",
+        "1081"
+      ]
+    },
+    {
+      "id": "1778",
+      "image_sha256": "40390c72b1cc86e78fb54c0e96cb67defe3d408afee29056dcb14b0774e0d645",
+      "source": "",
+      "category": "",
+      "question": "what is the name of the board game that is upside down?\nAnswer with just the answer.",
+      "answers": [
+        "family fun",
+        "family fun game",
+        "family fun",
+        "the family fun game",
+        "family fun",
+        "family fun",
+        "family fun",
+        "family fun",
+        "the family fun game",
+        "family fun"
+      ]
+    },
+    {
+      "id": "4856",
+      "image_sha256": "973b8387e427f411fdbaa8ccaec226d5c4334b74a73ff50addbf65dd8c02182c",
+      "source": "",
+      "category": "",
+      "question": "what is the brand of beeper?\nAnswer with just the answer.",
+      "answers": [
+        "airtouch",
+        "robert christgau",
+        "airtouch",
+        "air touch",
+        "airtouch",
+        "airtouch",
+        "airtouch",
+        "airtouch",
+        "air touch",
+        "airtouch"
+      ]
+    },
+    {
+      "id": "2229",
+      "image_sha256": "8566ac0cda60e6fc85fac187a122ce9cb548bb13a1417df3b32fb297e4e353e2",
+      "source": "",
+      "category": "",
+      "question": "what is the airline?\nAnswer with just the answer.",
+      "answers": [
+        "airasia",
+        "airasia",
+        "air asia",
+        "airasia zest",
+        "airasiazest",
+        "airasia zest",
+        "airasia",
+        "airasia",
+        "airasia",
+        "air asia"
+      ]
+    },
+    {
+      "id": "4888",
+      "image_sha256": "479c5dc28e9dea6113df446e94d3fc85709957c498ca69d1019f7ebd4c184b5e",
+      "source": "",
+      "category": "",
+      "question": "is this is a grocery store?\nAnswer with just the answer.",
+      "answers": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "id": "165",
+      "image_sha256": "20eebf3aad47c6d63943e251f399075972659d2eb1a1ef6757610ba675f9a8bd",
+      "source": "",
+      "category": "",
+      "question": "what is the man on the lefts jersey number?\nAnswer with just the answer.",
+      "answers": [
+        "the brand is fifa.",
+        "5",
+        "55",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "id": "2980",
+      "image_sha256": "5c2962950db9e555c42abc8cded80e9e17615fae1e9922f099301a54979a0297",
+      "source": "",
+      "category": "",
+      "question": "what is this game optimized for?\nAnswer with just the answer.",
+      "answers": [
+        "tablets",
+        "for tablets",
+        "tablets",
+        "tablets",
+        "tablets",
+        "tablets",
+        "for tablets",
+        "tablets",
+        "tablets",
+        "tablets"
+      ]
+    },
+    {
+      "id": "4531",
+      "image_sha256": "b3c426ad1f235024cd2c3a37141756d52f45032f272eb82aa3876f98e0dff051",
+      "source": "",
+      "category": "",
+      "question": "what brand is the girl's shoes?\nAnswer with just the answer.",
+      "answers": [
+        "nike",
+        "nike",
+        "nike",
+        "nike",
+        "nike",
+        "nike",
+        "nike",
+        "nike",
+        "nike",
+        "nike"
+      ]
+    },
+    {
+      "id": "1088",
+      "image_sha256": "95c3c3b58098a2806f42424ac05b0279788c53ae851b73605053a1c5d25e4240",
+      "source": "",
+      "category": "",
+      "question": "what is printed on the beam about 1 ton?\nAnswer with just the answer.",
+      "answers": [
+        "6-03",
+        "6-03",
+        "6-d3",
+        "1 ton",
+        "6-d3",
+        "6-03",
+        "6-d3",
+        "6-d3",
+        "6-d3",
+        "6-d3"
+      ]
+    },
+    {
+      "id": "4544",
+      "image_sha256": "45a98f24e79629050a75a473e4b6f2f773740a44667ff96815ead0af8b56acf7",
+      "source": "",
+      "category": "",
+      "question": "what year was this from?\nAnswer with just the answer.",
+      "answers": [
+        "2010",
+        "2010",
+        "2010",
+        "oris",
+        "2010",
+        "2010",
+        "2010",
+        "2010",
+        "2010",
+        "2010"
+      ]
+    },
+    {
+      "id": "2720",
+      "image_sha256": "4a46d0747d3468781b4ad30ddaadc3e1ecd35068504d3d7ebbaf906fdc06562e",
+      "source": "",
+      "category": "",
+      "question": "what is the word under the company name?\nAnswer with just the answer.",
+      "answers": [
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile",
+        "mobile"
+      ]
+    },
+    {
+      "id": "809",
+      "image_sha256": "c1f4fe36d6eba3900ab8a8a501fa01e9975b83d650fc7420376e37f40a011686",
+      "source": "",
+      "category": "",
+      "question": "what are the abbreviations in the lower left hand corner of the display?\nAnswer with just the answer.",
+      "answers": [
+        "nmst",
+        "nmst",
+        "nmst",
+        "nmst",
+        "nimst",
+        "nmst",
+        "nmst",
+        "nmst",
+        "nmst",
+        "nmst"
+      ]
+    },
+    {
+      "id": "833",
+      "image_sha256": "3b14abc1eea8d5a76349f5fff38605466df53a2f176e64c409c8cf8379cfbc83",
+      "source": "",
+      "category": "",
+      "question": "what number is on the shorts of the guy on the right?\nAnswer with just the answer.",
+      "answers": [
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16"
+      ]
+    },
+    {
+      "id": "1662",
+      "image_sha256": "5c03758f43f636f9b436a3903d275644ea90fe844faf40746bf2fafe8d983c85",
+      "source": "",
+      "category": "",
+      "question": "what is the time shown on the stopwatch?\nAnswer with just the answer.",
+      "answers": [
+        "14906",
+        "15",
+        "14906",
+        "11:40",
+        "1:49:06",
+        "11:40",
+        "14906",
+        "11:40",
+        "11:40",
+        "11:40"
+      ]
+    },
+    {
+      "id": "4516",
+      "image_sha256": "b87a1b220cf8294b7c9a8521a65569e5b037a09947797bd2230b76f92d28eba3",
+      "source": "",
+      "category": "",
+      "question": "what is the firsy letter of the forst nae on the wall?\nAnswer with just the answer.",
+      "answers": [
+        "l",
+        "l",
+        "l",
+        "unanswerable",
+        "l",
+        "l",
+        "l",
+        "lindsey",
+        "l",
+        "l"
+      ]
+    },
+    {
+      "id": "2333",
+      "image_sha256": "94dd90e4d19d5c3e72c9811becbda1118d59ea3616f5a61dcf29f39fed57cd5e",
+      "source": "",
+      "category": "",
+      "question": "what letter is shown before the heart on the yellow car?\nAnswer with just the answer.",
+      "answers": [
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "i",
+        "n",
+        "i",
+        "1",
+        "6499"
+      ]
+    },
+    {
+      "id": "1446",
+      "image_sha256": "3dd5c72f511ba77fc5a4472d05cbf42305730d62f6a615f443723f0ae55bd43f",
+      "source": "",
+      "category": "",
+      "question": "what postbox number is it?\nAnswer with just the answer.",
+      "answers": [
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18",
+        "sr1 18"
+      ]
+    },
+    {
+      "id": "3883",
+      "image_sha256": "4cfb149936e5b67bc442b1ecdb0b656248a28f32aa4a054259598c8437314d26",
+      "source": "",
+      "category": "",
+      "question": "who is playing the game?\nAnswer with just the answer.",
+      "answers": [
+        "red sox and yankees",
+        "red sox and yankees",
+        "new york yankees",
+        "red sox and yankees",
+        "red sox yankees",
+        "red sox and yankees",
+        "red sox, yankees",
+        "red sox and yankees",
+        "red sox yankees",
+        "red sox yankees"
+      ]
+    },
+    {
+      "id": "3207",
+      "image_sha256": "731ca4abe1406b72c93dfea8c8bbb1d734654e8338db7ba75d55a7ec8595188f",
+      "source": "",
+      "category": "",
+      "question": "what kind of watch is this?\nAnswer with just the answer.",
+      "answers": [
+        "ice",
+        "ice",
+        "ice",
+        "ice",
+        "ice",
+        "ice",
+        "ice",
+        "ice brand water resistant watch",
+        "ice",
+        "ice"
+      ]
+    },
+    {
+      "id": "998",
+      "image_sha256": "d3dd36ca9436c2e041351c3ec46a2a120650be053509b67b69f4bdfc590fce46",
+      "source": "",
+      "category": "",
+      "question": "what is her jersey number?\nAnswer with just the answer.",
+      "answers": [
+        "16",
+        "the jersey number is 16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16",
+        "16"
+      ]
+    },
+    {
+      "id": "371",
+      "image_sha256": "5a29f95c1eb96693dd5b7f77e1c03ca3749a1483c3386150cfc744880b7b9bca",
+      "source": "",
+      "category": "",
+      "question": "what is the sign for?\nAnswer with just the answer.",
+      "answers": [
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stopping global warming",
+        "stop",
+        "stop",
+        "global warming",
+        "stop",
+        "stop"
+      ]
+    },
+    {
+      "id": "15",
+      "image_sha256": "00585b962098b40fd4ecbe49dbb00509d966aea6cb69d431d4457c4e43e7dd4e",
+      "source": "",
+      "category": "",
+      "question": "what color are the letters on this sign?\nAnswer with just the answer.",
+      "answers": [
+        "red",
+        "red",
+        "red",
+        "first",
+        "red",
+        "red",
+        "red",
+        "reds",
+        "red",
+        "answering does not require reading text in the image"
+      ]
+    },
+    {
+      "id": "1078",
+      "image_sha256": "509d10c5c3ce9fcaa795c6ea6878f2b5a9981d9e944ecaa4eb287853aec12b30",
+      "source": "",
+      "category": "",
+      "question": "what is the train number?\nAnswer with just the answer.",
+      "answers": [
+        "6",
+        "6",
+        "2615",
+        "6",
+        "2615",
+        "6",
+        "6",
+        "6",
+        "2615",
+        "6"
+      ]
+    },
+    {
+      "id": "2471",
+      "image_sha256": "05af88608b10d6108c81fe6aabb3690cc6e37f44ab4d7d42f4fb9ae08c80f6c8",
+      "source": "",
+      "category": "",
+      "question": "what time is the watch showing?\nAnswer with just the answer.",
+      "answers": [
+        "7:29",
+        "7:29",
+        "7:29",
+        "7:29",
+        "7:09",
+        "7:28",
+        "7:29",
+        "7:29",
+        "9:29",
+        "7:29"
+      ]
+    },
+    {
+      "id": "2772",
+      "image_sha256": "0a44f8b40bd66d423ede4e0aff694b5576f3b7e4521cad123f8489d375c4a814",
+      "source": "",
+      "category": "",
+      "question": "who took this photo?\nAnswer with just the answer.",
+      "answers": [
+        "stewart medford",
+        "stewart medford",
+        "stewart medford",
+        "stewart medford",
+        "stewart medford",
+        "stewart medford",
+        "stewart medford",
+        "unanswerable",
+        "unanswerable",
+        "stewart medford"
+      ]
+    },
+    {
+      "id": "4386",
+      "image_sha256": "0d6aee7efbcd5dd0801e334f6ef3b88f24a68e23a3361871174685939e40d299",
+      "source": "",
+      "category": "",
+      "question": "what letter and numbers are on the tail of the orange plane?\nAnswer with just the answer.",
+      "answers": [
+        "f28",
+        "f28",
+        "f28",
+        "f",
+        "f 28",
+        "houston",
+        "f28",
+        "f28",
+        "f28",
+        "f28"
+      ]
+    },
+    {
+      "id": "3902",
+      "image_sha256": "23fb3a6d8859b5bdc3cdfd2ff01d65958fcdb37ea3f8c8ccf00d507be3b2aee8",
+      "source": "",
+      "category": "",
+      "question": "what is the seminar about?\nAnswer with just the answer.",
+      "answers": [
+        "information management",
+        "implementing building information management",
+        "openbim pavillion",
+        "openbim",
+        "openbim",
+        "implimenting business information management",
+        "implementing building information management",
+        "implementing building information management",
+        "openbim pavilion seminar",
+        "pavilian seminar programme"
+      ]
+    },
+    {
+      "id": "1347",
+      "image_sha256": "20023e3fb306e2d443079d90ba47c36cd039efd688446c7576d51819d42a9e5e",
+      "source": "",
+      "category": "",
+      "question": "what team is there?\nAnswer with just the answer.",
+      "answers": [
+        "usa triathlon",
+        "usa",
+        "usa",
+        "usa triathlon",
+        "usa",
+        "the usa triathlon team",
+        "west point",
+        "usa triathon",
+        "usa triathlon",
+        "no text in image"
+      ]
+    },
+    {
+      "id": "695",
+      "image_sha256": "1e36b6b0eaf93d911ddb55971c5f7b6acb097cb9e8ce8c2f79f997b5df0c7ca5",
+      "source": "",
+      "category": "",
+      "question": "what is the name on the jersey?\nAnswer with just the answer.",
+      "answers": [
+        "sluggerr",
+        "sluggerr",
+        "sluggerr",
+        "sluggerr",
+        "slugger",
+        "slugger",
+        "sluggerr",
+        "sluggerr",
+        "slugger",
+        "sluggerr"
+      ]
+    },
+    {
+      "id": "1916",
+      "image_sha256": "303723116093db76ec12193f0e9a31bef0c83db48a5aaa44513ad4ce4611a645",
+      "source": "",
+      "category": "",
+      "question": "what kind of rectifiers are in the product?\nAnswer with just the answer.",
+      "answers": [
+        "miniature glass passivated single-phase bridge rectifiers",
+        "9pm",
+        "bridge",
+        "single-phase bridge rectifiers",
+        "single-phase bridge",
+        "miniature glass passivated single-phase bridge",
+        "minature glass passivated single-phase bridge rectifiers",
+        "single phase",
+        "single phase",
+        "single phase bridge"
+      ]
+    },
+    {
+      "id": "4098",
+      "image_sha256": "2e5d2742f0dc4a3b04e4469fb530b402765fc8a8208bd262b40bbbb380239721",
+      "source": "",
+      "category": "",
+      "question": "what is the name of this beer?\nAnswer with just the answer.",
+      "answers": [
+        "sapporo",
+        "sapporo classic",
+        "sappora classic",
+        "sapporo classic",
+        "sapporo",
+        "sapporo classic",
+        "sapporo",
+        "classic",
+        "sapporo",
+        "sapporo classic"
+      ]
+    },
+    {
+      "id": "2311",
+      "image_sha256": "7d066ee5effc6143543a15b7922cc0cdb6ae240b4d29de014e968fa03121fcda",
+      "source": "",
+      "category": "",
+      "question": "what does the red sign on the right say?\nAnswer with just the answer.",
+      "answers": [
+        "sundow",
+        "sundown",
+        "sundown",
+        "sundown",
+        "sundown",
+        "sundown",
+        "sundwo welc",
+        "sundown",
+        "sundown",
+        "sundown welcome"
+      ]
+    },
+    {
+      "id": "933",
+      "image_sha256": "7517fd23454815e5bb969d388b68f3a2a06ce1acf3b69f20769fc8208baa5a6b",
+      "source": "",
+      "category": "",
+      "question": "what brand is this watch?\nAnswer with just the answer.",
+      "answers": [
+        "rolex",
+        "rolex",
+        "rolex",
+        "rolex",
+        "rolex",
+        "rolex",
+        "rolex",
+        "rolex",
+        "rolex",
+        "roi"
+      ]
+    },
+    {
+      "id": "630",
+      "image_sha256": "be1df65ad9cce9897ca824d3646a15ef0362a9b23e2d700f9ecdc35be50c08ac",
+      "source": "",
+      "category": "",
+      "question": "is the kindle paperwhite an electronic device for students?\nAnswer with just the answer.",
+      "answers": [
+        "answering does not require reading text in the image",
+        "yes",
+        "unanswerable",
+        "yes",
+        "unanswerable",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "yes",
+        "kindle"
+      ]
+    },
+    {
+      "id": "3992",
+      "image_sha256": "b8dee8288279c120f5b8ef4850dcf9fedcc09a6ab374b318c7ae225f5f5faa7c",
+      "source": "",
+      "category": "",
+      "question": "what is the first website advertised on the book?\nAnswer with just the answer.",
+      "answers": [
+        "hanakdrawing.cc",
+        "hanokdrawing.cc",
+        "kozaza.com",
+        "hanokdrawing.cc",
+        "withkozaza.com",
+        "hanokdrawing.cc",
+        "kozaza.com",
+        "kozaza.com",
+        "hanokdrawing.cc",
+        "honokdrawing.cc"
+      ]
+    },
+    {
+      "id": "1850",
+      "image_sha256": "b5ee81e695333387c298e5eea287e205aa58aca66368fff190805d3fc11694ae",
+      "source": "",
+      "category": "",
+      "question": "how many players can you be able to see?\nAnswer with just the answer.",
+      "answers": [
+        "answering does not require reading text in the image",
+        "3",
+        "answering does not require reading text in the image",
+        "3",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "not a question",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": "155",
+      "image_sha256": "ce17eb584afa030023caf1394912d733ff5a4c4147bce294f0d8276d117bcf1e",
+      "source": "",
+      "category": "",
+      "question": "where is jack daniels made?\nAnswer with just the answer.",
+      "answers": [
+        "unanswerable",
+        "tennessee",
+        "tennesse",
+        "unanswerable",
+        "tennesse",
+        "tennessee",
+        "tennessee",
+        "tennessee",
+        "tennessee",
+        "answering does not require reading text in the image"
+      ]
+    },
+    {
+      "id": "2884",
+      "image_sha256": "2c64679634622b07027a160b599f91fae425a814d6fe0f498ea1d5e0e59024a7",
+      "source": "",
+      "category": "",
+      "question": "what team is at bat?\nAnswer with just the answer.",
+      "answers": [
+        "navy",
+        "navy",
+        "army",
+        "army",
+        "army",
+        "army",
+        "navy",
+        "navy",
+        "unanswerable",
+        "navy"
+      ]
+    },
+    {
+      "id": "1668",
+      "image_sha256": "44d463b93415fa015f693912b5c4cc11e149df3b68d323e222157896b50ad152",
+      "source": "",
+      "category": "",
+      "question": "what does bienvenue mean?\nAnswer with just the answer.",
+      "answers": [
+        "welcome",
+        "welcome",
+        "welcome",
+        "welcome",
+        "welcome",
+        "rail canada",
+        "welcome",
+        "beer",
+        "welcome",
+        "answering does not require reading text in the image"
+      ]
+    },
+    {
+      "id": "492",
+      "image_sha256": "a6099b621f99461934414b20eb02c62b1f1411611be65cfcaac1ef9ca2df71e2",
+      "source": "",
+      "category": "",
+      "question": "who manufactures this product?\nAnswer with just the answer.",
+      "answers": [
+        "chromecast",
+        "google",
+        "google",
+        "google",
+        "google",
+        "google",
+        "chromecast",
+        "google",
+        "google",
+        "google"
+      ]
+    },
+    {
+      "id": "4755",
+      "image_sha256": "6c86429581be529584ffbea3b771aa140bd4f82e538c8141cbe3371e68d3ab65",
+      "source": "",
+      "category": "",
+      "question": "what is it nice to be?\nAnswer with just the answer.",
+      "answers": [
+        "important",
+        "important",
+        "important",
+        "important",
+        "important",
+        "important",
+        "it's nice to be important",
+        "important",
+        "important",
+        "important"
+      ]
+    },
+    {
+      "id": "2623",
+      "image_sha256": "187c03027e2f04762a0663f37f114c561b370d6f91ae12c3a1efa1aef6c2c220",
+      "source": "",
+      "category": "",
+      "question": "em mobile one of the type?\nAnswer with just the answer.",
+      "answers": [
+        "no text in image",
+        "unanswerable",
+        "yes",
+        "mouse",
+        "yes",
+        "not a question",
+        "unanswerable",
+        "unanswerable",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "id": "1194",
+      "image_sha256": "d5755bb66590b8b7df91a201f75a53db58e86e74a87384e5844caf7eb4f25c1d",
+      "source": "",
+      "category": "",
+      "question": "whats the product name on the front display?\nAnswer with just the answer.",
+      "answers": [
+        "hydroxycut",
+        "hydroxycut",
+        "hydroxycut",
+        "hydroxycut",
+        "hydroxycut",
+        "hydroxy cut",
+        "hydroxycut",
+        "hydroxycut",
+        "hydroxycut",
+        "hydroxycut"
+      ]
+    },
+    {
+      "id": "1181",
+      "image_sha256": "0beb2462aa4f689ca2b3b559a66e3db160df1c49464a6d889b007b9e7e3ec9d6",
+      "source": "",
+      "category": "",
+      "question": "what's the address of the store?\nAnswer with just the answer.",
+      "answers": [
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way",
+        "400 commons way"
+      ]
+    },
+    {
+      "id": "4883",
+      "image_sha256": "adf71bc1ff730327fcee434676beb3ea563e5ee2162c4a2440799b42d4ab91ba",
+      "source": "",
+      "category": "",
+      "question": "what time is shown on the watch?\nAnswer with just the answer.",
+      "answers": [
+        "3:05",
+        "3:05",
+        "3:05",
+        "3:05",
+        "3:05",
+        "3:05",
+        "3:05",
+        "3:05",
+        "3:05",
+        "11:50"
+      ]
+    },
+    {
+      "id": "4707",
+      "image_sha256": "a3e53301d3b6e11815dc7b62ede4235ac1aba101ba1c68cc2a624a3c1a623868",
+      "source": "",
+      "category": "",
+      "question": "what book is this?\nAnswer with just the answer.",
+      "answers": [
+        "the cuckoo's calling",
+        "the cucoos calling",
+        "the cuckoo's calling",
+        "the cuckoo's calling",
+        "the cuckoo's calling",
+        "10:30",
+        "the cuckoo's calling",
+        "the cuckoo's calling",
+        "the cuckoo's calling",
+        "the cuckoo's calling"
+      ]
+    },
+    {
+      "id": "3564",
+      "image_sha256": "e7214ce5fd17f9b6cec1c472cfc69051c55c0ba567900172fdb8564549984555",
+      "source": "",
+      "category": "",
+      "question": "what brand of phone is this?\nAnswer with just the answer.",
+      "answers": [
+        "apple",
+        "iphone",
+        "iphone",
+        "iphone",
+        "iphone",
+        "iphone",
+        "iphone",
+        "apple.",
+        "iphone",
+        "iphone"
+      ]
+    },
+    {
+      "id": "4590",
+      "image_sha256": "ca2d03743654026a962248c18e4c51f3ad6a4f43d80af14810ba76cf6f53b4a5",
+      "source": "",
+      "category": "",
+      "question": "what is written in red on the top of the pic?\nAnswer with just the answer.",
+      "answers": [
+        "now leaving",
+        "now leaving",
+        "now leavin",
+        "now leaving",
+        "now leaving",
+        "now leaving",
+        "now learning",
+        "now leaving",
+        "now leaving",
+        "now leaving"
+      ]
+    },
+    {
+      "id": "1759",
+      "image_sha256": "55fa09d68d0238fa5c8b82f4bfc5d5b879cce76e2ee2b2ccbf4958cddd9626cb",
+      "source": "",
+      "category": "",
+      "question": "what is the name of the train?\nAnswer with just the answer.",
+      "answers": [
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa",
+        "fepasa"
+      ]
+    },
+    {
+      "id": "3838",
+      "image_sha256": "a51314961e39a2ab125b3310c1fdb2f51f732965a3dddb6e16ea716c97956b06",
+      "source": "",
+      "category": "",
+      "question": "what is the name of the website?\nAnswer with just the answer.",
+      "answers": [
+        "guardian.co.uk",
+        "the fiver",
+        "the fiver",
+        "guardian.co",
+        "guardian.co.uk",
+        "the fiver",
+        "the fiver",
+        "the fiver",
+        "the fiver",
+        "the fiver"
+      ]
+    },
+    {
+      "id": "4486",
+      "image_sha256": "72fc61cc4b8a96184687446635bd32fe391ae30fa6045e31f63004be2849ab01",
+      "source": "",
+      "category": "",
+      "question": "what is written on the white car?\nAnswer with just the answer.",
+      "answers": [
+        "polis",
+        "polis",
+        "polis",
+        "polis",
+        "polis",
+        "polis",
+        "polis",
+        "polis",
+        "polis",
+        "polis"
+      ]
+    },
+    {
+      "id": "18",
+      "image_sha256": "ff99c141edc3c00639d7d13f3b2a21da60ac46a7395d52c4ca1b1e2913b8e86e",
+      "source": "",
+      "category": "",
+      "question": "how many items can you get for $5?\nAnswer with just the answer.",
+      "answers": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3 for $5",
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "id": "2149",
+      "image_sha256": "8bc741be44b9c48a3debd09ad9b56c57a15c499af2f417dd04771836f7f5b03e",
+      "source": "",
+      "category": "",
+      "question": "which letters are written at the bottom left of the left monitor?\nAnswer with just the answer.",
+      "answers": [
+        "der-df",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "der-df",
+        "der-df",
+        "unanswerable",
+        "der"
+      ]
+    },
+    {
+      "id": "2621",
+      "image_sha256": "341a125befc66f38d618e57bac06b2703edfa3c745dbfc01098d4f15c31cac79",
+      "source": "",
+      "category": "",
+      "question": "what are the bubble numbers on the white board?\nAnswer with just the answer.",
+      "answers": [
+        "wealth, health, happiness",
+        "1 2 3",
+        "1 2 3",
+        "1, 2, and 3",
+        "1 2 3",
+        "1 2 3",
+        "1,2,3",
+        "1 2 3",
+        "1,2 and 3",
+        "1,2,3"
+      ]
+    },
+    {
+      "id": "2581",
+      "image_sha256": "e8ad3eb9ecc683769926308ac534f3e534e82d5dbaec6f6eaaf8ea5ac5ae94b6",
+      "source": "",
+      "category": "",
+      "question": "what is the name of the firework?\nAnswer with just the answer.",
+      "answers": [
+        "golden dawn",
+        "golden dawn",
+        "golden dawn",
+        "golden dawn",
+        "golden dawn",
+        "men shun",
+        "golden dawn",
+        "golden dawn",
+        "golden dawn",
+        "golden dawn"
+      ]
+    },
+    {
+      "id": "4682",
+      "image_sha256": "b85a4b1393aee47c1d97e39bac6303daa0662941b9a34daa6a4170abc20af0db",
+      "source": "",
+      "category": "",
+      "question": "when is the open day?\nAnswer with just the answer.",
+      "answers": [
+        "saturday july 4th",
+        "saturday, july 4 11am-5pm",
+        "saturday, july 4",
+        "saturday",
+        "saturday",
+        "saturday july 4th",
+        "saturday july 5",
+        "24 january 1833",
+        "saturday july 4",
+        "saturday, july 4"
+      ]
+    },
+    {
+      "id": "1740",
+      "image_sha256": "9342f0b987917096d44c6e43943fce93f4e852e28099d1f748bf287973ef6d07",
+      "source": "",
+      "category": "",
+      "question": "when is this band orbiting your town?\nAnswer with just the answer.",
+      "answers": [
+        "the lisa debereditis bana",
+        "tonight",
+        "tonight",
+        "tonight",
+        "tonight",
+        "tonight",
+        "tonight",
+        "tonight",
+        "tonight",
+        "the lisa deberedictis"
+      ]
+    },
+    {
+      "id": "1453",
+      "image_sha256": "1a2c7fbcb56649638f4f2141486d28dc1da5bdddef72b6f2dfba62c457e926c1",
+      "source": "",
+      "category": "",
+      "question": "what is the number on the player on the right?\nAnswer with just the answer.",
+      "answers": [
+        "45",
+        "43",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "45",
+        "43",
+        "45"
+      ]
+    },
+    {
+      "id": "4241",
+      "image_sha256": "1f61d59e6d98d6e43b0b1904af14532bc516ee4f3ebb7266c8465c8be24c6c5c",
+      "source": "",
+      "category": "",
+      "question": "what type of beer is in green?\nAnswer with just the answer.",
+      "answers": [
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "pale ale",
+        "epic pale ale"
+      ]
+    },
+    {
+      "id": "4446",
+      "image_sha256": "83718a6edbed848ff0926e5af46e8ca02feef8fa14855bf75a91367f55fea3ba",
+      "source": "",
+      "category": "",
+      "question": "what is this players number?\nAnswer with just the answer.",
+      "answers": [
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "id": "4765",
+      "image_sha256": "8f38ee143214a47f951411ce2a6b67c2241bf1bfb6221374f895c81a5a2b8b7c",
+      "source": "",
+      "category": "",
+      "question": "what letter is the last letter?\nAnswer with just the answer.",
+      "answers": [
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s",
+        "s"
+      ]
+    },
+    {
+      "id": "3768",
+      "image_sha256": "2218d1e635863097fcf2e3a1d18bb9681bb81824f89d3b083a0a94fc8ded31b2",
+      "source": "",
+      "category": "",
+      "question": "what is the name on the building?\nAnswer with just the answer.",
+      "answers": [
+        "galeria kaufhof",
+        "galeria",
+        "galeria",
+        "galeria",
+        "galeria",
+        "baleria",
+        "galeria",
+        "baleria",
+        "galeria",
+        "galeria"
+      ]
+    },
+    {
+      "id": "1199",
+      "image_sha256": "42518e8d9290ec0988622f6252d0dd40599d62ccda265c6df1443b0ef526a2d4",
+      "source": "",
+      "category": "",
+      "question": "what kind of writing is this?\nAnswer with just the answer.",
+      "answers": [
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "graffiti",
+        "answering does not require reading text in the image",
+        "unanswerable",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "graffiti",
+        "graffiti",
+        "unanswerable"
+      ]
+    },
+    {
+      "id": "1617",
+      "image_sha256": "3f4c09cdc52f3f622d36c16043d5951dd97d4993b8f298b230d89a5c6ced49c3",
+      "source": "",
+      "category": "",
+      "question": "how much does this book cost?\nAnswer with just the answer.",
+      "answers": [
+        "2.99",
+        "2.99",
+        "2.99",
+        "$2.99",
+        "$2.99",
+        "kp",
+        "2.99",
+        "$2.99",
+        "$2.99",
+        "$2.99"
+      ]
+    },
+    {
+      "id": "238",
+      "image_sha256": "8b199394c4888ab2dfce269314d4e8e2821d8b29fd3042d85cfe340c95efee07",
+      "source": "",
+      "category": "",
+      "question": "what movie is this from?\nAnswer with just the answer.",
+      "answers": [
+        "007",
+        "007",
+        "007",
+        "007",
+        "007",
+        "007",
+        "james bond",
+        "james bond 007",
+        "007",
+        "007"
+      ]
+    },
+    {
+      "id": "2436",
+      "image_sha256": "e8c3afcf3d321793cca58d6c38afcb69a9b0fc902572fafb5f858534817f41c9",
+      "source": "",
+      "category": "",
+      "question": "what color is the letter c on?\nAnswer with just the answer.",
+      "answers": [
+        "orange",
+        "orange",
+        "orange",
+        "orange",
+        "orange",
+        "orange",
+        "orange",
+        "orange",
+        "orange",
+        "answering does not require reading text in the image"
+      ]
+    },
+    {
+      "id": "4846",
+      "image_sha256": "53a915dac76b8c0311c0ae08aa15ab55e79c0dad089d843765187a5161d6756d",
+      "source": "",
+      "category": "",
+      "question": "what are all teachers?\nAnswer with just the answer.",
+      "answers": [
+        "learners",
+        "learners",
+        "learners",
+        "learners",
+        "learners",
+        "learners",
+        "learners",
+        "learners",
+        "learners",
+        "learners"
+      ]
+    },
+    {
+      "id": "3121",
+      "image_sha256": "02f6f601d65eb90aecbdb86104a92c30f23a87a30a2a62d06849f3cacc5e3251",
+      "source": "",
+      "category": "",
+      "question": "who wrote this book?\nAnswer with just the answer.",
+      "answers": [
+        "mattilda bernstein sycamore",
+        "berstein sycamore",
+        "mattilda bernstein sycamore",
+        "mattilda bernstein sycamore",
+        "matilda bernstein sycamore",
+        "mattilda bernstein sycamore",
+        "mattilda bernstein sycamore",
+        "mattilda bernstein sycamore",
+        "matilda bernstein sycamore",
+        "mattilda bernstein"
+      ]
+    },
+    {
+      "id": "1603",
+      "image_sha256": "d2fd87bdb59126d44df6c24a1ad1ea88ecbbadcf5c8b32c16e81b2773ab4d949",
+      "source": "",
+      "category": "",
+      "question": "what is the name of the museum on the card?\nAnswer with just the answer.",
+      "answers": [
+        "repconn aeropace museum",
+        "repconn aerospace museum",
+        "the repconn aerospace museum",
+        "repconn aerospace museum",
+        "san francisco",
+        "repconn aerospace",
+        "the repconn aerospace museum",
+        "repconn aerospace",
+        "repconn aerospace museum",
+        "aerospace"
+      ]
+    },
+    {
+      "id": "2905",
+      "image_sha256": "fa2bd01205de6ee532bf579ba24b177e8a392962e86c31d725f8941552b9af1a",
+      "source": "",
+      "category": "",
+      "question": "what is the phone number on the banner on the right?\nAnswer with just the answer.",
+      "answers": [
+        "242-0331",
+        "242-0331",
+        "242-0331",
+        "2420331",
+        "242-0331",
+        "242-0331",
+        "242-0331",
+        "242-0331",
+        "242-0331",
+        "2420331"
+      ]
+    },
+    {
+      "id": "2106",
+      "image_sha256": "c7e5ed509436da9a30019f731ae542ea4cc93d2902b57a5f92514c5ac384250b",
+      "source": "",
+      "category": "",
+      "question": "what brand is the mascara?\nAnswer with just the answer.",
+      "answers": [
+        "dior",
+        "divor",
+        "cd",
+        "dior",
+        "cd",
+        "cd",
+        "cd",
+        "dior",
+        "dior",
+        "dior"
+      ]
+    },
+    {
+      "id": "4770",
+      "image_sha256": "3e6cb44da8bb2ace8657ccf682db8d42cd1f71e747d199a01898a6773781685e",
+      "source": "",
+      "category": "",
+      "question": "what is this road sign about?\nAnswer with just the answer.",
+      "answers": [
+        "humps",
+        "humps",
+        "it is warning of humps on the road.",
+        "humps",
+        "humps",
+        "humps",
+        "speed humps",
+        "humps",
+        "humps",
+        "humps"
+      ]
+    },
+    {
+      "id": "824",
+      "image_sha256": "42ba106eb33ce6b5b132a62163102aeff2e3c308bf712b8f5b5e8d6776b470d4",
+      "source": "",
+      "category": "",
+      "question": "where is the beverage from?\nAnswer with just the answer.",
+      "answers": [
+        "czech republic",
+        "for baby",
+        "czech",
+        "czech",
+        "czech",
+        "czech",
+        "starobrm",
+        "czech",
+        "czech",
+        "czech"
+      ]
+    },
+    {
+      "id": "1243",
+      "image_sha256": "91e60d0301dbf451dc83edaa66e38cc267b172c3a3dab1b84d47bc21edad4af4",
+      "source": "",
+      "category": "",
+      "question": "what branch is the man in uniform with?\nAnswer with just the answer.",
+      "answers": [
+        "army",
+        "us army",
+        "army",
+        "u.s. army",
+        "us army",
+        "unanswerable",
+        "53",
+        "u.s. army",
+        "unanswerable",
+        "army"
+      ]
+    },
+    {
+      "id": "857",
+      "image_sha256": "cd1706e46fdbbc042a97e93cdcc4d1e89dfc7d162373b96ef19599b97edb3c99",
+      "source": "",
+      "category": "",
+      "question": "what stadium is this?\nAnswer with just the answer.",
+      "answers": [
+        "michigan stadium",
+        "michigan stadium",
+        "michigan stadium",
+        "michigan stadium",
+        "michigan stadium",
+        "michigan",
+        "michigan stadium",
+        "michigan",
+        "michigan stadium",
+        "michigan stadium"
+      ]
+    },
+    {
+      "id": "2829",
+      "image_sha256": "5755b917c8ae7f3ceb7ae8fce91f1383c3d9d791b24f8cd9c72ac82b36acb117",
+      "source": "",
+      "category": "",
+      "question": "what is written in the top of the van?\nAnswer with just the answer.",
+      "answers": [
+        "westfalia",
+        "westfalia",
+        "westfalla",
+        "westfalia",
+        "westfalia",
+        "westfalia",
+        "westfalia",
+        "westria",
+        "westfalia",
+        "westfalia"
+      ]
+    },
+    {
+      "id": "793",
+      "image_sha256": "8956bac1e8a98c38458a68a0567b35631b15554e52ce0fa8a990426952b90aaf",
+      "source": "",
+      "category": "",
+      "question": "what is the alcohol content of this beer?\nAnswer with just the answer.",
+      "answers": [
+        "9.5%",
+        "9.5",
+        "westmalle",
+        "9.5%",
+        "9.5%",
+        "9.5%",
+        "9.5",
+        "9.5%",
+        "9.5",
+        "9.5%"
+      ]
+    },
+    {
+      "id": "1091",
+      "image_sha256": "cf93433a9dd39b4fee2752d6da9917d7ca3bb9cf7aaf7bcd8deed0dcec77accf",
+      "source": "",
+      "category": "",
+      "question": "what kind of hairdresser advertises here?\nAnswer with just the answer.",
+      "answers": [
+        "a barber",
+        "barber",
+        "a barber",
+        "barbers",
+        "barbers",
+        "barbers",
+        "barbers",
+        "barbers",
+        "barbers",
+        "barber's"
+      ]
+    },
+    {
+      "id": "2505",
+      "image_sha256": "778bcd448bb1c76344929c32bf579bcc86b152f3c582e89f9daf0f450e71aa24",
+      "source": "",
+      "category": "",
+      "question": "what is the first visible letter to the far left?\nAnswer with just the answer.",
+      "answers": [
+        "t",
+        "t",
+        "u",
+        "t",
+        "c",
+        "u",
+        "t",
+        "t",
+        "t",
+        "u"
+      ]
+    },
+    {
+      "id": "2801",
+      "image_sha256": "a41f0ae49fb8ff47425fa81638e2ca496673b350847b4a8ae1f91986290ac8c7",
+      "source": "",
+      "category": "",
+      "question": "what brand is this?\nAnswer with just the answer.",
+      "answers": [
+        "the balvenie",
+        "the balvenie",
+        "doublewood",
+        "6:35",
+        "the balvenie",
+        "the balvenie",
+        "the balvenie",
+        "the balvenie",
+        "the balvenie",
+        "the balvenie"
+      ]
+    },
+    {
+      "id": "1122",
+      "image_sha256": "64a72af46818f1f468b4222928145eef4936eeb110f36b2fb84e00a2b7ba9115",
+      "source": "",
+      "category": "",
+      "question": "what is the name of the program that is open?\nAnswer with just the answer.",
+      "answers": [
+        "vnes",
+        "vnes",
+        "vnes",
+        "beckycortino.me",
+        "vnes",
+        "vnes",
+        "vnes",
+        "vnes",
+        "vnes",
+        "vnes"
+      ]
+    },
+    {
+      "id": "1999",
+      "image_sha256": "43ae82b18abfa572b188b96272ee0fcde4a52bd5ffd01baaab6e7baa422ad195",
+      "source": "",
+      "category": "",
+      "question": "in which country was this wine bottled?\nAnswer with just the answer.",
+      "answers": [
+        "france",
+        "spain",
+        "spain",
+        "spain",
+        "spain",
+        "spain",
+        "spain",
+        "spain",
+        "spain",
+        "spain"
+      ]
+    },
+    {
+      "id": "2075",
+      "image_sha256": "b222cb3cee57a2b46b112bb26e7023fa2694869c7f8d31460bc8cdfc28ac7813",
+      "source": "",
+      "category": "",
+      "question": "what time is on this phone?\nAnswer with just the answer.",
+      "answers": [
+        "11:10",
+        "11:10",
+        "11:10",
+        "11:10",
+        "11:10",
+        "11:10 pm",
+        "11:10",
+        "11:10",
+        "11:10",
+        "11:10"
+      ]
+    },
+    {
+      "id": "1134",
+      "image_sha256": "be420e7e0e251ed96975a51b56af08373df6bc847ff95eb4141780277180eb75",
+      "source": "",
+      "category": "",
+      "question": "what number is shown here?\nAnswer with just the answer.",
+      "answers": [
+        "8:00 22",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40",
+        "40"
+      ]
+    },
+    {
+      "id": "4059",
+      "image_sha256": "9e200b5eaac745e273ec85f0cdf0467c0c91599bc3748790e78e97ad5a11846d",
+      "source": "",
+      "category": "",
+      "question": "what saying is written on this coin?\nAnswer with just the answer.",
+      "answers": [
+        "e pluribus unum",
+        "e. pluribus unum",
+        "e pluribus unum",
+        "e pluribus unum",
+        "e. pluribus unum",
+        "e pluribus unum",
+        "e pluribus unu m",
+        "e pluribus unum",
+        "plurib",
+        "pluribus unum"
+      ]
+    },
+    {
+      "id": "2974",
+      "image_sha256": "2e99761edf3f6637d4b56de6b1444930cf385b3e6346bc73e9bdce03904c5efe",
+      "source": "",
+      "category": "",
+      "question": "which team in on the t-shirt?\nAnswer with just the answer.",
+      "answers": [
+        "ny mets",
+        "ny mets",
+        "ny mets",
+        "mets",
+        "ny mets",
+        "new york mets",
+        "ny mets",
+        "ny mets",
+        "ny mets",
+        "ny mets"
+      ]
+    },
+    {
+      "id": "3807",
+      "image_sha256": "2f8141a50877f014f28d21ce9e385504e8990d6faf603791c0f2e771eda061ed",
+      "source": "",
+      "category": "",
+      "question": "what type of beer is this?\nAnswer with just the answer.",
+      "answers": [
+        "imported beer",
+        "black lager",
+        "asahi",
+        "asahi original black lager",
+        "asahi premium",
+        "asahi",
+        "asahi",
+        "asahi premium",
+        "asahi premium",
+        "asahi premium black"
+      ]
+    },
+    {
+      "id": "331",
+      "image_sha256": "95527916667cfa676407e4d6b900ae45546cd38fe53f59f580932939165a8b4d",
+      "source": "",
+      "category": "",
+      "question": "which bin is for organics?\nAnswer with just the answer.",
+      "answers": [
+        "left",
+        "black",
+        "the left one",
+        "the left bin",
+        "left",
+        "the one on the left",
+        "left",
+        "the left one",
+        "the left one",
+        "left"
+      ]
+    },
+    {
+      "id": "2138",
+      "image_sha256": "be6f5378222ef8b06b80d0dae0361bbaa1c893d166cae0e7029b059234dd2c89",
+      "source": "",
+      "category": "",
+      "question": "what is the number of the player in yellow on the far right?\nAnswer with just the answer.",
+      "answers": [
+        "werner herzog",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "id": "551",
+      "image_sha256": "b33c8a682cf911b12e898da3db73ee598740cd4923378d439f36543e5a19b436",
+      "source": "",
+      "category": "",
+      "question": "what is name on the top of the page?\nAnswer with just the answer.",
+      "answers": [
+        "donald wandrei",
+        "donald wandre",
+        "donald wandrei",
+        "donald wandrei",
+        "donald wandrei",
+        "donald wandrei",
+        "donald wandrei",
+        "donald wondrel",
+        "donald wandrei",
+        "donald wandrel"
+      ]
+    },
+    {
+      "id": "4258",
+      "image_sha256": "a11167e11f4b985aa76067a91fee1c8b81d7e2f3b04e7853b015cd0c6c70c6d5",
+      "source": "",
+      "category": "",
+      "question": "what state is it taking place in?\nAnswer with just the answer.",
+      "answers": [
+        "florida",
+        "florida",
+        "florida",
+        "florida",
+        "florida",
+        "florida",
+        "florida",
+        "florida",
+        "florida",
+        "florida"
+      ]
+    },
+    {
+      "id": "3585",
+      "image_sha256": "2ebe4129689cedc4f78a34298441ac241a837d721339a38b2cc450b9f54b5aea",
+      "source": "",
+      "category": "",
+      "question": "what is written on the plane wing?\nAnswer with just the answer.",
+      "answers": [
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix",
+        "team dolmix"
+      ]
+    },
+    {
+      "id": "4884",
+      "image_sha256": "781e9db6b34cec558b6db5ac2afecfe63571c9e3a9973b144e19bb5b534839e7",
+      "source": "",
+      "category": "",
+      "question": "what is the score?\nAnswer with just the answer.",
+      "answers": [
+        "2-0",
+        "2-",
+        "2-0",
+        "2-0",
+        "2-0",
+        "2-0",
+        "2-0",
+        "2-0",
+        "2-0",
+        "2-0"
+      ]
+    },
+    {
+      "id": "4606",
+      "image_sha256": "927c2cff8a9da37bb788abc337a223a88f26c290f9886ef7a7a476bd4cf11644",
+      "source": "",
+      "category": "",
+      "question": "what is the title of the book on the bottom?\nAnswer with just the answer.",
+      "answers": [
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise",
+        "new york noise"
+      ]
+    },
+    {
+      "id": "294",
+      "image_sha256": "0e3e8c104b481028b2753f8d136a3f39c8ab3de60a32e94b3b875d40d7e25e54",
+      "source": "",
+      "category": "",
+      "question": "two ladders seen?\nAnswer with just the answer.",
+      "answers": [
+        "no",
+        "answering does not require reading text in the image",
+        "yes",
+        "yes",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "yes",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image"
+      ]
+    },
+    {
+      "id": "2233",
+      "image_sha256": "b4b2e0c37490dadfee424615c28be3cf8a7ef7ef05bc34890d8728c9511ee2ee",
+      "source": "",
+      "category": "",
+      "question": "what type of app can be seen on the phone?\nAnswer with just the answer.",
+      "answers": [
+        "garland",
+        "developer mode enabler",
+        "developer",
+        "developer",
+        "charger",
+        "developer mode",
+        "developer mode enabler",
+        "developer mode enhancer",
+        "developer mode enabled",
+        "developer made enabler"
+      ]
+    },
+    {
+      "id": "2475",
+      "image_sha256": "ee2bfe59c5ebed772cd9d3d8c2398a44d72616e2fa274ee39ba0707b8487add3",
+      "source": "",
+      "category": "",
+      "question": "what team does she play for?\nAnswer with just the answer.",
+      "answers": [
+        "uc san diego",
+        "uc san diego",
+        "san diego",
+        "uc san diego",
+        "sandiego",
+        "uc san diego",
+        "san diego",
+        "san diego",
+        "sandiego",
+        "sandiego"
+      ]
+    },
+    {
+      "id": "2856",
+      "image_sha256": "9c82ff104693b2e5fe3992205fd3d307df7f50b1366c135ccd934064fb786f13",
+      "source": "",
+      "category": "",
+      "question": "what is written on the milk carton?\nAnswer with just the answer.",
+      "answers": [
+        "u.s. forces europe",
+        "u.s. forces europe",
+        "u.s. forces europe",
+        "u.s. forces",
+        "19 sep 1 quart milk u.s. forces europe pasteurized homogenized vitamins a & d added",
+        "u.s. forces europe",
+        "u.s. forces europe",
+        "us forces europe",
+        "u.s. forces europe",
+        "u.s. forces europe"
+      ]
+    },
+    {
+      "id": "1147",
+      "image_sha256": "ea339c31ce767f682c52d8a7813114f165b9916d9cb4901e09ac4f184d050013",
+      "source": "",
+      "category": "",
+      "question": "what menu is on the top of the screen?\nAnswer with just the answer.",
+      "answers": [
+        "music player",
+        "task list",
+        "music player",
+        "task list",
+        "music player",
+        "music player",
+        "music player",
+        "music player",
+        "music player",
+        "task list"
+      ]
+    },
+    {
+      "id": "2994",
+      "image_sha256": "08e925c047c2192c48738eefadacfc249e07c997bfd3e12f3cde3644bb2ebe60",
+      "source": "",
+      "category": "",
+      "question": "what does his pants say?\nAnswer with just the answer.",
+      "answers": [
+        "all army",
+        "all army",
+        "army",
+        "all army",
+        "all army",
+        "all army",
+        "all army",
+        "all army",
+        "all army",
+        "all army"
+      ]
+    },
+    {
+      "id": "2900",
+      "image_sha256": "78650fd6b69f44e28cd2e9bd764fcc52c78f9db40f8a706a3c19b1929409e7f9",
+      "source": "",
+      "category": "",
+      "question": "what was the first cause according to the last paragraph?\nAnswer with just the answer.",
+      "answers": [
+        "unanswerable",
+        "ignorance",
+        "hope",
+        "ignorance",
+        "i was ignorant",
+        "ignorant",
+        "i was ignorant",
+        "i was ignorant",
+        "god's blessed spirit",
+        "i was ignorant that this was the work of god"
+      ]
+    },
+    {
+      "id": "1452",
+      "image_sha256": "82cc01a1bf07e2eab92ed4e0752cf0e56756a63d040903e4090c9f6d1d468453",
+      "source": "",
+      "category": "",
+      "question": "what sport are these girls performing?\nAnswer with just the answer.",
+      "answers": [
+        "answering does not require reading text in the image",
+        "cheerleading",
+        "cheeeleading",
+        "answering does not require reading text in the image",
+        "unanswerable",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "cheerleading",
+        "cheerleading"
+      ]
+    },
+    {
+      "id": "4132",
+      "image_sha256": "6d92e4faa3f9f62609cf1448c254b84d0d604adfea2cef86e6cf35e31a32e7c7",
+      "source": "",
+      "category": "",
+      "question": "what is the last word that starts with a c?\nAnswer with just the answer.",
+      "answers": [
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon",
+        "corazon"
+      ]
+    },
+    {
+      "id": "3942",
+      "image_sha256": "ccf6a108dda8e03fdbe6d5fb04338d897a02303737abc3dc65360eee781e3cd7",
+      "source": "",
+      "category": "",
+      "question": "what is the number in the bottom right corner of the red poster?\nAnswer with just the answer.",
+      "answers": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "30",
+        "4",
+        "30",
+        "30"
+      ]
+    },
+    {
+      "id": "3609",
+      "image_sha256": "a179f5d15d527edb0c4d49cfed93361d7cddcf46b8234e41ee3796e53a17c77a",
+      "source": "",
+      "category": "",
+      "question": "what is the word on the red sign in the middle of the image?\nAnswer with just the answer.",
+      "answers": [
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop",
+        "stop"
+      ]
+    },
+    {
+      "id": "1658",
+      "image_sha256": "623a7fb5241dd288c6b6f428630592340eb0c7586b415c6a0fef027aad6d2ee5",
+      "source": "",
+      "category": "",
+      "question": "what sweetener brand is in the glass jar?\nAnswer with just the answer.",
+      "answers": [
+        "splenda",
+        "splenda",
+        "splenda",
+        "splenda",
+        "slenda",
+        "splenda",
+        "splenda",
+        "splenda",
+        "splenda",
+        "splenda"
+      ]
+    },
+    {
+      "id": "88",
+      "image_sha256": "6f5ca301a30dd5aa7fc8ad5b12394b13e8d6f9332638b96060de39c73d715729",
+      "source": "",
+      "category": "",
+      "question": "what brand of diaper area is this?\nAnswer with just the answer.",
+      "answers": [
+        "koala kare",
+        "koala bear",
+        "koala kare",
+        "koala kare",
+        "koala kare",
+        "koala kare",
+        "koala kare",
+        "koala kare",
+        "koala kare",
+        "koala kare"
+      ]
+    },
+    {
+      "id": "2165",
+      "image_sha256": "c03ac78d44875f504233289ef55aecbe94bcb1c83cd6e63fb634197796395b74",
+      "source": "",
+      "category": "",
+      "question": "what is this planes id number on the wing?\nAnswer with just the answer.",
+      "answers": [
+        "100",
+        "100",
+        "100",
+        "001",
+        "100",
+        "100",
+        "100",
+        "100",
+        "n436de",
+        "001"
+      ]
+    },
+    {
+      "id": "3920",
+      "image_sha256": "314bb044b5ebe4b46b7daffff592225d7ebe11d3046fe51339b1a10c89245e6c",
+      "source": "",
+      "category": "",
+      "question": "how many millimeters is this lens?\nAnswer with just the answer.",
+      "answers": [
+        "200",
+        "200 mm",
+        "200 millimeters",
+        "200",
+        "200mm",
+        "200",
+        "18-200mm",
+        "200",
+        "200",
+        "200"
+      ]
+    },
+    {
+      "id": "1349",
+      "image_sha256": "5da9a7dac3224ede1265dd5ca592434229dad953dc0763d98885272cc81aae23",
+      "source": "",
+      "category": "",
+      "question": "what is the company that sells this?\nAnswer with just the answer.",
+      "answers": [
+        "globalscale",
+        "globalscale",
+        "globalscale",
+        "globalscale",
+        "global scale",
+        "global scale",
+        "globalscale",
+        "globalscale technologies, inc.",
+        "globalscale",
+        "globalscale"
+      ]
+    },
+    {
+      "id": "872",
+      "image_sha256": "f4dbc331cb69f6e70420d1e07167d7874e5884f5941cbd5cdff5bb79f96bf2f2",
+      "source": "",
+      "category": "",
+      "question": "which books are dover books?\nAnswer with just the answer.",
+      "answers": [
+        "all the books",
+        "answering does not require reading text in the image",
+        "all of them",
+        "all of them",
+        "answering does not require reading text in the image",
+        "all of the books",
+        "unanswerable",
+        "all the ones on the shelves",
+        "all",
+        "all of them"
+      ]
+    },
+    {
+      "id": "914",
+      "image_sha256": "94ab43343f66539c834740c2c58c333121e8c212db6a2f9c38f2f5e9db8886d9",
+      "source": "",
+      "category": "",
+      "question": "what number is written on the board?\nAnswer with just the answer.",
+      "answers": [
+        "10",
+        "10",
+        "10",
+        "10",
+        "united states of america",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "id": "4563",
+      "image_sha256": "5a1091fcae515404ef22793f833f7ef7fd2df978291fba5751903638f2e44165",
+      "source": "",
+      "category": "",
+      "question": "wwhat does the english word on the screen say?\nAnswer with just the answer.",
+      "answers": [
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle",
+        "struggle"
+      ]
+    },
+    {
+      "id": "773",
+      "image_sha256": "90cf40b501aaa146e4d222e152b297d8f1bb1696200daf621bd6f287eb44c1c3",
+      "source": "",
+      "category": "",
+      "question": "who does the lighting?\nAnswer with just the answer.",
+      "answers": [
+        "beacon",
+        "beacon",
+        "beacon lighting",
+        "beacon",
+        "beacon",
+        "beacon",
+        "beacon lighting",
+        "beacon",
+        "beacon",
+        "beacon"
+      ]
+    },
+    {
+      "id": "1058",
+      "image_sha256": "f5ce160f483ccd2d515e98f285bdbc02c859de75644acaba3f6de66626445b07",
+      "source": "",
+      "category": "",
+      "question": "what is the company name between the menu buttons on the remote?\nAnswer with just the answer.",
+      "answers": [
+        "net cast",
+        "netcast",
+        "nolcas",
+        "netcast",
+        "netcast",
+        "netcast",
+        "netcast",
+        "netcast",
+        "netcast",
+        "netcast"
+      ]
+    },
+    {
+      "id": "1971",
+      "image_sha256": "4e93da21db6d9530453be4cb38b23a9fa8136937b3233fb1dd07e01fc6d827f5",
+      "source": "",
+      "category": "",
+      "question": "what does this building claim to be a survivor of?\nAnswer with just the answer.",
+      "answers": [
+        "original palace",
+        "the original palace of westminster",
+        "original palace of westminister",
+        "original palace of westminster",
+        "survivor of the original palace of wetniner",
+        "original palace of westminster",
+        "orginal palace of wesminster",
+        "original palace westminister",
+        "palace of windsor",
+        "the original palace of westminster"
+      ]
+    },
+    {
+      "id": "3213",
+      "image_sha256": "02b92b1c6973f5960e7448236f48d208615caa325e084fd325ecc688051fc1a7",
+      "source": "",
+      "category": "",
+      "question": "what is the jersey number of the player in white?\nAnswer with just the answer.",
+      "answers": [
+        "23",
+        "23",
+        "fire exit",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23",
+        "23"
+      ]
+    },
+    {
+      "id": "1025",
+      "image_sha256": "573bee73888a12a9614458e26f334b190243905ca89a906bf40aeb7638e1339f",
+      "source": "",
+      "category": "",
+      "question": "what is the name of this beach?\nAnswer with just the answer.",
+      "answers": [
+        "los locos beach",
+        "los locos beach",
+        "los locos",
+        "los locos",
+        "san bernardino",
+        "los locos",
+        "los locos",
+        "los locos beach",
+        "los locos",
+        "los locos"
+      ]
+    },
+    {
+      "id": "1491",
+      "image_sha256": "f68a49af9b1fcf2deeb29049f387db84e67fbbca1fef5854fe05faba107a160d",
+      "source": "",
+      "category": "",
+      "question": "who makes the tv?\nAnswer with just the answer.",
+      "answers": [
+        "jvc",
+        "original",
+        "jvc",
+        "jvc",
+        "jvs",
+        "jvc",
+        "jvc",
+        "jvc",
+        "jvc",
+        "jvc"
+      ]
+    },
+    {
+      "id": "2272",
+      "image_sha256": "4ec5c04061ae1d9bdc0b449037068585a893ce0d06324578c0098d789d0fff77",
+      "source": "",
+      "category": "",
+      "question": "what is the max ml for this pyrex container?\nAnswer with just the answer.",
+      "answers": [
+        "100",
+        "100",
+        "100",
+        "80",
+        "80",
+        "80",
+        "80",
+        "100",
+        "80ml",
+        "100ml"
+      ]
+    },
+    {
+      "id": "4963",
+      "image_sha256": "e1d7f4ceb56ce6938659a2c9cd4d33586e6e1d1eef85cafdfb7b7487bc6c0a25",
+      "source": "",
+      "category": "",
+      "question": "what does the sign below the stop one mean?\nAnswer with just the answer.",
+      "answers": [
+        "right turn only",
+        "only",
+        "only make a right turn",
+        "right turn only",
+        "right turn only",
+        "right turn only",
+        "right turn only",
+        "right turn only",
+        "st louis",
+        "only right"
+      ]
+    },
+    {
+      "id": "1012",
+      "image_sha256": "9ed89a728b7130573cb676ea05dc7c846a86d68d04ca011a4e39c7e19f3b35dc",
+      "source": "",
+      "category": "",
+      "question": "what sponsor is on the shirt?\nAnswer with just the answer.",
+      "answers": [
+        "unanswerable",
+        "a",
+        "caliviers",
+        "tres.e",
+        "casas geo",
+        "3e tres.e",
+        "casas geo",
+        "7",
+        "unanswerable",
+        "casas geo"
+      ]
+    },
+    {
+      "id": "3677",
+      "image_sha256": "65725d4028c00a2432d17a4e9a776f7f5c989548b1dbecdd63380ac36ad33c81",
+      "source": "",
+      "category": "",
+      "question": "what season is this brochure for?\nAnswer with just the answer.",
+      "answers": [
+        "spring",
+        "spring",
+        "spring",
+        "spring 2013",
+        "spring",
+        "spring",
+        "spring",
+        "spring",
+        "spring",
+        "spring"
+      ]
+    },
+    {
+      "id": "2094",
+      "image_sha256": "0be42a46bc497c8ebdadb40fc070157a426f3b658ef99284b22706a1b869bc02",
+      "source": "",
+      "category": "",
+      "question": "what is the function of the last key on the bottom right?\nAnswer with just the answer.",
+      "answers": [
+        "enter",
+        "enter",
+        "enter",
+        "enter",
+        "enter",
+        "ctrl",
+        "ctrl",
+        "enter",
+        "enter",
+        "enter"
+      ]
+    },
+    {
+      "id": "3042",
+      "image_sha256": "e27580aff91f2c35b33e7ac8a06b6223b5f5b9842d821d07128b4028aa826cbf",
+      "source": "",
+      "category": "",
+      "question": "what is the hashtag for hipchat?\nAnswer with just the answer.",
+      "answers": [
+        "#workinthenow",
+        "#workinthenow",
+        "workinthenow",
+        "#workinthenow",
+        "emergency",
+        "#workinthenow",
+        "#workinthenow",
+        "workinthenoe",
+        "workinthenow",
+        "workinthenow"
+      ]
+    },
+    {
+      "id": "2638",
+      "image_sha256": "e15667d4c4183e658fe285568217c996f1f93c2dec05151d6bca2f67a03843ac",
+      "source": "",
+      "category": "",
+      "question": "do the boxes in the back say these are metal?\nAnswer with just the answer.",
+      "answers": [
+        "elastomoule",
+        "yes",
+        "yes",
+        "yes",
+        "2:55",
+        "yes",
+        "f3",
+        "yes",
+        "no",
+        "yes"
+      ]
+    },
+    {
+      "id": "891",
+      "image_sha256": "a3bce7602c9df98cd008770ee3e9a87824787eb7ea8e402bc6b46e9ab9c1c736",
+      "source": "",
+      "category": "",
+      "question": "what kind of theorem is this?\nAnswer with just the answer.",
+      "answers": [
+        "pythagoreom theorem",
+        "pythagorean",
+        "pythagorean",
+        "pythagorean theoron",
+        "pythagorean theorem",
+        "pythagorean theorem",
+        "pythagorean theorem",
+        "pythagorean",
+        "no text in image",
+        "pythagorean theorem"
+      ]
+    },
+    {
+      "id": "4855",
+      "image_sha256": "6c7d608eb16285f798bb6292bf35fa12bddb6595e3a1b61b7620e0c9e245df5d",
+      "source": "",
+      "category": "",
+      "question": "what are the words in the green bubble to the left?\nAnswer with just the answer.",
+      "answers": [
+        "our holiday survival guide",
+        "our holiday survival guide",
+        "our holiday survival guide",
+        "our holiday survival guide",
+        "our holiday survival guida",
+        "our holiday survival guide",
+        "our holiday survival guide",
+        "our holiday survival guide",
+        "our holiday survival guide! p.40",
+        "our holiday survivial guide!"
+      ]
+    },
+    {
+      "id": "854",
+      "image_sha256": "d34b5c22bbee0a79cd46bc969bd8ed60f688e338c16e8b24a1774227812e5e32",
+      "source": "",
+      "category": "",
+      "question": "what is the point of the ad?\nAnswer with just the answer.",
+      "answers": [
+        "give a little get a lot",
+        "give a little get a lot",
+        "unanswerable",
+        "volunteer",
+        "volunteering",
+        "to get volunteers for the shetland befriending scheme",
+        "recruitment for a charity",
+        "volunteering",
+        "volunteering",
+        "unanswerable"
+      ]
+    },
+    {
+      "id": "180",
+      "image_sha256": "9d5f9842aed056695edc16cad992b46ec1905fa36e9630caf5c75c3cb58686cc",
+      "source": "",
+      "category": "",
+      "question": "what are the numbers in the background?\nAnswer with just the answer.",
+      "answers": [
+        "390",
+        "390",
+        "390",
+        "390",
+        "390",
+        "390",
+        "390",
+        "390",
+        "390",
+        "390"
+      ]
+    },
+    {
+      "id": "4395",
+      "image_sha256": "46e95a5f1d0a12f3c52349b20038bda386606e0e61dd800a4e3afd0d5fdc77d0",
+      "source": "",
+      "category": "",
+      "question": "what is the price of the item in the middle and to the right?\nAnswer with just the answer.",
+      "answers": [
+        "98",
+        "98",
+        "110",
+        "98",
+        "98",
+        "138",
+        "98",
+        "98",
+        "98",
+        "98"
+      ]
+    },
+    {
+      "id": "1405",
+      "image_sha256": "a189d746d6ccf91da8e5e5848f1ffecfdfee2ea9aab180b745b1a00052d7780a",
+      "source": "",
+      "category": "",
+      "question": "what time of day run is it?\nAnswer with just the answer.",
+      "answers": [
+        "night",
+        "night",
+        "night time",
+        "night",
+        "night",
+        "night run",
+        "night",
+        "night",
+        "nightrun",
+        "night"
+      ]
+    },
+    {
+      "id": "1873",
+      "image_sha256": "10c1e11b4739fa0d0f184b405d28f9abaa75d4ccb07a6c9413453cc7154e27dc",
+      "source": "",
+      "category": "",
+      "question": "what type of johnnie walker is featured?\nAnswer with just the answer.",
+      "answers": [
+        "blue label",
+        "blue label",
+        "blue label",
+        "blue label",
+        "blue label",
+        "blue label",
+        "poldberg",
+        "blue label",
+        "blue label",
+        "blue label"
+      ]
+    },
+    {
+      "id": "2464",
+      "image_sha256": "ec7a2cadf50f0b4e2b191b39f61076b13fbc06dd36c227e7ab86a6564fa41041",
+      "source": "",
+      "category": "",
+      "question": "what is the brand of organic chocolate in the black box?\nAnswer with just the answer.",
+      "answers": [
+        "pralus",
+        "pacari",
+        "pacari",
+        "pacari",
+        "pacari",
+        "pacari",
+        "pacari",
+        "pacari",
+        "pacari",
+        "pacari"
+      ]
+    },
+    {
+      "id": "1966",
+      "image_sha256": "6826669b74bf2ef1bae29eff7320aead5061c9c1dd056ce4cfc3f8475eb068b3",
+      "source": "",
+      "category": "",
+      "question": "what is written beneath the clock?\nAnswer with just the answer.",
+      "answers": [
+        "time",
+        "time",
+        "time",
+        "time",
+        "time",
+        "time",
+        "time",
+        "time",
+        "time",
+        "time"
+      ]
+    },
+    {
+      "id": "2944",
+      "image_sha256": "580bcc074724b59f7ba2834ac178c2935d02a6c0567daef71e309c6564d1784c",
+      "source": "",
+      "category": "",
+      "question": "what is printed above the three panels?\nAnswer with just the answer.",
+      "answers": [
+        "information",
+        "information",
+        "information",
+        "information",
+        "information",
+        "information",
+        "information",
+        "information",
+        "information",
+        "information"
+      ]
+    },
+    {
+      "id": "1400",
+      "image_sha256": "246be910d7fe290ecc79496418f4d9f44ccab9fb5b269c9140a616237ce63646",
+      "source": "",
+      "category": "",
+      "question": "does one of the posters read 'give up?\"?\nAnswer with just the answer.",
+      "answers": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "the third from top",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes"
+      ]
+    },
+    {
+      "id": "393",
+      "image_sha256": "568ac6da71c7eb13a2710d412d02be8785752a7633e094a17dfe6176f606a50d",
+      "source": "",
+      "category": "",
+      "question": "where is the erase button?\nAnswer with just the answer.",
+      "answers": [
+        "bottom right corner",
+        "bottom right of screen",
+        "bottom right",
+        "bottom right",
+        "on the bottom right side",
+        "bottom right",
+        "bottom right",
+        "bottom right",
+        "bottom right",
+        "bottom right corner"
+      ]
+    },
+    {
+      "id": "1079",
+      "image_sha256": "509d10c5c3ce9fcaa795c6ea6878f2b5a9981d9e944ecaa4eb287853aec12b30",
+      "source": "",
+      "category": "",
+      "question": "what is the route number shown on the front?\nAnswer with just the answer.",
+      "answers": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "id": "1335",
+      "image_sha256": "38e36e68b2d91c2b820091bc0a1b3d28b62eda35ecba01e0c361ade222fc2bd3",
+      "source": "",
+      "category": "",
+      "question": "what brand is the monitor?\nAnswer with just the answer.",
+      "answers": [
+        "dell",
+        "dell",
+        "dell",
+        "dell",
+        "dell",
+        "dell",
+        "dell",
+        "dell",
+        "dell",
+        "dell"
+      ]
+    },
+    {
+      "id": "2262",
+      "image_sha256": "e1d7962ce65c1987ed621d3759da684115af7c6f85e36e0eff36910fd3a8e7be",
+      "source": "",
+      "category": "",
+      "question": "how many pages is the book ?\nAnswer with just the answer.",
+      "answers": [
+        "1000",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "unanswerable",
+        "1000",
+        "unanswerable",
+        "1000"
+      ]
+    },
+    {
+      "id": "1501",
+      "image_sha256": "2ee8ef0e76e7033a00ac11d6547893d87521ff4e77b34190305e1a75d6b71df7",
+      "source": "",
+      "category": "",
+      "question": "what kind of wheat bread is that?\nAnswer with just the answer.",
+      "answers": [
+        "100%",
+        "whole grain",
+        "100% whole wheat",
+        "unanswerable",
+        "unanswerable",
+        "natures own",
+        "whole wheat bread",
+        "italian",
+        "arnold",
+        "100%"
+      ]
+    },
+    {
+      "id": "3547",
+      "image_sha256": "d216e612befe3949c6d86a9ed0933334ca300f6557006ca07f2a7200c5a2a266",
+      "source": "",
+      "category": "",
+      "question": "what is the jersey number of the player in the middle?\nAnswer with just the answer.",
+      "answers": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "id": "2425",
+      "image_sha256": "66dc0ce137c587cd7c121eb0c32f943a09ada4897c0bb3c93442114cca9e56c3",
+      "source": "",
+      "category": "",
+      "question": "how many players are shown?\nAnswer with just the answer.",
+      "answers": [
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "4",
+        "4",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "answering does not require reading text in the image",
+        "4"
+      ]
+    },
+    {
+      "id": "1532",
+      "image_sha256": "199b718a174aaba46beb5961364f485e9769f5a1b2470b0a335f29b067f84b09",
+      "source": "",
+      "category": "",
+      "question": "what color is the temperature shown?\nAnswer with just the answer.",
+      "answers": [
+        "yellow",
+        "yellow",
+        "16",
+        "yellow",
+        "green",
+        "16",
+        "yellow",
+        "16 degrees",
+        "yellow",
+        "yellow"
+      ]
+    },
+    {
+      "id": "2741",
+      "image_sha256": "f34c062ac69a6e397a57ef4e77d53de2c4c0d9fd79029bd5921b4ace975dc17d",
+      "source": "",
+      "category": "",
+      "question": "what do the red panties say?\nAnswer with just the answer.",
+      "answers": [
+        "be happy",
+        "be hapy",
+        "be happy",
+        "be happy",
+        "be happy",
+        "be happy",
+        "be happy",
+        "be happy",
+        "be happy",
+        "be happy"
+      ]
+    },
+    {
+      "id": "2093",
+      "image_sha256": "f1a1a7118fbc4463727342af167254c105fca602e8cba34f11021977ca444680",
+      "source": "",
+      "category": "",
+      "question": "what does his hat say?\nAnswer with just the answer.",
+      "answers": [
+        "hawaii islands",
+        "hawaii islands",
+        "hawaii islands",
+        "hawaii islands",
+        "hawaii",
+        "hawaii",
+        "hawaii islands",
+        "hawaii islands",
+        "hawaii islands",
+        "hawaii islands"
+      ]
+    },
+    {
+      "id": "3301",
+      "image_sha256": "7ca9fdf72941bf71919fb6b0e4df112c6a0247454e22de6a56dcf5a1b50508b8",
+      "source": "",
+      "category": "",
+      "question": "what is the name on the camera?\nAnswer with just the answer.",
+      "answers": [
+        "384 ml",
+        "canon",
+        "canon",
+        "canon",
+        "cannon",
+        "canon powershot sx1",
+        "canon",
+        "canon",
+        "cannon",
+        "canon"
+      ]
+    },
+    {
+      "id": "1161",
+      "image_sha256": "88dc74629b51653130fdceb4931942f29b5aea45fc82400dbecd3d1ce97bef3f",
+      "source": "",
+      "category": "",
+      "question": "what team do the players in blue jerseys play for?\nAnswer with just the answer.",
+      "answers": [
+        "texas",
+        "texas",
+        "texas rangers",
+        "texas",
+        "texas rangers",
+        "texas",
+        "texas",
+        "texas",
+        "texas",
+        "texas"
+      ]
+    },
+    {
+      "id": "700",
+      "image_sha256": "c204f4ed4c8e25d99754164087910f50aaf74ee35d72c8f5315c1568253282f4",
+      "source": "",
+      "category": "",
+      "question": "where does this welcome you to?\nAnswer with just the answer.",
+      "answers": [
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona",
+        "arizona"
+      ]
+    },
+    {
+      "id": "256",
+      "image_sha256": "d3fbef06ed11abcf00a4db446cc8ba598a44a99ea66b2b953bdbe148a2cec1f6",
+      "source": "",
+      "category": "",
+      "question": "what date is under present readings?\nAnswer with just the answer.",
+      "answers": [
+        "june 2009",
+        "unanswerable",
+        "june 28, 2009",
+        "unanswerable",
+        "june 28 2009",
+        "june 28 2009",
+        "june 28, 2009",
+        "june 28 2009",
+        "jun 28",
+        "june 28 2000"
+      ]
+    },
+    {
+      "id": "3661",
+      "image_sha256": "43a205e0e19f1a830f2c92988f4682b88e3a6cb893795d679b4cde77e9f26222",
+      "source": "",
+      "category": "",
+      "question": "what type of skin is promised with this product?\nAnswer with just the answer.",
+      "answers": [
+        "flawless",
+        "flawless",
+        "flawless",
+        "flawless",
+        "flawless",
+        "flawless",
+        "flawless skin",
+        "flawless",
+        "flawless",
+        "flawless skin"
+      ]
+    },
+    {
+      "id": "432",
+      "image_sha256": "3ed0483fd0599d324480c5e3691b9711c9d179211f12801eb02ef8cd0f4f8f5d",
+      "source": "",
+      "category": "",
+      "question": "what mexican restaurant is being advertised?\nAnswer with just the answer.",
+      "answers": [
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell",
+        "taco bell"
+      ]
+    },
+    {
+      "id": "2517",
+      "image_sha256": "7d92ad24f79907e5501a18f63bf1a3b4c038979c7c8f9bf44c5911bf867f8354",
+      "source": "",
+      "category": "",
+      "question": "what carnival is this for?\nAnswer with just the answer.",
+      "answers": [
+        "capers",
+        "capers",
+        "victory",
+        "victory",
+        "carnival victory",
+        "victory",
+        "carnival capers",
+        "vicotry",
+        "carnival capers",
+        "carnival victory"
+      ]
+    },
+    {
+      "id": "4124",
+      "image_sha256": "3873548d9f4ca6b652d3c665a046a54db5aa3054b6510309bdd50d0bb0961de0",
+      "source": "",
+      "category": "",
+      "question": "what store has white illuminated letters?\nAnswer with just the answer.",
+      "answers": [
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez",
+        "zumiez"
+      ]
+    },
+    {
+      "id": "672",
+      "image_sha256": "4bb366577af1f6896e1a5c60bb03103de08f577e08c84c589e58200f7856c9a8",
+      "source": "",
+      "category": "",
+      "question": "what number is on the nose of this plane?\nAnswer with just the answer.",
+      "answers": [
+        "188",
+        "188",
+        "intel",
+        "188",
+        "188",
+        "188",
+        "188",
+        "188",
+        "188",
+        "188"
+      ]
+    },
+    {
+      "id": "2797",
+      "image_sha256": "c50ac46c221e14934279512cd99eee45a30bd0f3c8e922017acbed85c51ba0d2",
+      "source": "",
+      "category": "",
+      "question": "what is the bus number?\nAnswer with just the answer.",
+      "answers": [
+        "33",
+        "33",
+        "33",
+        "33",
+        "33",
+        "33",
+        "33",
+        "33",
+        "33",
+        "33"
+      ]
+    },
+    {
+      "id": "2895",
+      "image_sha256": "13b2fd0ef4ff3d56a553777ef5216d670c1b69cf9bdfd94485af0b3e7d932713",
+      "source": "",
+      "category": "",
+      "question": "what food is sold to the left of the shop?\nAnswer with just the answer.",
+      "answers": [
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza",
+        "pizza"
+      ]
+    },
+    {
+      "id": "711",
+      "image_sha256": "91e3039b35d0ff48db0f67233fba57648412f9d78d1f4a3cf2351319e3d92cc2",
+      "source": "",
+      "category": "",
+      "question": "what flavor are these drinks?\nAnswer with just the answer.",
+      "answers": [
+        "peach, grape, cherry, lime, and earl grey",
+        "unanswerable",
+        "earl grey",
+        "tea",
+        "lemon, grape, peach, blackberry, earl grey",
+        "tea",
+        "grape",
+        "unanswerable",
+        "peach, grape, lemon",
+        "tea"
+      ]
+    },
+    {
+      "id": "4528",
+      "image_sha256": "984c9df154b9550ed40fc02a646516aa26813c0f36f5c5daee93365230e3b862",
+      "source": "",
+      "category": "",
+      "question": "what college is on the coffee cup?\nAnswer with just the answer.",
+      "answers": [
+        "smith",
+        "smith college",
+        "smith college",
+        "smith college",
+        "smith college",
+        "smith college",
+        "mikkeller",
+        "smith college",
+        "smith college",
+        "smith"
+      ]
+    },
+    {
+      "id": "3098",
+      "image_sha256": "4aa12f93f25eb8baa93b9bcaac936b71e078a8e5c82080860ddbdea13f3eaa27",
+      "source": "",
+      "category": "",
+      "question": "what is this beverage tough on?\nAnswer with just the answer.",
+      "answers": [
+        "bitter",
+        "thirst",
+        "thirst",
+        "beer",
+        "thirst",
+        "thirst",
+        "thirst",
+        "thirst",
+        "thirst",
+        "thirst"
+      ]
+    },
+    {
+      "id": "1077",
+      "image_sha256": "51eac229c5489e5126df79aabd087e7d7ffa4120edb1d9ddb212dbbe0a483c03",
+      "source": "",
+      "category": "",
+      "question": "what number is on the man's jersey?\nAnswer with just the answer.",
+      "answers": [
+        "14",
+        "14",
+        "14",
+        "14",
+        "14",
+        "14",
+        "14",
+        "14",
+        "14",
+        "14"
+      ]
+    },
+    {
+      "id": "3798",
+      "image_sha256": "9ed75d013e93b097d20d07618300c8a5e0c45ff97c8f4817a5fce7f62eda5300",
+      "source": "",
+      "category": "",
+      "question": "what bottle is on the left?\nAnswer with just the answer.",
+      "answers": [
+        "victor frankenstein",
+        "victor frankenstein",
+        "victor frankenstein",
+        "victor francenstein",
+        "victor francenstein",
+        "victor fracenstein",
+        "victor",
+        "victor fracenstein",
+        "victor francenstein",
+        "victor frankenstein"
+      ]
+    },
+    {
+      "id": "3259",
+      "image_sha256": "7de0ee267d3d515075c812352980a7f3bf1b5d5411851a2d6cab2878671740b5",
+      "source": "",
+      "category": "",
+      "question": "what month is mentioned on the left page?\nAnswer with just the answer.",
+      "answers": [
+        "april",
+        "april",
+        "april'",
+        "april",
+        "april",
+        "april",
+        "april",
+        "april",
+        "april",
+        "april"
+      ]
+    },
+    {
+      "id": "692",
+      "image_sha256": "36e0fde27541a52797e73c16a311530879b64bed9a5be853006e0cc245425520",
+      "source": "",
+      "category": "",
+      "question": "what music artist is mentioned in the globe being held up by the person wearing white?\nAnswer with just the answer.",
+      "answers": [
+        "zed",
+        "z3d",
+        "zed",
+        "zed",
+        "zed",
+        "zed",
+        "z3d",
+        "zed",
+        "zed",
+        "zed"
+      ]
+    },
+    {
+      "id": "1661",
+      "image_sha256": "3864ad5c44accf916e3e183c13ee05adff5ab522b19045909e37c70b80b6ef92",
+      "source": "",
+      "category": "",
+      "question": "what year is the soccer match from?\nAnswer with just the answer.",
+      "answers": [
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014",
+        "2014"
+      ]
+    },
+    {
+      "id": "3607",
+      "image_sha256": "3dbd91c0795bf56b8301c3337c9ad6b24e25ed1b1639439585af84800b7e12ea",
+      "source": "",
+      "category": "",
+      "question": "what team is playing in the green and yellow?\nAnswer with just the answer.",
+      "answers": [
+        "pirates",
+        "2",
+        "pirates",
+        "pirates",
+        "fort pirates",
+        "pirate",
+        "pirates",
+        "the pirates",
+        "none",
+        "fox pirates"
+      ]
+    },
+    {
+      "id": "4190",
+      "image_sha256": "d9805a096b34564890b37cd104b36297830c8d404a54a357d573736c18d702c1",
+      "source": "",
+      "category": "",
+      "question": "what is the brand on the remote?\nAnswer with just the answer.",
+      "answers": [
+        "digital",
+        "digital",
+        "digital",
+        "digital+",
+        "digital+",
+        "digital+",
+        "digital+",
+        "digital +",
+        "digital+",
+        "digital+"
+      ]
+    },
+    {
+      "id": "4118",
+      "image_sha256": "babd3e986d87e8b03adc2a0a1e139935b848cef12fac8fa225e633c3e355d261",
+      "source": "",
+      "category": "",
+      "question": "what soda is advertising at the baseball field?\nAnswer with just the answer.",
+      "answers": [
+        "coca cola",
+        "coca-cola",
+        "coca cola",
+        "coca cola",
+        "cocacola",
+        "coca-cola",
+        "coca-cola",
+        "coca cola",
+        "coca cola",
+        "coca cola"
+      ]
+    },
+    {
+      "id": "489",
+      "image_sha256": "a9443497e3a6b293d908560b327d6b4a0b0647431e2c2a5ded8704bf68a4e343",
+      "source": "",
+      "category": "",
+      "question": "what model of phone is this?\nAnswer with just the answer.",
+      "answers": [
+        "htc",
+        "htc",
+        "htc",
+        "htc",
+        "htc",
+        "htc",
+        "htc",
+        "htc",
+        "htc",
+        "htc"
+      ]
+    },
+    {
+      "id": "4267",
+      "image_sha256": "381b2948464a095f96276beb868a0b5d864b7ee1c1a865513896bebc231cf66a",
+      "source": "",
+      "category": "",
+      "question": "what kind of ale is bluebird bitter?\nAnswer with just the answer.",
+      "answers": [
+        "english",
+        "bottle conditioned",
+        "english",
+        "english",
+        "english",
+        "english",
+        "english ale",
+        "english",
+        "ghildul timidului",
+        "english ale"
+      ]
+    },
+    {
+      "id": "3288",
+      "image_sha256": "a0fb3c051f35f87fb669442b9be174d0e8d959b4ba870c8c430b2505be65fe63",
+      "source": "",
+      "category": "",
+      "question": "what number is visible on the shorts in front?\nAnswer with just the answer.",
+      "answers": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "id": "1683",
+      "image_sha256": "5f874ec679af2701527653709b02f59eb9faddcb744d4b25cff8be5a351f1e5d",
+      "source": "",
+      "category": "",
+      "question": "the paper says topsy's what?\nAnswer with just the answer.",
+      "answers": [
+        "roost",
+        "roost",
+        "roost",
+        "roost",
+        "roost",
+        "roost",
+        "topsy's roost",
+        "roost",
+        "roost",
+        "roost"
+      ]
+    },
+    {
+      "id": "3884",
+      "image_sha256": "4cfb149936e5b67bc442b1ecdb0b656248a28f32aa4a054259598c8437314d26",
+      "source": "",
+      "category": "",
+      "question": "what is one of the large brands shown in the stadium?\nAnswer with just the answer.",
+      "answers": [
+        "subway",
+        "geico",
+        "geico",
+        "geico",
+        "geico",
+        "geico",
+        "geico",
+        "geico",
+        "one is nathan",
+        "geico"
+      ]
+    },
+    {
+      "id": "4358",
+      "image_sha256": "ac4925451716bca7e25d76c3e705c6716d0f35742c07c3990013cf0f3f0bf95e",
+      "source": "",
+      "category": "",
+      "question": "is the date 9-11?\nAnswer with just the answer.",
+      "answers": [
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "yes",
+        "blue",
+        "yes",
+        "unanswerable",
+        "no",
+        "yes"
+      ]
+    },
+    {
+      "id": "1554",
+      "image_sha256": "aa6bcb5d3cf36e23849bc1d115a1f7ee0bc5c8f04da34698e0c0353e02db5019",
+      "source": "",
+      "category": "",
+      "question": "what is on the umpires hat?\nAnswer with just the answer.",
+      "answers": [
+        "mwl",
+        "mwl",
+        "nwl",
+        "mwl",
+        "mwl",
+        "mwl",
+        "mwl",
+        "kwl",
+        "mwl",
+        "mwl"
+      ]
+    },
+    {
+      "id": "4178",
+      "image_sha256": "e8131039bf8d500123bef42d99b9a11fd43c4117ab44204b1fd30e10dcfaf1b3",
+      "source": "",
+      "category": "",
+      "question": "what is the pencil model number?\nAnswer with just the answer.",
+      "answers": [
+        "4 005401 190042",
+        "4 005401 190042",
+        "4 005401 190042",
+        "4005401 190042",
+        "4 005401 190042",
+        "4 005401 190042",
+        "4005401 190042",
+        "4 005401 190042",
+        "4 005401 190042",
+        "4 005401 190042"
+      ]
+    },
+    {
+      "id": "2054",
+      "image_sha256": "f45ea8d4b2cad216ee9ce58d5c00f6d8c212918dc21fba5270c4876129f16e89",
+      "source": "",
+      "category": "",
+      "question": "what is written in pink?\nAnswer with just the answer.",
+      "answers": [
+        "art space",
+        "art space",
+        "art space",
+        "art space",
+        "art space",
+        "art space",
+        "art space, 2nd and 3rd line unreadable",
+        "art space",
+        "art space",
+        "art space"
+      ]
+    },
+    {
+      "id": "3672",
+      "image_sha256": "ba798bdfa7e1f414411151beafcca41288e51cb8bff75738ba203f0334feb948",
+      "source": "",
+      "category": "",
+      "question": "who makes this phone?\nAnswer with just the answer.",
+      "answers": [
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung",
+        "samsung"
+      ]
+    },
+    {
+      "id": "362",
+      "image_sha256": "ebcfdac07a2d5d68d9daf2f0ba253b9b38c89475a4810e99753c8424846fec70",
+      "source": "",
+      "category": "",
+      "question": "how much liquid is there?\nAnswer with just the answer.",
+      "answers": [
+        "325",
+        "200 ml",
+        "200 mls",
+        "200 ml",
+        "300ml",
+        "525 ml",
+        "unanswerable",
+        "300ml",
+        "300ml",
+        "175ml"
+      ]
+    },
+    {
+      "id": "4781",
+      "image_sha256": "9c59eef611c8b3b85c7cd17b49a32bf093677b95c11ecf05647c2bdefab606cc",
+      "source": "",
+      "category": "",
+      "question": "what is the website for this airline?\nAnswer with just the answer.",
+      "answers": [
+        "www.emirates.com",
+        "www.emirates.com",
+        "www.emirates.com",
+        "adidas",
+        "emirates.com",
+        "www.emirates.com",
+        "www.emirates.com",
+        "emirates.com",
+        "emirates.com",
+        "www.emirates.com"
+      ]
+    },
+    {
+      "id": "3973",
+      "image_sha256": "b71ed54fd1f90888e0755a101ca524600254a39692d6e278040c2f89f3d5aeef",
+      "source": "",
+      "category": "",
+      "question": "what is one of the buttons on the keyboard saying?\nAnswer with just the answer.",
+      "answers": [
+        "e",
+        "u",
+        "yield",
+        "c",
+        "u",
+        "&",
+        "f9",
+        "7",
+        "f8",
+        "u"
+      ]
+    },
+    {
+      "id": "401",
+      "image_sha256": "bbe7f7a1215e88b1004994314ce23d754fee061cb90682fd6418a932d8720ba6",
+      "source": "",
+      "category": "",
+      "question": "how much are energy drinks?\nAnswer with just the answer.",
+      "answers": [
+        "1.",
+        "1",
+        "£1",
+        "1 euro",
+        "1 euro",
+        "1 euro",
+        "1",
+        "£1",
+        "1",
+        "1 euro"
+      ]
+    }
+  ]
+}

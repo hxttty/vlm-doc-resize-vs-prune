@@ -1,0 +1,764 @@
+{
+  "DocVQA/1740": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "1740",
+      "image_sha256": "49fe93aee662e0f1ccaef1829b92b82f51f995511d39ee0deac5cb65f379f6e6",
+      "image_size": [
+        1768,
+        2262
+      ],
+      "native_qwen4_n": 3905,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.2387408088235294,
+      "legacy_prompt_digest": "bfd2f0b9cb04b19fdaa542a0542e154f6f291a4509681d9ecff7c90e7e977e37"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 1441.9027190000406,
+        "preprocess_ms": 114.85263500003384,
+        "resize_ms": 32.7846469999713,
+        "selector_ms": 90.92095947265625,
+        "model_ttft_ms": 1326.825439453125,
+        "vit_ms": 975.0609741210938,
+        "llm_prefill_ms": 348.5224914550781,
+        "peak_vram_mib": 9256.53662109375,
+        "requested_k": 1953,
+        "original_tokens": 3905,
+        "kept_tokens": 1953,
+        "kept_ratio": 0.5001280409731114,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 1953,
+        "grid_mismatch": false,
+        "native_resize_ms": 32.7846469999713,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          71,
+          55
+        ],
+        "grid": [
+          71,
+          55
+        ],
+        "tiles": 1,
+        "visual_placeholders": 3905,
+        "execution_signature": "((71, 55), 'geoprune', 1953, [(23, 1953)], None, True, True, None)",
+        "model_wall_to_first_ms": 1327.0500840000068,
+        "first_token_id": 20,
+        "prediction": "59",
+        "prefill_wall_ms": 1327.2810089999894,
+        "generation_wall_ms": 1449.339182000017,
+        "generated_tokens": 2,
+        "target_k": 1953,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 9256.53662109375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 1.7380675570000221,
+    "question": "Among dieters and weight watchers, how many persons used ‘31 or more times’ ?\nAnswer with just the answer.",
+    "answers": [
+      "59"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/1065": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "1065",
+      "image_sha256": "5bc5a3d93d4a24f8ac8158706f71449ba99dc80513b81f320d220b29ddfaa187",
+      "image_size": [
+        800,
+        557
+      ],
+      "native_qwen4_n": 425,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.27688419117647056,
+      "legacy_prompt_digest": "52e2b1097d1dc62b50e91b534b3cd25daf6dd756a44798444793c50f684d92fc"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 139.99545800004398,
+        "preprocess_ms": 11.535070000036285,
+        "resize_ms": 2.9059859999733817,
+        "selector_ms": 19.363840103149414,
+        "model_ttft_ms": 128.31539916992188,
+        "vit_ms": 57.589759826660156,
+        "llm_prefill_ms": 68.59059143066406,
+        "peak_vram_mib": 8558.82177734375,
+        "requested_k": 213,
+        "original_tokens": 425,
+        "kept_tokens": 213,
+        "kept_ratio": 0.5011764705882353,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 213,
+        "grid_mismatch": false,
+        "native_resize_ms": 2.9059859999733817,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          17,
+          25
+        ],
+        "grid": [
+          17,
+          25
+        ],
+        "tiles": 1,
+        "visual_placeholders": 425,
+        "execution_signature": "((17, 25), 'geoprune', 213, [(23, 213)], None, True, True, None)",
+        "model_wall_to_first_ms": 128.4603880000077,
+        "first_token_id": 785,
+        "prediction": "The chart does not provide information about the share of adults in the federal government. It displays data related to cellphone manufacturers, credit card companies, e-mail providers,",
+        "prefill_wall_ms": 128.6265569999614,
+        "generation_wall_ms": 2006.3182850000203,
+        "generated_tokens": 32,
+        "target_k": 213,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8558.82177734375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 2.0401944120000053,
+    "question": "What is the share of adults in the federal government?\nAnswer with just the answer.",
+    "answers": [
+      "98"
+    ],
+    "category": "human_test",
+    "dataset_name": ""
+  },
+  "OCRBench/459": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "459",
+      "category": "Scene Text-centric VQA",
+      "dataset_name": "ocrVQA",
+      "image_sha256": "40ea8aa4911cf1a88b5d1c4f24ce5595d2eb60f9d0da6a1faefaf6b898e85336",
+      "image_size": [
+        386,
+        500
+      ],
+      "native_qwen4_n": 192,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.3356311274509804,
+      "legacy_prompt_digest": "e86b99a9e6c4d2e64514daac43168c5b60847f774bd07684e9a4aa5d997dd9c1"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 125.23966399999154,
+        "preprocess_ms": 6.952474999934566,
+        "resize_ms": 1.7892119999487477,
+        "selector_ms": 22.87820816040039,
+        "model_ttft_ms": 118.150146484375,
+        "vit_ms": 50.20876693725586,
+        "llm_prefill_ms": 65.88518524169922,
+        "peak_vram_mib": 8512.10498046875,
+        "requested_k": 96,
+        "original_tokens": 192,
+        "kept_tokens": 96,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 96,
+        "grid_mismatch": false,
+        "native_resize_ms": 1.7892119999487477,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          16,
+          12
+        ],
+        "grid": [
+          16,
+          12
+        ],
+        "tiles": 1,
+        "visual_placeholders": 192,
+        "execution_signature": "((16, 12), 'geoprune', 96, [(23, 96)], None, True, True, None)",
+        "model_wall_to_first_ms": 118.28718900005697,
+        "first_token_id": 17,
+        "prediction": "2016",
+        "prefill_wall_ms": 118.46756099998856,
+        "generation_wall_ms": 363.7472970000317,
+        "generated_tokens": 4,
+        "target_k": 96,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8512.10498046875,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.3781401910000568,
+    "question": "What is the year printed on this calendar?\nAnswer with just the answer.",
+    "answers": [
+      "2016"
+    ],
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "ocrVQA"
+  },
+  "TextVQA/960": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "960",
+      "image_sha256": "33c0e08b097f3cce7158d06dd5db45c773a5ebc455362fedbbe746ea20012abc",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "native_qwen4_n": 1024,
+      "native_internvl3_tiles": 10,
+      "block_contrast_density": 0.3631433823529412,
+      "legacy_prompt_digest": "61cfaa1909589e4c702fc97351ef031c5745788fecf2be82084e75bd1912bfe5"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 283.2605019999619,
+        "preprocess_ms": 17.37294099996234,
+        "resize_ms": 0.0716439999450813,
+        "selector_ms": 21.556224822998047,
+        "model_ttft_ms": 265.67987060546875,
+        "vit_ms": 148.62322998046875,
+        "llm_prefill_ms": 114.79039764404297,
+        "peak_vram_mib": 8678.9150390625,
+        "requested_k": 512,
+        "original_tokens": 1024,
+        "kept_tokens": 512,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 512,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.0716439999450813,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          32,
+          32
+        ],
+        "grid": [
+          32,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 1024,
+        "execution_signature": "((32, 32), 'geoprune', 512, [(23, 512)], None, True, True, None)",
+        "model_wall_to_first_ms": 265.88756099999955,
+        "first_token_id": 558,
+        "prediction": "ice watch",
+        "prefill_wall_ms": 266.11400399997365,
+        "generation_wall_ms": 391.5347649999603,
+        "generated_tokens": 2,
+        "target_k": 512,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8678.9150390625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.4339457039999388,
+    "question": "what brand is the watch?\nAnswer with just the answer.",
+    "answers": [
+      "ice",
+      "ice",
+      "ice",
+      "ce",
+      "ice",
+      "ice",
+      "ice",
+      "ice",
+      "ice",
+      "ice"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "DocVQA/3510": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "3510",
+      "image_sha256": "2e2221d9a1731f9eb6926dd5779ce72d830fcfb11e9ef5c88e8970a7664428b1",
+      "image_size": [
+        1717,
+        2213
+      ],
+      "native_qwen4_n": 3726,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.25926776960784315,
+      "legacy_prompt_digest": "5eaaa00d1b8ffa5f4a9531c41ae559ea4ef8a1f71f7db5abcd34c84c13cf5007"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 1344.917496999983,
+        "preprocess_ms": 100.50809399990612,
+        "resize_ms": 31.14682599994012,
+        "selector_ms": 89.2938232421875,
+        "model_ttft_ms": 1244.1875,
+        "vit_ms": 903.9493408203125,
+        "llm_prefill_ms": 336.8980407714844,
+        "peak_vram_mib": 9220.64697265625,
+        "requested_k": 1863,
+        "original_tokens": 3726,
+        "kept_tokens": 1863,
+        "kept_ratio": 0.5,
+        "score": 0.9615384615384616,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 1863,
+        "grid_mismatch": false,
+        "native_resize_ms": 31.14682599994012,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          69,
+          54
+        ],
+        "grid": [
+          69,
+          54
+        ],
+        "tiles": 1,
+        "visual_placeholders": 3726,
+        "execution_signature": "((69, 54), 'geoprune', 1863, [(23, 1863)], None, True, True, None)",
+        "model_wall_to_first_ms": 1244.409403000077,
+        "first_token_id": 25406,
+        "prediction": "Camel Club Program (\"CCP\")",
+        "prefill_wall_ms": 1244.630830999995,
+        "generation_wall_ms": 1742.8595899999664,
+        "generated_tokens": 8,
+        "target_k": 1863,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 9220.64697265625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 1.9270163850000017,
+    "question": "what is the name of sponsorship program?\nAnswer with just the answer.",
+    "answers": [
+      "camel club program(\"ccp\")"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/1748": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "1748",
+      "image_sha256": "1d4964a6095fd5aceb5df11762411fe53cccff3be4e419e4bf09d4cf52a6cb4e",
+      "image_size": [
+        800,
+        557
+      ],
+      "native_qwen4_n": 425,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.1889705882352941,
+      "legacy_prompt_digest": "e2c7feb9d75fbba49f7cf92d590925f77ac015efbc82fcb85d7b8ffdff522b10"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 141.42398000001322,
+        "preprocess_ms": 11.638783000080366,
+        "resize_ms": 2.982965000001059,
+        "selector_ms": 19.24198341369629,
+        "model_ttft_ms": 129.63430786132812,
+        "vit_ms": 57.260032653808594,
+        "llm_prefill_ms": 70.22386932373047,
+        "peak_vram_mib": 8558.82177734375,
+        "requested_k": 213,
+        "original_tokens": 425,
+        "kept_tokens": 213,
+        "kept_ratio": 0.5011764705882353,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 213,
+        "grid_mismatch": false,
+        "native_resize_ms": 2.982965000001059,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          17,
+          25
+        ],
+        "grid": [
+          17,
+          25
+        ],
+        "tiles": 1,
+        "visual_placeholders": 425,
+        "execution_signature": "((17, 25), 'geoprune', 213, [(23, 213)], None, True, True, None)",
+        "model_wall_to_first_ms": 129.78519699993285,
+        "first_token_id": 22,
+        "prediction": "7982",
+        "prefill_wall_ms": 129.96747199997571,
+        "generation_wall_ms": 378.1111859999555,
+        "generated_tokens": 4,
+        "target_k": 213,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8558.82177734375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.4130501729999878,
+    "question": "How much revenue did Zalando generate in 2020?\nAnswer with just the answer.",
+    "answers": [
+      "7982"
+    ],
+    "category": "augmented_test",
+    "dataset_name": ""
+  },
+  "OCRBench/389": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "389",
+      "category": "Scene Text-centric VQA",
+      "dataset_name": "textVQA",
+      "image_sha256": "7f3bc440398a8f5ee115fd5af64ded9e98217ddaa5cd792120a6d17219c14f9c",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "native_qwen4_n": 1024,
+      "native_internvl3_tiles": 10,
+      "block_contrast_density": 0.18972120098039216,
+      "legacy_prompt_digest": "4526dba2a518ac7836454d2fc9eccc1151121c6224b5be195fb5d22518a75ccd"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 281.76445399992645,
+        "preprocess_ms": 17.37390799996774,
+        "resize_ms": 0.07354900003520015,
+        "selector_ms": 21.43129539489746,
+        "model_ttft_ms": 264.1653747558594,
+        "vit_ms": 147.76217651367188,
+        "llm_prefill_ms": 114.00601959228516,
+        "peak_vram_mib": 8678.9150390625,
+        "requested_k": 512,
+        "original_tokens": 1024,
+        "kept_tokens": 512,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 512,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.07354900003520015,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          32,
+          32
+        ],
+        "grid": [
+          32,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 1024,
+        "execution_signature": "((32, 32), 'geoprune', 512, [(23, 512)], None, True, True, None)",
+        "model_wall_to_first_ms": 264.3905459999587,
+        "first_token_id": 21490,
+        "prediction": "nikolai gogol",
+        "prefill_wall_ms": 264.57452299996476,
+        "generation_wall_ms": 638.5930540000118,
+        "generated_tokens": 6,
+        "target_k": 512,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8678.9150390625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.6808594740000444,
+    "question": "what is the author of the books name?\nAnswer with just the answer.",
+    "answers": [
+      "nikos kazantzakis"
+    ],
+    "category": "Scene Text-centric VQA",
+    "dataset_name": "textVQA"
+  },
+  "TextVQA/431": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "431",
+      "image_sha256": "916eb03ce03170919bed64c6cafc3a1f196bd27eeaab8c62b0926ab824b8783b",
+      "image_size": [
+        1024,
+        683
+      ],
+      "native_qwen4_n": 672,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.29007352941176473,
+      "legacy_prompt_digest": "945f95bcc48fd1aab75ef430b2eca21ee53eb35b6d71df913a2c31f030ba1fe6"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 171.55013000001418,
+        "preprocess_ms": 16.58899599999586,
+        "resize_ms": 4.460137000023678,
+        "selector_ms": 12.630016326904297,
+        "model_ttft_ms": 154.8072967529297,
+        "vit_ms": 82.61325073242188,
+        "llm_prefill_ms": 70.0241928100586,
+        "peak_vram_mib": 8608.3408203125,
+        "requested_k": 336,
+        "original_tokens": 672,
+        "kept_tokens": 336,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 336,
+        "grid_mismatch": false,
+        "native_resize_ms": 4.460137000023678,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          21,
+          32
+        ],
+        "grid": [
+          21,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 672,
+        "execution_signature": "((21, 32), 'geoprune', 336, [(23, 336)], None, True, True, None)",
+        "model_wall_to_first_ms": 154.96113400001832,
+        "first_token_id": 65,
+        "prediction": "bella",
+        "prefill_wall_ms": 155.13281000005463,
+        "generation_wall_ms": 278.93561899998076,
+        "generated_tokens": 2,
+        "target_k": 336,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8608.3408203125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.31769739899993965,
+    "question": "what beer is that?\nAnswer with just the answer.",
+    "answers": [
+      "dolita",
+      "bolita",
+      "dolita",
+      "bolita",
+      "bolita",
+      "cigar city",
+      "bolita",
+      "bolita",
+      "bolita",
+      "bonita"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "DocVQA/5133": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "5133",
+      "image_sha256": "ac0249e9a9ddc821fef60c9d73aab3732f8b4d317ab9909aa9999c751f147e96",
+      "image_size": [
+        1811,
+        2497
+      ],
+      "native_qwen4_n": 4446,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.12902879901960784,
+      "legacy_prompt_digest": "17068de1fe87a653bf8bded2bf513ddb7d81249b62e805c27713ef55e275380a"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 1663.4122890000071,
+        "preprocess_ms": 128.43029400005435,
+        "resize_ms": 40.50447899999199,
+        "selector_ms": 88.43775939941406,
+        "model_ttft_ms": 1534.762939453125,
+        "vit_ms": 1146.4171142578125,
+        "llm_prefill_ms": 384.6963195800781,
+        "peak_vram_mib": 9365.00341796875,
+        "requested_k": 2223,
+        "original_tokens": 4446,
+        "kept_tokens": 2223,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 2223,
+        "grid_mismatch": false,
+        "native_resize_ms": 40.50447899999199,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          78,
+          57
+        ],
+        "grid": [
+          78,
+          57
+        ],
+        "tiles": 1,
+        "visual_placeholders": 4446,
+        "execution_signature": "((78, 57), 'geoprune', 2223, [(23, 2223)], None, True, True, None)",
+        "model_wall_to_first_ms": 1534.9819949999528,
+        "first_token_id": 6954,
+        "prediction": "Net Block",
+        "prefill_wall_ms": 1535.2269339999793,
+        "generation_wall_ms": 1659.8007679999682,
+        "generated_tokens": 2,
+        "target_k": 2223,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 9365.00341796875,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 1.8820547780001107,
+    "question": "What is obtained by deducting  depreciation from 'Gross Block' (gross block - depreciation)?\nAnswer with just the answer.",
+    "answers": [
+      "Net Block"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/534": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "534",
+      "image_sha256": "5c12153080dc7b8e8769a29a4ee2ae9a921407eb5d0a7a9bc2b43506843ec750",
+      "image_size": [
+        858,
+        507
+      ],
+      "native_qwen4_n": 432,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.1782015931372549,
+      "legacy_prompt_digest": "a0d113f228ec9ac8dc85b920e7e52782a2cff7e09a7dfdfbb5de9a6a164ee550"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 144.0309240000488,
+        "preprocess_ms": 12.610741000003145,
+        "resize_ms": 3.926350000028833,
+        "selector_ms": 19.41913604736328,
+        "model_ttft_ms": 131.27781677246094,
+        "vit_ms": 58.77043151855469,
+        "llm_prefill_ms": 70.434814453125,
+        "peak_vram_mib": 8560.2236328125,
+        "requested_k": 216,
+        "original_tokens": 432,
+        "kept_tokens": 216,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 216,
+        "grid_mismatch": false,
+        "native_resize_ms": 3.926350000028833,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          16,
+          27
+        ],
+        "grid": [
+          16,
+          27
+        ],
+        "tiles": 1,
+        "visual_placeholders": 432,
+        "execution_signature": "((16, 27), 'geoprune', 216, [(23, 216)], None, True, True, None)",
+        "model_wall_to_first_ms": 131.42018300004565,
+        "first_token_id": 24,
+        "prediction": "98.0",
+        "prefill_wall_ms": 131.6012199999932,
+        "generation_wall_ms": 380.09303600006206,
+        "generated_tokens": 4,
+        "target_k": 216,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8560.2236328125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.40854679400001714,
+    "question": "What is the total number of nuclear power plants in U.S. in 2019?\nAnswer with just the answer.",
+    "answers": [
+      "98"
+    ],
+    "category": "human_test",
+    "dataset_name": ""
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "run": {
+    "status": "complete_with_errors",
+    "requested": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+    ]
+  },
+  "p0": {
+    "status": "complete",
+    "scheduled": 32,
+    "attempted": 32,
+    "shared": 0,
+    "skipped": 0,
+    "failed": 0,
+    "oom": 0,
+    "unexpected_errors": 0,
+    "cohort": "legacy",
+    "pages_processed": 32,
+    "cohort_pages": 32,
+    "seconds_this_attempt": 404.70328625600007
+  },
+  "p1": {
+    "status": "complete",
+    "scheduled": 9000,
+    "attempted": 9000,
+    "shared": 0,
+    "skipped": 0,
+    "failed": 0,
+    "oom": 0,
+    "unexpected_errors": 0,
+    "cohort": "ocrbench",
+    "pages_processed": 1000,
+    "cohort_pages": 1000,
+    "seconds_this_attempt": 5601.8186692809995
+  },
+  "p2": {
+    "status": "complete",
+    "scheduled": 4900,
+    "attempted": 4307,
+    "shared": 593,
+    "skipped": 0,
+    "failed": 0,
+    "oom": 0,
+    "unexpected_errors": 0,
+    "cohort": "controller_repeats",
+    "pages_processed": 32,
+    "cohort_pages": 32,
+    "seconds_this_attempt": 4232.145197382999
+  },
+  "p3": {
+    "status": "complete",
+    "scheduled": 5120,
+    "attempted": 4646,
+    "shared": 474,
+    "skipped": 0,
+    "failed": 0,
+    "oom": 0,
+    "unexpected_errors": 0,
+    "cohort": "controller_repeats",
+    "pages_processed": 32,
+    "cohort_pages": 32,
+    "seconds_this_attempt": 4109.434123192001
+  },
+  "p4": {
+    "status": "complete_with_errors",
+    "scheduled": 4096,
+    "attempted": 3664,
+    "shared": 432,
+    "skipped": 0,
+    "failed": 9,
+    "oom": 9,
+    "unexpected_errors": 0,
+    "cohort": "controller_repeats",
+    "pages_processed": 32,
+    "cohort_pages": 32,
+    "seconds_this_attempt": 5053.457601519
+  }
+}

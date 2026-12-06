@@ -1,0 +1,288 @@
+[
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3812",
+    "image_sha256": "0395cd9071c7e223631abf9e447b21885a955fea16fcac67219968a1efe84765",
+    "image_size": [
+      3160,
+      2136
+    ],
+    "native_qwen4_n": 6633,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.2649969362745098
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4304",
+    "image_sha256": "e92940d1f59d40cc6d4fa858e55cada14c6acd90bee2673af3e956732d7393b1",
+    "image_size": [
+      2966,
+      2286
+    ],
+    "native_qwen4_n": 6603,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.17941176470588235
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4256",
+    "image_sha256": "757535957c671913a437662911913ec306f8f13033a3337b011bb6681cbd381b",
+    "image_size": [
+      3533,
+      2485
+    ],
+    "native_qwen4_n": 8580,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.09592524509803922
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3903",
+    "image_sha256": "aafba6ce1e185a1599472029b373fe8a05e55861d5e013184b43c0e9d7cb904e",
+    "image_size": [
+      2192,
+      3318
+    ],
+    "native_qwen4_n": 7072,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.30317095588235293
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4798",
+    "image_sha256": "82f2e8359e3773d5782fe4ce7d6f3fc7ed9f0caeb6e773cbd3c3c4c91b4f456c",
+    "image_size": [
+      4211,
+      1635
+    ],
+    "native_qwen4_n": 6732,
+    "native_internvl3_tiles": 11,
+    "block_contrast_density": 0.2166360294117647
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2614",
+    "image_sha256": "7dd8420e3c9155c7f371ff85d31cd59986e1229d3588e3c325b3051b73715c96",
+    "image_size": [
+      1899,
+      2358
+    ],
+    "native_qwen4_n": 4366,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.248422181372549
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2439",
+    "image_sha256": "46db11463d40a02c36aa527b25a2c0572fb40c3d6b6bc9d1d5deddd0a6625a6e",
+    "image_size": [
+      2190,
+      3311
+    ],
+    "native_qwen4_n": 7004,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.30049019607843136
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "134",
+    "image_sha256": "649434ec1b79010ec449fb82627ffe4d25354bda7a332635a8191b34528921e7",
+    "image_size": [
+      6896,
+      5359
+    ],
+    "native_qwen4_n": 16240,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.07878370098039215
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3979",
+    "image_sha256": "a7d2847f9ddf50344d6d907590485fe780b8a2125ab40b46a71465aba99e7c30",
+    "image_size": [
+      2952,
+      2288
+    ],
+    "native_qwen4_n": 6624,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.1910998774509804
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "5107",
+    "image_sha256": "c3a21b9afd1089e1d82a441bd4cbc2bbf6647b373b0e682be29ca6e79fddbc76",
+    "image_size": [
+      2497,
+      1811
+    ],
+    "native_qwen4_n": 4446,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.15618872549019608
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4421",
+    "image_sha256": "4fce98693dc58e576dd9d22a027702d377a6334504c0443d50ea351867234b54",
+    "image_size": [
+      1811,
+      2497
+    ],
+    "native_qwen4_n": 4446,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.1313265931372549
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4074",
+    "image_sha256": "1db7cddf8b3b433bfda4918bc521d6908cc66f668519c92c92b1c12d02dab04e",
+    "image_size": [
+      1744,
+      2468
+    ],
+    "native_qwen4_n": 4158,
+    "native_internvl3_tiles": 7,
+    "block_contrast_density": 0.18754595588235295
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "572",
+    "image_sha256": "63f85f11ff2ae46dfe48002f93fca0aca77fa1b4ef18bb77f3b6a0ef2f944f59",
+    "image_size": [
+      5338,
+      6880
+    ],
+    "native_qwen4_n": 16240,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.1653952205882353
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3973",
+    "image_sha256": "2afc745456929674a573d00a7da3e4d29a0e027646bcc425a3aed6d7485f217e",
+    "image_size": [
+      1857,
+      2346
+    ],
+    "native_qwen4_n": 4234,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.3050857843137255
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4435",
+    "image_sha256": "78bc0c3213b3af8366fea4b7eafe4c67f983141e63ffd99326b7054043fe81ba",
+    "image_size": [
+      1811,
+      2497
+    ],
+    "native_qwen4_n": 4446,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.22647058823529412
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3044",
+    "image_sha256": "d33ac3dc47e630db756e799c79494db3d3adf0d1dd7b2096271a29bca0b747c3",
+    "image_size": [
+      1822,
+      2306
+    ],
+    "native_qwen4_n": 4104,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.2989276960784314
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "3765",
+    "image_sha256": "493d618b67a919bd4638486997e7f17e47a6d1a0c5e47e3a61529f9b9d9839df",
+    "image_size": [
+      1811,
+      2497
+    ],
+    "native_qwen4_n": 4446,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.1584252450980392
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "4848",
+    "image_sha256": "38e03b63db4d4b22f44cbe3953ffedb0bebb4da1d4e6f8b5fc0a09aebf0ff5c4",
+    "image_size": [
+      3712,
+      1290
+    ],
+    "native_qwen4_n": 4640,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.24019607843137256
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "1621",
+    "image_sha256": "0150833f9cc2de75e046727bb52fcda99dfb87f1389e41f829bfdaad6c929c64",
+    "image_size": [
+      1800,
+      3098
+    ],
+    "native_qwen4_n": 5432,
+    "native_internvl3_tiles": 9,
+    "block_contrast_density": 0.3077359068627451
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2207",
+    "image_sha256": "0c4779de757ebbb1a26d8b5b9d4b69aac5cc2fb2e9e1e5e908c432bb7409a5fe",
+    "image_size": [
+      1865,
+      2305
+    ],
+    "native_qwen4_n": 4176,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.2036917892156863
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "2247",
+    "image_sha256": "996280396a8810f59dedaf10a179ff3cf5b2f3f20d52b47de7284c1bc3da2557",
+    "image_size": [
+      1876,
+      2368
+    ],
+    "native_qwen4_n": 4366,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.27458639705882354
+  },
+  {
+    "source": "DocVQA",
+    "dataset": "DocVQA",
+    "id": "237",
+    "image_sha256": "7ad138daaeea107739592ed7a0dd00d78b751b707af5f968b1bf5758bf2dd681",
+    "image_size": [
+      1811,
+      2497
+    ],
+    "native_qwen4_n": 4446,
+    "native_internvl3_tiles": 13,
+    "block_contrast_density": 0.248422181372549
+  }
+]

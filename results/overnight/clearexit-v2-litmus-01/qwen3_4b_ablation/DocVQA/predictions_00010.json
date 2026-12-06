@@ -1,0 +1,192 @@
+{
+  "65": {
+    "geoprune_pre_merger_50": {
+      "prediction": "58.5",
+      "original_tokens": 3604,
+      "kept_tokens": 1802,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1094.7960205078125,
+      "prefill_wall_ms": 1094.8792620000063,
+      "vit_ms": 762.2881469726562,
+      "llm_prefill_ms": 329.5364990234375,
+      "generation_wall_ms": 1343.5448090000364,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9196.18701171875,
+      "preprocess_ms": 83.42613500002471,
+      "orig_tokens": 3604,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.487393926999971
+  },
+  "1122": {
+    "geoprune_pre_merger_50": {
+      "prediction": "(716) 634-3145",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1127.5577392578125,
+      "prefill_wall_ms": 1127.6405279999722,
+      "vit_ms": 786.5989379882812,
+      "llm_prefill_ms": 338.0664367675781,
+      "generation_wall_ms": 1990.3748429999837,
+      "generated_tokens": 14,
+      "peak_vram_mib": 9217.43896484375,
+      "preprocess_ms": 87.30961900005241,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 2.096556998999972
+  },
+  "3792": {
+    "geoprune_pre_merger_50": {
+      "prediction": "G14-9A and G19-33A",
+      "original_tokens": 3726,
+      "kept_tokens": 1863,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1144.4395751953125,
+      "prefill_wall_ms": 1144.525639000051,
+      "vit_ms": 807.4557495117188,
+      "llm_prefill_ms": 334.0369873046875,
+      "generation_wall_ms": 2012.436962000038,
+      "generated_tokens": 14,
+      "peak_vram_mib": 9220.64697265625,
+      "preprocess_ms": 86.25101499995935,
+      "orig_tokens": 3726,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 2.1186232019999807
+  },
+  "3015": {
+    "geoprune_pre_merger_50": {
+      "prediction": "FOOD DONATION CENTER",
+      "original_tokens": 3432,
+      "kept_tokens": 1716,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1009.5775756835938,
+      "prefill_wall_ms": 1009.6610609999743,
+      "vit_ms": 712.7838134765625,
+      "llm_prefill_ms": 293.9791259765625,
+      "generation_wall_ms": 1321.6581620000056,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9161.70263671875,
+      "preprocess_ms": 80.3483779999965,
+      "orig_tokens": 3432,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4383905830000003
+  },
+  "3383": {
+    "geoprune_pre_merger_50": {
+      "prediction": "63",
+      "original_tokens": 3796,
+      "kept_tokens": 1898,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1176.9803466796875,
+      "prefill_wall_ms": 1177.0882199999733,
+      "vit_ms": 825.5846557617188,
+      "llm_prefill_ms": 348.0924072265625,
+      "generation_wall_ms": 1304.446564999978,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9234.681640625,
+      "preprocess_ms": 89.01753200001394,
+      "orig_tokens": 3796,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4373021420000214
+  },
+  "2292": {
+    "geoprune_pre_merger_50": {
+      "prediction": "three",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1113.9366455078125,
+      "prefill_wall_ms": 1114.0326359999904,
+      "vit_ms": 774.9601440429688,
+      "llm_prefill_ms": 336.0,
+      "generation_wall_ms": 1177.0574619999934,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 86.1522339999965,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.2822344879999719
+  },
+  "4044": {
+    "geoprune_pre_merger_50": {
+      "prediction": "8:40 PM",
+      "original_tokens": 3905,
+      "kept_tokens": 1953,
+      "kept_ratio": 0.5001280409731114,
+      "model_ttft_ms": 1211.22998046875,
+      "prefill_wall_ms": 1211.3145179999947,
+      "vit_ms": 860.59521484375,
+      "llm_prefill_ms": 347.5445861816406,
+      "generation_wall_ms": 1524.9180069999966,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9256.537109375,
+      "preprocess_ms": 91.56774699999914,
+      "orig_tokens": 3905,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.6640750880000041
+  },
+  "2608": {
+    "geoprune_pre_merger_50": {
+      "prediction": "USA",
+      "original_tokens": 4104,
+      "kept_tokens": 2052,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1290.047607421875,
+      "prefill_wall_ms": 1290.131438000003,
+      "vit_ms": 931.915771484375,
+      "llm_prefill_ms": 354.9767761230469,
+      "generation_wall_ms": 1353.5606899999948,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9296.43310546875,
+      "preprocess_ms": 97.44470800001181,
+      "orig_tokens": 4104,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5180629470000326
+  },
+  "3602": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Florence",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1108.08740234375,
+      "prefill_wall_ms": 1108.1664849999697,
+      "vit_ms": 775.6134643554688,
+      "llm_prefill_ms": 329.5344543457031,
+      "generation_wall_ms": 1232.3021999999924,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 85.19849200001772,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3366809030000013
+  },
+  "296": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Conversion of Loan to Equity",
+      "original_tokens": 3796,
+      "kept_tokens": 1898,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1164.767333984375,
+      "prefill_wall_ms": 1164.8543590000031,
+      "vit_ms": 817.1939697265625,
+      "llm_prefill_ms": 344.59033203125,
+      "generation_wall_ms": 1470.4842649999819,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9234.681640625,
+      "preprocess_ms": 88.48440500003107,
+      "orig_tokens": 3796,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5788396180000177
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "criterion": "First sampled K whose median exceeds 1.05 times the B-specific K=32 median",
+  "batches": {
+    "1": {
+      "baseline_median_ms": 65.20576095581055,
+      "K_knee": 288,
+      "last_plateau_K": 256
+    },
+    "2": {
+      "baseline_median_ms": 66.29785537719727,
+      "K_knee": 128,
+      "last_plateau_K": 96
+    },
+    "4": {
+      "baseline_median_ms": 69.47174453735352,
+      "K_knee": 64,
+      "last_plateau_K": 32
+    }
+  }
+}

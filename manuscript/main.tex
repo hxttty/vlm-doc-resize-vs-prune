@@ -1,0 +1,866 @@
+\documentclass[3p,11pt]{elsarticle}
+\usepackage{lmodern}
+% Intended publication route: traditional subscription (0 APC).
+\usepackage{amsmath,amssymb,amsfonts,booktabs,graphicx,array,tabularx}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor,tikz}
+\usetikzlibrary{positioning,arrows.meta,calc,shapes.geometric}
+\usepackage{algorithm,algpseudocode,subcaption}
+\usepackage[hidelinks]{hyperref}
+\journal{Neurocomputing}
+\hypersetup{pdftitle={When to Resize Images or Prune Visual Tokens for Low-Latency Document Understanding},
+            pdfauthor={Xiaoyu He}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\val}[1]{\ensuremath{#1}}
+\newsavebox{\manuscriptnumericbox}
+\newenvironment{fittabular}[1]{%
+  \setlength{\tabcolsep}{3.4pt}\begin{lrbox}{\manuscriptnumericbox}\begin{tabular}{@{}#1@{}}%
+}{\end{tabular}\end{lrbox}%
+  \ifdim\wd\manuscriptnumericbox>\linewidth\resizebox{\linewidth}{!}{\usebox{\manuscriptnumericbox}}%
+  \else\usebox{\manuscriptnumericbox}\fi}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\emergencystretch=1.6em
+
+\begin{document}
+\begin{frontmatter}
+\title{When to Resize Images or Prune Visual Tokens for Low-Latency Document Understanding}
+\author[cn]{Xiaoyu He\corref{cor1}}
+\ead{hexiaoyu@nsu.edu.cn}
+\cortext[cor1]{Corresponding author. ORCID: \href{https://orcid.org/0009-0005-0467-658X}{0009-0005-0467-658X}.}
+\address[cn]{Chengdu Neusoft University, Chengdu, Sichuan, China}
+
+\begin{abstract}
+Dynamic-resolution vision-language models shorten visual sequences for document reading by resampling the image or dropping visual tokens, yielding the same decoder length with different text losses and first-token latencies. Rather than proposing a new pruner, this paper presents a hardware-calibrated retention policy and causal diagnostic study across five runs totaling 73,708 scheduled evaluation cells, 360 decoder-prefill timings across three graphics processors (NVIDIA L4, Tesla T4 and Tesla V100-SXM2), and 384 selector timings. Batch-one prefill crossings do not follow datasheet compute-to-bandwidth ratios: half-precision Qwen3-VL-4B crosses at 96 tokens on T4, 160 on L4 and 352 on V100-SXM2, proving target-stack calibration is essential. On 1,000 official optical character recognition benchmark (OCRBench) prompts, a 256-token floor recovers 45 net answers for PixelPrune (43 from bypassing small images; cluster Holm $p=0.00080$) while saving 4.76\,ms. On 160 unseen pages across three checkpoints from two families, tightening from 50\% to 25\% shifts all matched-count pruning-minus-scaling gaps toward scaling (ClearExit: $-8.38$, $-9.69$, $-5.52$ percentage points; none clears 75-test Holm adjustment, whereas InternVL3 PreViT-Grad does, $p=0.0256$). On Qwen3-VL-8B, a five-point floor sweep separates sub-millisecond hardware floors ($64$--$96$) from a paid quality floor ($256$), and compressed arms complete 160/160 pages where full resolution fails on 9/160. On 70 large document pages at 50\%, PixelPrune cuts 95th-percentile latency from 5.31 to 3.43\,s (Holm $p=0.0336$), while 25\% resizing reaches 2.27\,s on the 48-page subset. Counterfactual zero-selector analysis confirms spatial fidelity limits 25\% PixelPrune, and a frozen geometry switch adds latency everywhere.
+\end{abstract}
+\begin{keyword}
+Document understanding \sep Vision-language models \sep Visual token pruning \sep Image resampling \sep Roofline calibration \sep Time to first token
+\end{keyword}
+\end{frontmatter}
+
+\section{Introduction}\label{sec:intro}
+Deploying a vision-language model (VLM) for document reading on a single graphics processor creates competing constraints on spatial detail, first-token responsiveness and device memory. A scanned invoice with broad margins and a tightly cropped receipt can occupy the same pixel area while carrying very different fractions of text. Preserving a decimal point or table alignment matters for answer quality, whereas an unthrottled page on a 24\,GB accelerator can exhaust device memory before generating a single token.
+
+Dynamic-resolution VLMs~\cite{bai2025qwen25vl,bai2025qwen3vl,zhu2025internvl3} expose two training-free ways to shorten the visual sequence: resampling the page via native scaling (continuous grid resizing or multi-tile reduction), or retaining selected patches at their original scale via token pruning. Three coupled choices govern the resulting trade-off. \emph{How many} tokens can the decoder ingest near its small-sequence latency plateau? \emph{Where} should spatial information be discarded? \emph{When} should reduction act across preprocessing, vision encoding and language-model prefill? Comparing a late selector against full resolution at a single nominal budget conflates all three choices.
+
+Recent diagnostic work has established that simple image downsampling often rivals or outperforms complex visual token pruning in accuracy~\cite{wen2025rightproblem,wang2025worsethanrandom,liao2026vtcbench}, and that vision-encoder and selector costs can outweigh downstream token reduction in end-to-end latency~\cite{yin2026rescuing,dou2026breakeven}. Building on that shift from algorithm chasing toward rigorous inference diagnosis, we do not claim a new state-of-the-art pruner. Instead, we provide a \emph{hardware-calibrated operating policy} and a set of \emph{causal and forensic diagnostics} under frozen weights and a single outer wall clock from decoded RGB image to synchronized first token. Both the intra-encoder scorer (\emph{ClearExit}) and a geometry-based switching rule are designed and analyzed as controlled causal and falsification baselines.
+
+Across three discovery runs (47,040 scheduled cells), a confirmation suite (23,148 cells) and a targeted follow-up suite (3,520 cells plus cross-hardware microbenchmarks), we compare continuous-grid scaling on Qwen3-VL-4B and Qwen3-VL-8B with rigid $448{\times}448$ tile reduction on InternVL3-8B. We make four specific contributions beyond prior downsampling benchmarks:
+\begin{enumerate}
+\item \textbf{Empirical Roofline floor calibration across three GPUs.} We measure decoder-prefill crossings on NVIDIA L4, Tesla T4 and Tesla V100-SXM2 (360 timed points, Fig.~\ref{fig:roofline}) and run an interleaved five-point floor Pareto sweep ($F\in\{0,64,96,128,256\}$) on Qwen3-VL-8B (Fig.~\ref{fig:q8_floor}). The sweep falsifies naive datasheet peak-to-bandwidth shortcuts and cleanly separates sub-millisecond hardware floors from paid quality floors.
+\item \textbf{Mechanism decomposition on full official OCRBench.} Evaluating all 1,000 prompts (930 images) with offline bypass-only controls isolates how much floor recovery stems from leaving small pages ($N\leq256$) intact versus restoring underfilled masks on larger pages.
+\item \textbf{Matched-realized-$K$ multi-budget analysis with completion and tail boundaries.} On 160 unseen pages across three budgets (50\%, 35\%, 25\%), we match token counts page by page across two encoding paradigms, account explicitly for 9/160 out-of-memory (OOM) failures on Qwen3-VL-8B, separate unfused selector cost from spatial fidelity loss via a zero-overhead selector counterfactual, and bound high-resolution DocVQA ($N>4096$) tail latency using both 70-page matched-50\% comparisons and a 48-page cross-budget 25\% resize anchor.
+\item \textbf{Forensic implementation and representation diagnostics.} We replicate an exact 32-image PixelPrune selector audit across L4, T4 and V100-SXM2 (capturing a consistent $2.6$--$2.7\times$ GPU slowdown caused by host-synchronizing loops), uncover a raw foreground-ranking inversion driven by $2{\times}2$ feature-averaging order on 24 SHA-256-matched masked pages (Fig.~\ref{fig:glyph_probe}), and report a 12-cell same-schedule causal intervention on InternVL3-8B alongside a falsified frozen routing rule.
+\end{enumerate}
+
+\section{Related work and method taxonomy}\label{sec:related}
+Visual instruction tuning and native dynamic-resolution encoders expose document text at sequence lengths that vary by two orders of magnitude across pages~\cite{liu2023llava,bai2025qwen25vl,bai2025qwen3vl,zhu2025internvl3}. Where compression acts dictates which portion of end-to-end latency it can reduce (Table~\ref{tab:taxonomy}). Fused scaled dot-product attention (SDPA)~\cite{dao2024flashattention2} permits variable visual lengths without changing the attention kernel, whereas materializing explicit attention maps alters the execution path.
+
+\begin{table}[!htbp]
+\centering\caption{Taxonomy of visual token compression and diagnostic studies by the earliest stage affecting spatial evidence or sequence length.}\label{tab:taxonomy}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.19\linewidth}Y Y@{}}
+\toprule
+Stage & Representative methods & Engineering implication \\
+\midrule
+Image / pre-ViT & Native resizing and tiling~\cite{bai2025qwen3vl,zhu2025internvl3}; CARES~\cite{kimhi2026cares}; PixelPrune~\cite{wang2026pixelprune}; PACE~\cite{liu2026pace}; StreamEmbed~\cite{ko2026streamembed} & Downsampling preserves a regular grid and shrinks every downstream block. Pixel selectors keep native scale but pay mask construction or routing cost. \\
+Inside ViT & ToMe~\cite{bolya2023tome}; SAINT~\cite{jeddi2025saint}; IPCV~\cite{chen2025ipcv}; QuietPrune~\cite{gao2026quietprune}; RSPrune~\cite{zhao2026rsprune} & Merging, similarity or query-guided early pruning requires maintaining group integrity and multiscale feature alignment. \\
+Encoder output / projector & VisionZip~\cite{yang2025visionzip}; DivPrune~\cite{alvar2025divprune}; GeoPrune~\cite{lou2026geoprune}; GOTS~\cite{ling2026gots}; MSDG-Prune~\cite{li2026msdgprune} & Shortens language-model prefill only after the full native image has traversed the vision encoder. \\
+Language model / hybrid & FastV~\cite{chen2024fastv}; SparseVLM~\cite{zhang2025sparsevlm}; DART~\cite{wen2025dart}; V$^2$Drop~\cite{chen2025v2drop}; ET-Prune~\cite{ding2026etprune}; STD~\cite{zhang2026std} & Stage-wise, duplication- or evidence-aware pruning inside the decoder leaves vision-side cost untouched unless paired with early reduction. \\
+Diagnostics and evaluation & Rank collapse~\cite{dong2021attention}; \emph{Right Problem?}~\cite{wen2025rightproblem}; \emph{Worse than Random}~\cite{wang2025worsethanrandom}; VTC-Bench~\cite{liao2026vtcbench}; \emph{Rescuing}~\cite{yin2026rescuing}; Dou \& Tian~\cite{dou2026breakeven}; \emph{Fine Print}~\cite{huang2026fineprint} & Separate nominal token counts from true wall-clock break-even, highlight strong downsampling baselines, and warn against ungrounded saliency scores. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Differentiation from closest 2025--2026 studies.} Two recent works frame our positioning directly. VTC-Bench~\cite{liao2026vtcbench} demonstrates across eight benchmarks that simple image downsampling rivals or surpasses many visual token compressors and uses downsampling as a benchmark-denoising filter, but evaluates static accuracy without Roofline floors, end-to-end clocks or memory admission limits. Dou and Tian~\cite{dou2026breakeven} study end-to-end break-even latency across decision locations and hardware on Qwen2.5-VL-3B, reporting large pre-encoder savings and negative results for validation-tuned conditional triggers under Holm adjustment. Our study complements both by (i) calibrating a hardware-conditional decoder prefill floor $K_{\min}(\mathcal{H},B)$ across three GPUs and resolving the floor's Pareto curve directly on an 8B model, (ii) decomposing official 1,000-prompt OCRBench floor recovery into small-page bypass versus mask restoration, (iii) comparing continuous grids (Qwen3-VL-4B/8B) against rigid multi-tile canvases (InternVL3-8B) at page-exact realized $K$ under a 24\,GB capacity wall, and (iv) auditing high-resolution DocVQA tail latency ($N>4096$) alongside selector host-synchronization and intra-ViT glyph-probe failures.
+
+Other closely related works address complementary regimes. CARES~\cite{kimhi2026cares} trains a lightweight context-aware resolution selector to reduce prefill FLOPs, whereas we evaluate strictly training-free policies. Yin et al.~\cite{yin2026rescuing} document vision-encoder dominance in native-resolution models before focusing on post-training recovery. Huang et al.~\cite{huang2026fineprint} examine full-page OCR transcription where compression triggers excessive decoding length, complementary to our first-token focus. PACE~\cite{liu2026pace} cascades density-based condensation with multimodal token extraction; STD~\cite{zhang2026std} aligns decoder pruning with shallow-to-deep stage roles on Qwen and InternVL families; QuietPrune~\cite{gao2026quietprune}, PixelPrune~\cite{wang2026pixelprune} and RSPrune~\cite{zhao2026rsprune} establish precedence for group-preserving pruning; and StreamEmbed~\cite{ko2026streamembed} notes the serial raster dependency in PixelPrune's predictive scan. Our use of intact $2{\times}2$ merge groups is therefore an architectural requirement rather than a claimed invention. Direct serving comparisons against trained or query-guided methods (PACE, QuietPrune, CARES) and adapted intra-encoder similarity pruning (SAINT~\cite{jeddi2025saint}) remain outside our frozen-weight scope.
+
+\section{Three decisions in early visual reduction}\label{sec:methods}
+\subsection{Outer clock, notation and Amdahl bound}\label{sec:clock}
+We denote the native merged visual token count by $N$, the nominal retention fraction by $b\in(0,1]$, the planned integer target by $k$, and the \emph{realized} merged visual count entering the language decoder by $K$. Subpatches, tiles and text tokens ($L_{\mathrm{text}}$) are tracked separately. Let $H\times W$ be a page's native merged grid and $\mathcal{H}$ denote the serving hardware-and-software configuration (distinct from grid height $H$). For page $i$ and policy $a$, the primary latency endpoint is a single outer wall clock:
+\begin{equation}
+ T_i(a)=t_i(\text{synchronized first token})-t_i(\text{decoded RGB available}).
+ \label{eq:clock}
+\end{equation}
+This timer encloses grid planning, resampling, image processing, host-to-device transfer, mask selection (including research-harness mask hashing and hooks), vision encoding and language-model prefill (Fig.~\ref{fig:framework}). Disk reads, JPEG/PNG decoding, request queueing and subsequent decode tokens lie outside Eq.~\eqref{eq:clock}. Because resizing occurs inside preprocessing and intra-ViT selection occurs inside vision encoding, component timers overlap and must not be summed naively.
+
+Matching $b$ confounds the spatial operator with the retention count. Matching $K$ removes that mismatch while permitting encoder work to vary by depth. By Amdahl's law~\cite{amdahl1967validity}, if native vision encoding accounts for fraction $f$ of a serial reference clock, even eliminating all decoder work bounds ideal speedup at $1/f$ before selector overhead. To separate unfused selector cost from intrinsic visual-sequence cost, we also compute a counterfactual zero-overhead lower bound $T_i^{\mathrm{cf}}(a)=T_i(a)-\mathrm{selector\_ms}_i(a)$. In our logging schema, \texttt{selector\_ms} already includes \texttt{input\_selector\_ms} (on 62 InternVL3 zero-threshold pages it spans both input wall time and an in-model CUDA interval), so subtracting it \emph{once} prevents double subtraction.
+
+\subsection{Hardware-calibrated retention floor}\label{sec:roof}
+Multiplying an $M\times d$ activation by a $d\times d'$ weight matrix requires roughly $2Mdd'$ floating-point operations and $2dd'$ bytes for 16-bit weight streaming. In the weight-dominated limit, arithmetic intensity scales as $M=B(K+L_{\mathrm{text}})$ FLOP/byte~\cite{williams2009roofline}. Peak dense 16-bit throughput divided by peak memory bandwidth yields ideal ridge points of 403\,FLOP/byte on NVIDIA L4 (121\,TFLOP/s, 300\,GB/s GDDR6), 217\,FLOP/byte on Tesla T4 (65\,TFLOP/s, 300\,GB/s GDDR6) and 139\,FLOP/byte on Tesla V100-SXM2 (125\,TFLOP/s, 900\,GB/s HBM2).\footnote{Dense throughput values are half NVIDIA's advertised sparse rates where applicable.} However, eager kernel-launch latency, activation traffic and effective utilization prevent this datasheet ratio from determining a universal token threshold.
+
+We therefore define the empirical first crossing $K_\times(\mathcal{H},B)$ on a sampled grid $\mathcal{K}$ as the smallest $K\in\mathcal{K}$ whose median decoder-prefill latency strictly exceeds $1.05\times$ the same-batch median at $K=32$ (with gaps censoring the crossing). Its preceding sampled grid point, $K_{\mathrm{plat}}=K_{\min}(\mathcal{H},B)=\max\{K\in\mathcal{K}:K<K_\times\}$, defines the empirical hardware plateau. To guard against borderline single-point oscillations, we also report the sustained crossing $K_{\mathrm{sust}}$, the earliest grid point from which every sampled $K'\geq K_{\mathrm{sust}}$ stays above $1.05\times$ baseline.
+
+Separately from the measured plateau $K_{\mathrm{plat}}$, let $F$ denote the \emph{deployed policy floor} passed to Algorithm~\ref{alg:policy}. In the main confirmation matrix we froze $F=256$ across all three checkpoints to study a single cross-model policy, matching the discovery L4 batch-one plateau of Qwen3-VL-4B ($K_\times=288$, $K_{\mathrm{plat}}=256$ at $L_{\mathrm{text}}=40$). Because both 8B decoders cross earlier on L4 ($K_\times=96$, $K_{\mathrm{plat}}=64$), $F=256$ acts as a \emph{paid quality floor} on Qwen3-VL-8B rather than a free plateau floor; our five-point ablation in Section~\ref{sec:q8floor} explicitly sweeps $F\in\{0,64,96,128,256\}$ to separate those two regimes.
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig1_roofline.tex}}
+\caption{Synthetic decoder-prefill latency ($L_{\mathrm{text}}=40$, 3 warm-ups, 10 timed iterations). (a)~L4 Qwen3-VL-4B (BF16, \texttt{litmus-01}) by batch size $B\in\{1,2,4\}$. (b)~L4 cross-model comparison at $B=1$ (BF16); the dashed line marks the deployed policy floor $F=256$, above both 8B crossings ($K_\times=96$). (c)~Cross-GPU Qwen3-VL-4B (FP16, $B=1$) on T4, L4 and V100-SXM2: measured crossings ($96<160<352$) invert the datasheet ridge ordering for V100-SXM2 (139\,FLOP/byte).}\label{fig:roofline}
+\end{figure}
+
+\subsection{Spatial operators, group faithfulness and controls}\label{sec:operators}
+\emph{Native scaling (Algorithm~\ref{alg:policy}).} Given optional upward target snapping $q\in\{1,32\}$, the target count is $k=\min\{N,\,q\lceil\max(F,\lceil bN\rceil)/q\rceil\}$; note that snapping modifies the \emph{target} $k$, so the realized integer grid product $K=hw$ need not be divisible by 32. For continuously rescalable grids (Qwen3-VL), candidate integer dimensions around $(sH,sW)$ with $s=\sqrt{k/N}$ and complementary rounded partners are restricted to $h\leq H$, $w\leq W$ and $hw\geq\min(N,F)$, minimizing
+\begin{equation}
+ |\log(hw/k)|+0.2\,|\log(hW/(wH))| ,
+ \label{eq:grid}
+\end{equation}
+with ties broken by aspect error then dimensions. Bicubic resampling maps the decoded page directly to $(32h,32w)$ pixels in one anti-aliased step, disabling any second resize in the processor. For tiled canvases (InternVL3, $448{\times}448$ tiles yielding 256 tokens each after pixel shuffle, plus a global thumbnail when multi-tile), we enumerate aspect-preserving native tile plans with $256t\geq\min(F,N)$ and choose the closest count to $k$. Because a single native tile already produces 256 tokens, plain ($F=0$) and floored ($F=256$) tile reduction coincide identically whenever $F\leq256$.
+
+\begin{algorithm}[!htbp]
+\caption{Hardware-Floored Early Visual Reduction Policy}\label{alg:policy}
+\footnotesize
+\begin{algorithmic}[1]
+\Require Decoded page $I$, native processor $P$, budget $0<b\leq1$, policy floor $F$ (calibrated via $K_{\min}(\mathcal{H},B)$), optional upward target snap $q\in\{1,32\}$
+\Ensure Native model input and realized visual token count $K$
+\State Obtain native geometry and merged count $N$ from $P$.
+\If{$N\leq F$} \State \Return $(P(I),N)$ \Comment{Native small-page bypass} \EndIf
+\State $k\gets\min\{N,\,q\lceil\max(F,\lceil bN\rceil)/q\rceil\}$
+\If{$k=N$} \State \Return $(P(I),N)$ \EndIf
+\If{$P$ uses one continuously rescalable grid}
+  \State Select admissible $(h,w)$ minimizing Eq.~\eqref{eq:grid} with $hw\geq\min(N,F)$.
+  \If{$hw=N$} \State \Return $(P(I),N)$ \EndIf
+  \State Resample $I$ once via bicubic interpolation to $(32h,32w)$ pixels and pack directly.
+  \State \Return packed input and realized $K=hw$.
+\Else
+  \State Enumerate native tile canvases with $256t\geq\min(F,N)$ (including thumbnail if multi-tile); fall back to native canvas if none qualifies.
+  \State Choose closest $256t$ to $k$ (ties: aspect error, then fewer tiles).
+  \State \Return native processor input and realized $K=256t$.
+\EndIf
+\end{algorithmic}
+\end{algorithm}
+
+\emph{Matched-$K$ pruning controls.} To compare spatial operators without budget confounding, two controls receive the exact realized $K$ returned by Algorithm~\ref{alg:policy} on each panel image (Fig.~\ref{fig:framework}):
+\begin{itemize}
+\item \emph{PreViT-Grad} computes native visual patch embeddings and prunes intact $2{\times}2$ merge groups immediately before transformer block 0 using mean squared luminance Sobel gradient magnitude plus dyadically spaced spatial anchors ($\approx10\%$ of quota).
+\item \emph{ClearExit (causal baseline)} delays selection into the vision encoder: after zero-indexed block 5 (Qwen3-VL-4B) or block 8 (Qwen3-VL-8B) in one stage, and in two stages on InternVL3-8B (retaining $\geq80\%$ per tile at block 5, reaching final $K$ at block 11). Its early-window spectral guidance (EWSG) computes the leading right singular vector $v_1$ of uncentered active group-mean features $x_g$ in FP32, scores residuals $r_g=\|x_g-(x_g^\top v_1)v_1\|_2$, and averages standardized residual and Sobel scores with $\approx10\%$ spatial anchors.
+\end{itemize}
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig2_glyph_probe.tex}}
+\caption{Foreground glyph-mask AUROC across encoder depth on 24 SHA-256-matched rendered pages (seeds 0--23). Patch-first scoring removes leading singular directions before averaging residual norms within each $2{\times}2$ group; group-mean-first averages feature vectors before computing norms. Final points denote emitted merger (M) or projector (P) features.}\label{fig:glyph_probe}
+\end{figure}
+
+\emph{Predictive coding and post-encoder controls.} On Qwen3-VL we integrate the official anchored PixelPrune selector (\path{pred_2d.py}, maximum pixel difference)~\cite{wang2026pixelprune} via a Transformers compatibility bridge. Setting $\tau=0$ removes only exactly predictable blocks; positive $\tau$ values are calibrated per model and nominal budget (without snapping). Our floored PixelPrune wrapper bypasses the selector when $N\leq F$, and for larger pages restores omitted groups in tile-major, row-major raster order whenever raw $K<F$ (introducing an explicit raster spatial preference). On InternVL3-8B we use a custom tile-local port applied independently to each tile (including the thumbnail, with no cross-tile prediction). GeoPrune~\cite{lou2026geoprune} is evaluated at matched $K$ before and after the merger on Qwen3-VL-4B. In discovery, our timed \emph{DART-style} baseline performs post-projector high-norm pivot visual selection (an adaptation of DART's duplication principle~\cite{wen2025dart} to projected visual groups).
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig3_framework.tex}}
+\caption{Request-level placement of the three visual-reduction decisions inside the single outer first-token wall clock. Native scaling supplies the realized token budget $K$ for matched pruning; surviving $2{\times}2$ groups carry their original spatial indices through Flash-SDPA encoding and auxiliary taps. (Explanatory TikZ schematic drafted with AI-assisted LaTeX formatting and verified by the author.)}\label{fig:framework}
+\end{figure}
+
+\emph{Group faithfulness and parity checks.} Every kept merge group preserves its four original patch indices in spatial order, gathering native multimodal rotary positional embeddings (M-RoPE), compacting placeholder tokens and slicing DeepStack auxiliary taps (blocks 5, 11, 17 on Qwen3-VL-4B; 8, 16, 24 on Qwen3-VL-8B) to the exact surviving IDs. Omitting the auxiliary gather for an empty tap list is conceptually compatible with DeepStack-free Qwen3.5 variants, although the shipped Qwen adapter asserts a nonempty tap dictionary and only Qwen3-VL and InternVL3 were tested. Prefill logits and one cached decode step achieved 0.0 maximum absolute error against reference execution on both Qwen checkpoints at full retention (216 groups) and identical irregular masks (108 groups), and on InternVL3-8B at keep-all across three tiles (768 groups).
+
+\emph{Frozen switching controller (falsification control).} Prior to evaluating confirmation outcomes, we froze a geometry-only dispatch rule: route $N\leq256$ to full resolution; otherwise select ClearExit if the image has multiple native tiles, if $b\leq0.35$ and $bN\geq256$, or if $N>4096$; route all remaining pages to Algorithm~\ref{alg:policy}. Note that this rule never routes to PixelPrune and tests whether a simple heuristic improves on fixed scaling.
+
+\section{Experimental setup and statistical protocol}\label{sec:setup}
+\emph{Hardware, software and five-run provenance.} Primary VLM evaluations ran on a single 24\,GB NVIDIA L4 (compute capability 8.9, driver 580.178.04, BF16, PyTorch 2.11.0+cu128, CUDA 12.8, Transformers 5.26.0, 4 intra-op and 4 inter-op CPU threads, seed 42, 32-token output cap). Cross-GPU Roofline and selector checks in \texttt{rebuttal-01} added a 16\,GB Tesla T4 (capability 7.5, driver 580.178.04, CUDA 12.8) and a 16\,GB Tesla V100-SXM2 (capability 7.0, proprietary driver 580.196.07, PyTorch 2.11.0+cu126, CUDA 12.6), both on 8-vCPU hosts with 4/4 CPU threads and Transformers 5.26.0. L4 enforces \texttt{FLASH\_ATTENTION} SDPA, whereas Turing (T4) and Volta (V100) use their supported \texttt{EFFICIENT\_ATTENTION} and \texttt{MATH} SDPA backends. Confirmation and rebuttal pin identical model/processor commits: \texttt{ebb281ec} (\texttt{Qwen/Qwen3-VL-4B-Instruct}, denoted Qwen3-VL-4B), \texttt{259a3b64} (\texttt{OpenGVLab/InternVL3-8B-hf}, InternVL3-8B) and \texttt{0c351dd0} (\texttt{Qwen/Qwen3-VL-8B-Instruct}, Qwen3-VL-8B), plus PixelPrune revision \texttt{8d347eb1}. The confirmation harness is anchored by frozen executable snapshot \texttt{1e9f01d0} (a deterministic content fingerprint built with a fixed timestamp, not an externally dated registration); post-collection analysis scripts (\path{build_paper_stats.py}, \path{compute_rebuttal_offline.py}, \path{build_rebuttal_summary.py}) are versioned separately. In a 32-prompt GeoPrune replay, every prediction, score and token count matched discovery records.
+
+\begin{table}[!htbp]
+\centering\caption{Five-run provenance across L4, T4 and V100-SXM2 (prefix \texttt{clearexit-v2-}). VLM evaluation cells are kept strictly separate from synthetic decoder-prefill Roofline points and selector-only device calls. Shared cells reuse documented identical observations within a run; no unexpected runtime errors occurred.}\label{tab:runs}
+\footnotesize
+\begin{fittabular}{llrrrrrrrr}
+\toprule
+Run & Timer & Files & Scheduled & Live & Shared & Scored & OOM & Roofline & Sel.\ calls \\
+\midrule
+\texttt{night-01} & Model & \val{322} & \val{27\,420} & \val{27\,420} & \val{0} & \val{27\,415} & \val{5} & \val{0} & \val{0} \\ %data @audit.runs:0 files|count scheduled|count attempted|count shared|count scored|count oom|count @reb.runs:0 roofline.points|count selector_replay.device_calls|count
+\texttt{addon-01} & Model & \val{305} & \val{13\,320} & \val{13\,320} & \val{0} & \val{13\,320} & \val{0} & \val{0} & \val{0} \\ %data @audit.runs:1 files|count scheduled|count attempted|count shared|count scored|count oom|count @reb.runs:1 roofline.points|count selector_replay.device_calls|count
+\texttt{litmus-01} & Model & \val{157} & \val{6\,300} & \val{6\,300} & \val{0} & \val{6\,300} & \val{0} & \val{54} & \val{0} \\ %data @audit.runs:2 files|count scheduled|count attempted|count shared|count scored|count oom|count @reb.runs:2 roofline.points|count selector_replay.device_calls|count
+\texttt{shield-01} & Outer E2E & \val{319} & \val{23\,148} & \val{21\,649} & \val{1\,499} & \val{23\,139} & \val{9} & \val{36} & \val{128} \\ %data @audit.runs:3 files|count scheduled|count attempted|count shared|count scored|count oom|count @reb.runs:3 roofline.points|count selector_replay.device_calls|count
+\texttt{rebuttal-01} & Outer E2E & \val{40} & \val{3\,520} & \val{1\,263} & \val{2\,257} & \val{3\,520} & \val{0} & \val{270} & \val{256} \\ %data @reb.runs:4 files.archive_files|count vlm_cells.scheduled|count vlm_cells.attempted|count vlm_cells.shared|count vlm_cells.scored|count vlm_cells.oom|count roofline.points|count selector_replay.device_calls|count
+\midrule
+Total (5 runs) & -- & \val{1\,143} & \val{73\,708} & \val{69\,952} & \val{3\,756} & \val{73\,694} & \val{14} & \val{360} & \val{384} \\ %data @reb.totals:0 files.archive_files|count vlm_cells.scheduled|count vlm_cells.attempted|count vlm_cells.shared|count vlm_cells.scored|count vlm_cells.oom|count roofline.points|count selector_replay.device_calls|count
+\bottomrule
+\end{fittabular}
+\end{table}
+
+Table~\ref{tab:runs} reconciles 73,708 scheduled VLM evaluation cells (69,952 live attempts, 3,756 shared observations, 73,694 scored, 14 full-arm OOMs) across 1,143 archived files, alongside 360 timed Roofline points (0 OOM) and 384 selector-only device calls (192 image--threshold pairs). Note that cell totals include repeated first-token timings and shared observations and do not represent 73,708 independent documents. Calibration and glyph probes carry separate denominators.
+
+\emph{Benchmarks, panel construction and exact scoring rules.} Evaluations draw from DocVQA~\cite{mathew2021docvqa}, ChartQA~\cite{masry2022chartqa}, OCRBench v1~\cite{liu2024ocrbench} and TextVQA~\cite{singh2019textvqa}, plus MMBench~\cite{liu2024mmbench} and CV-Bench counting~\cite{tong2024cambrian} in discovery runs (after offline option-parsing rescoring of 349 MMBench and 214 counting cells). We use \emph{accuracy} for binary correctness (OCRBench) and \emph{score} for fractional endpoints on $[0,1]$, writing 0.01 as 1 percentage point (pp). DocVQA uses thresholded normalized edit similarity (ANLS); ChartQA uses relaxed correctness (5\% tolerance on nonzero numeric answers); OCRBench tests reference substring inclusion (case-sensitive, space-stripped for HME100k). For TextVQA, the frozen harness awards $\min(1,k/3)$ for $k$ matching annotators (0.333/0.667/1.000 for $k=1,2,3$), whereas the bundled reference evaluator averages ten leave-one-annotator-out (LOO) folds (0.300/0.600/0.900); we report the full 10-fold LOO regrading sensitivity in Section~\ref{sec:panel} and Appendix~B.
+
+The frozen unseen evaluation set \texttt{panel\_160} contains 160 unique images disjoint by decoded RGB SHA-256 from all 1,260 discovery images: 48 high-resolution DocVQA pages (Qwen3-VL-4B native $N>4096$), 32 other DocVQA pages, 24 ChartQA, 32 OCRBench and 24 TextVQA images. Thus the unweighted panel score $n^{-1}\sum_{i=1}^{160} s_i$ places explicit task weights of 50\% DocVQA, 15\% ChartQA, 20\% OCRBench and 15\% TextVQA. Appending every remaining eligible high-resolution DocVQA validation image (\texttt{docvqa\_tail\_extra}, $n=22$) yields 70 pooled large pages. PixelPrune thresholds are calibrated on image-only \texttt{cal\_64} (22 DocVQA, 21 ChartQA, 21 TextVQA, disjoint by RGB hash from all evaluation sets), matching mean per-image retention $\bar r=n^{-1}\sum_i K_i/N_i$ at 50/35/25\% ($\tau=0.2969/0.5781/0.6953$ on both Qwen models; $0.1719/0.4531/0.6250$ on InternVL3-8B). Because \texttt{cal\_64} excludes OCRBench and spans Qwen-native $N=120$ to $4{,}032$ (zero pages above $4{,}096$), applying these $\tau$ values to OCRBench and the high-resolution tail tests \emph{transfer of a fixed threshold}, not dataset-optimized retention. We distinguish $\bar r$ from pooled token retention $r_\Sigma=\sum_i K_i/\sum_i N_i$. The official 1,000-question OCRBench spans 930 unique images and intentionally overlaps \texttt{panel\_160} on 32 questions (192 shared Qwen3-VL-4B observations).
+
+\emph{Statistical inference and multiplicity.} Paired differences resample identical units across 10,000 bootstrap draws (seed 42): RGB-image clusters for OCRBench, fixed-size five-stratum resampling for \texttt{panel\_160}, subset-preserving resampling for the 70-page tail, and within-task resampling for discovery. Intervals are two-sided, \emph{pointwise} 95\% percentile CIs. Two-sided $p$-values use null-centered paired bootstrapping with plus-one correction (minimum attainable $p=1/10001$), alongside exact two-sided McNemar tests~\cite{mcnemar1947note} for binary OCRBench discordances. Because 1,000 OCRBench prompts share 930 images, we lead OCRBench inference with the cluster-bootstrap test. Holm step-down adjustment~\cite{holm1979simple} controls familywise error separately per endpoint within each named family (8 contrasts for OCRBench, 75 for the primary multi-budget matrix, 72 for the controller, and dedicated families for the 5-point floor sweep). Because pooling 75 level and interaction contrasts imposes a stringent worst-case step $\alpha=0.05/75\approx0.00067$, we also report exploratory 6-test Holm values for the matched-$K$ interactions and two-sided 80\%-power minimum detectable effects (MDEs). Linear interpolation defines p95 latency among successful requests.
+
+\emph{Research-software AI assistance disclosure (Methods).} In accordance with journal reproducibility policy, generative AI coding assistants---\emph{OpenAI Codex (GPT-6.2-Astra)}, developed by OpenAI, and \emph{Antigravity (Neon)}, developed by Google---were used to assist with experiment-harness engineering, deterministic statistical aggregation scripts, programmatic TikZ plotting code and automated cross-checking between archived JSON logs and LaTeX tables. The author designed every experiment, audited all generated code, verified unit tests, checked SHA-256 archive manifests, confirmed byte-identical reruns of aggregation scripts and manually verified all reported metrics and conclusions.
+
+\section{Main empirical results}\label{sec:results}
+\emph{Discovery motivation (summary; full table in Appendix~A).} In the three discovery runs (\texttt{model} TTFT, excluding host preprocessing), native vision encoding consumed 276.3\,ms of Qwen3-VL-4B's 537.4\,ms mean latency across 1,000 four-task prompts (Table~\ref{tab:discovery}). Even a zero-time decoder would leave over half the clock intact (Amdahl bound $<2\times$). Post-encoder GeoPrune, DivPrune and our DART-style visual selection all kept native ViT latency ($\geq277$\,ms) and trailed floored resizing (0.842 at 247.4\,ms) in both score and speed. Random early (0.522) and uniform grid (0.607) pruning trailed sharply at 50\%. On six tasks ($n=1{,}320$), ClearExit L5 minus PreViT-Grad was $+0.72$\,pp [$-0.44,+1.90$] (Holm $p=0.453$), whereas on InternVL3-8B ($n=500$) two-stage ClearExit led PreViT-Grad by $4.12$\,pp [$+1.81,+6.50$] (Holm $p=0.0052$). Because discovery omitted host preparation and calibrated PixelPrune per dataset, confirmation placed every operator inside the outer clock (Eq.~\eqref{eq:clock}).
+
+\subsection{Cross-GPU and cross-model decoder Roofline sweeps}\label{sec:roof_results}
+Table~\ref{tab:roofline_xpu} and Fig.~\ref{fig:roofline} summarize all 20 decoder-prefill curves (360 timed points, 0 OOM) across L4, T4 and V100-SXM2. Three operational conclusions emerge.
+
+\begin{table}[!htbp]
+\centering\caption{Synthetic decoder-prefill Roofline crossings ($L_{\mathrm{text}}=40$, 360 total timed points, 0 OOM). $K_\times$: first sampled $K$ strictly above $1.05\times$ the $K=32$ median. $K_{\mathrm{plat}}$: preceding sampled grid point. $K_{\mathrm{sust}}$: earliest grid point staying above $1.05\times$ thereafter. Datasheet ridges equal dense 16-bit TFLOP/s divided by peak memory bandwidth. L4 uses \texttt{FLASH\_ATTENTION}; T4 and V100-SXM2 use \texttt{EFFICIENT\_ATTENTION}/\texttt{MATH} SDPA.}\label{tab:roofline_xpu}
+\footnotesize
+\begin{fittabular}{llllrrrrrr}
+\toprule
+Run / GPU (ridge) & Model & Dtype & $B$ & $K_{32}$ (ms) & $K_\times$ & $K_{\mathrm{plat}}$ & $K_{\mathrm{sust}}$ & $K_{256}$ (ms) & $K_{256}/K_{32}$ \\
+\midrule
+\texttt{litmus} / L4 (403) & Qwen3-VL-4B & BF16 & 1 & \val{65.21} & \val{288} & \val{256} & \val{288} & \val{68.09} & \val{1.04} \\ %data @reb.roof:0 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & BF16 & 2 & \val{66.30} & \val{128} & \val{96} & \val{128} & \val{117.16} & \val{1.77} \\ %data @reb.roof:1 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & BF16 & 4 & \val{69.47} & \val{64} & \val{32} & \val{64} & \val{202.02} & \val{2.91} \\ %data @reb.roof:2 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+\texttt{shield} / L4 (403) & InternVL3-8B & BF16 & 1 & \val{70.56} & \val{96} & \val{64} & \val{96} & \val{132.57} & \val{1.88} \\ %data @reb.roof:3 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-8B & BF16 & 1 & \val{80.17} & \val{96} & \val{64} & \val{96} & \val{160.19} & \val{2.00} \\ %data @reb.roof:4 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+\midrule
+\texttt{rebuttal} / L4 (403) & Qwen3-VL-4B & BF16 & 1 & \val{64.63} & \val{160} & \val{128} & \val{320} & \val{66.83} & \val{1.03} \\ %data @reb.roof:5 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & BF16 & 2 & \val{64.97} & \val{128} & \val{96} & \val{128} & \val{114.61} & \val{1.76} \\ %data @reb.roof:6 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & BF16 & 4 & \val{67.88} & \val{64} & \val{32} & \val{64} & \val{198.73} & \val{2.93} \\ %data @reb.roof:7 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 1 & \val{65.24} & \val{160} & \val{128} & \val{160} & \val{70.66} & \val{1.08} \\ %data @reb.roof:8 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 2 & \val{67.00} & \val{128} & \val{96} & \val{128} & \val{121.61} & \val{1.82} \\ %data @reb.roof:9 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 4 & \val{72.27} & \val{64} & \val{32} & \val{64} & \val{201.16} & \val{2.78} \\ %data @reb.roof:10 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-8B & BF16 & 1 & \val{78.74} & \val{96} & \val{64} & \val{96} & \val{139.48} & \val{1.77} \\ %data @reb.roof:11 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-8B & BF16 & 2 & \val{89.89} & \val{64} & \val{32} & \val{64} & \val{238.62} & \val{2.65} \\ %data @reb.roof:12 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-8B & BF16 & 4 & \val{142.78} & \val{64} & \val{32} & \val{64} & \val{352.30} & \val{2.47} \\ %data @reb.roof:13 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+\midrule
+\texttt{rebuttal} / T4 (217) & Qwen3-VL-4B & FP16 & 1 & \val{76.62} & \val{96} & \val{64} & \val{96} & \val{193.87} & \val{2.53} \\ %data @reb.roof:14 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 2 & \val{107.60} & \val{64} & \val{32} & \val{64} & \val{363.88} & \val{3.38} \\ %data @reb.roof:15 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 4 & \val{202.02} & \val{64} & \val{32} & \val{64} & \val{792.03} & \val{3.92} \\ %data @reb.roof:16 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+\midrule
+\texttt{rebuttal} / V100 (139) & Qwen3-VL-4B & FP16 & 1 & \val{72.56} & \val{352} & \val{320} & \val{352} & \val{75.03} & \val{1.03} \\ %data @reb.roof:17 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 2 & \val{74.25} & \val{224} & \val{192} & \val{224} & \val{99.18} & \val{1.34} \\ %data @reb.roof:18 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+ & Qwen3-VL-4B & FP16 & 4 & \val{75.59} & \val{96} & \val{64} & \val{96} & \val{172.07} & \val{2.28} \\ %data @reb.roof:19 k32_ms|.2f K_cross|i K_plat|i K_sustained|i k256_ms|.2f k256_ratio|.2f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+First, \emph{BF16 and FP16 share identical first crossings on L4.} In \texttt{rebuttal-01}, Qwen3-VL-4B crosses at $K_\times=160,128,64$ for $B=1,2,4$ in both precisions, validating FP16 for the non-BF16 Turing and Volta sweeps. On L4 BF16 $B=1$, the fresh $K=160$ point sits barely above $+5\%$ before $K=192$--$288$ dip below $+5\%$ ($K_{256}/K_{32}=1.03$), so sustained departure begins at $K_{\mathrm{sust}}=320$ (matching \texttt{litmus-01}'s $288$), followed by a sharp step at $K=320{\to}352$ ($+19.0\%$ in BF16, $+36.4\%$ in FP16; $M=392$ total tokens). Meanwhile, Qwen3-VL-8B replicates $B=1$ ($K_\times=96$, $K_{\mathrm{plat}}=64$) exactly across sessions and drops to $K_\times=64$ at $B=2,4$.
+
+Second, \emph{hardcoding $F=256$ fails across GPUs.} Comparing L4 and T4 holds memory bandwidth at 300\,GB/s while nearly halving peak FP16 throughput ($121{\to}65$\,TFLOP/s). As expected, T4 lowers Qwen3-VL-4B's crossing to $K_\times=96$ ($B=1$) and $64$ ($B=2,4$). Blindly carrying $F=256$ from L4 to T4 inflates batch-one prefill from 76.62 to 193.87\,ms ($2.53\times$), versus $1.08\times$ on L4 FP16 (65.24 to 70.66\,ms).
+
+Third, \emph{datasheet peak-to-bandwidth ratios cannot predict the empirical floor.} Comparing L4 and V100-SXM2 holds dense throughput near 121--125\,TFLOP/s while tripling memory bandwidth ($300{\to}900$\,GB/s HBM2), reducing V100's ideal ridge to 139\,FLOP/byte. Yet V100-SXM2 yields \emph{higher} measured crossings than both T4 and L4: $K_\times=352,224,96$ for $B=1,2,4$, with a nearly flat $K=32$ baseline across batch sizes (72.56, 74.25 and 75.59\,ms) far above ideal weight-streaming time ($\approx9$\,ms for 8\,GB at 900\,GB/s). In eager PyTorch execution on this software stack, fixed per-layer dispatch overhead creates a flat small-$K$ latency floor that V100's compute and HBM2 bandwidth stay underneath until $K=352$ ($K_{256}/K_{32}=1.03$). (We did not profile kernel-launch traces with Nsight, and T4/V100 use non-Flash SDPA, so this stack effect underscores running the quick empirical sweep directly on the target engine.)
+
+\subsection{Full official OCRBench confirmation and selector forensics}\label{sec:ocrbench}
+On the official 1,000-prompt OCRBench (930 unique images, Qwen3-VL-4B), full resolution answers 839 correctly at 474.6\,ms mean E2E TTFT, and lossless-prediction PixelPrune ($\tau=0$) answers 838 at 289.9\,ms (Table~\ref{tab:ocr}, Fig.~\ref{fig:ocrbench}). At nominal 50\%, floored PixelPrune (\path{pixelprune_adapt_50}) scores 830 at 272.0\,ms and floored snapped resizing (\path{naive_resize_adapt_50}) achieves the fastest mean latency among high-scoring policies at 240.5\,ms with 827 correct ($-1.20$\,pp [$-2.39,-0.10$] vs.\ full; cluster-bootstrap Holm $p=0.272$, promptwise exact McNemar Holm $p=0.301$). Category counts (Table~\ref{tab:categories} in Appendix~B) show offsetting task strengths: floored resizing leads document-oriented VQA (167 vs.\ 162/200), whereas floored PixelPrune leads key information extraction (170 vs.\ 160/200). On the 558 prompts image-disjoint from the legacy 400-prompt subset, they score 459 and 458.
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig4_ocrbench_pareto.tex}}
+\caption{Official 1,000-prompt OCRBench operating points on Qwen3-VL-4B. (a)~Correct answers versus outer E2E TTFT, including offline small-page bypass-only reconstructions (\texttt{828} and \texttt{820}). (b)~Exclusive stage decomposition obtained by subtracting \texttt{selector\_ms} once from its enclosing timer and assigning any residual to synchronization/other work.}\label{fig:ocrbench}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\caption{Official OCRBench (1,000 prompts, 930 images), Qwen3-VL-4B. CIs are pointwise 95\% image-cluster intervals for accuracy (\%). Times are outer E2E milliseconds; CF mean is the zero-selector counterfactual $T-\mathrm{selector\_ms}$. Bottom two rows reconstruct offline small-page bypass policies ($N\leq256$ routed to full, $N>256$ to raw arm, zero dispatch overhead).}\label{tab:ocr}
+\footnotesize
+\begin{fittabular}{llrrrrrrr}
+\toprule
+Code & Arm or policy & Correct & 95\% CI & Mean & CF mean & p95 & $\bar r$ & $r_\Sigma$ \\
+\midrule
+F & \path{full} & \val{839} & [\val{81.5}, \val{86.2}] & \val{474.6} & \val{474.6} & \val{1658.2} & \val{1.000} & \val{1.000} \\ %data @ocrbench.official:1 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:full e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:1 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+P0 & \path{pixelprune_tau0} & \val{838} & [\val{81.5}, \val{86.0}] & \val{289.9} & \val{275.7} & \val{1304.2} & \val{0.909} & \val{0.660} \\ %data @ocrbench.official:6 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:pixelprune_tau0 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:6 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+PF & \path{pixelprune_adapt_50} & \val{830} & [\val{80.6}, \val{85.3}] & \val{272.0} & \val{201.7} & \val{951.3} & \val{0.823} & \val{0.457} \\ %data @ocrbench.official:5 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:pixelprune_adapt_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:5 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+RF & \path{naive_resize_adapt_50} & \val{827} & [\val{80.3}, \val{85.1}] & \val{240.5} & \val{240.5} & \val{745.2} & \val{0.813} & \val{0.548} \\ %data @ocrbench.official:4 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:naive_resize_adapt_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:4 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+G & \path{geoprune_pre_merger_adapt_50} & \val{826} & [\val{80.2}, \val{85.0}] & \val{396.3} & \val{390.4} & \val{1277.4} & \val{0.812} & \val{0.548} \\ %data @ocrbench.official:2 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:geoprune_pre_merger_adapt_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:2 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+S & \path{previt_grad_adapt_50} & \val{824} & [\val{80.0}, \val{84.8}] & \val{247.6} & \val{246.7} & \val{762.1} & \val{0.812} & \val{0.548} \\ %data @ocrbench.official:8 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:previt_grad_adapt_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:8 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+C & \path{clearexit_L5_adapt_50} & \val{817} & [\val{79.3}, \val{84.1}] & \val{287.9} & \val{281.2} & \val{894.9} & \val{0.812} & \val{0.548} \\ %data @ocrbench.official:0 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:clearexit_L5_adapt_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:0 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+R & \path{naive_resize_50} & \val{789} & [\val{76.3}, \val{81.4}] & \val{238.5} & \val{238.5} & \val{729.5} & \val{0.502} & \val{0.501} \\ %data @ocrbench.official:3 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:naive_resize_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:3 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+P & \path{pixelprune_tau_50} & \val{785} & [\val{75.9}, \val{81.1}] & \val{276.8} & \val{201.6} & \val{967.8} & \val{0.668} & \val{0.429} \\ %data @ocrbench.official:7 correct|i score_ci95.0|.1f|100 score_ci95.1|.1f|100 mean_e2e_ttft_ms|.1f @off.p1_cf:pixelprune_tau_50 e2e_no_selector_ms.mean.estimate|.1f @ocrbench.official:7 p95_e2e_ttft_ms|.1f mean_retention|.3f pooled_retention|.3f
+\midrule
+-- & \path{pixelprune_bypass_only} (offline) & \val{828} & -- & \val{271.5} & -- & -- & -- & -- \\ %data @off.bypass:pixelprune_bypass_only correct|i mean_e2e_ms.estimate|.1f
+-- & \path{resize_bypass_only} (offline) & \val{820} & -- & \val{238.9} & -- & -- & -- & -- \\ %data @off.bypass:resize_bypass_only correct|i mean_e2e_ms.estimate|.1f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\emph{Small-page bypass drives almost all OCRBench recovery.} Wrapping calibrated PixelPrune with $F=256$ lifts accuracy from 785 to 830 ($+4.50$\,pp [$+3.01,+6.05$]; image-cluster Holm $p=0.00080$, promptwise exact McNemar Holm $p=4.89\times10^{-8}$) while \emph{reducing} mean E2E TTFT by $4.76$\,ms (Table~\ref{tab:mechanism}). Crucially, 43 of the 45 net recovered answers (50 wins, 7 losses) arise on the 578 small prompts with $N\leq256$, where both floored policies enter the native path with identical predictions, first tokens, counts and execution signatures, and PixelPrune avoids running its selector ($-9.03$\,ms). Restoring underfilled masks on the 123 larger prompts with raw $K<256$ (mean $K=168{\to}256$) adds only 2 net items ($+1.63$\,pp [$-2.40,+5.69$], Holm $p=1$) at $+2.27$\,ms. Consistently, the reconstructed offline bypass-only policy reaches 828/1,000 at 271.5\,ms ($-5.29$\,ms vs.\ raw PixelPrune).
+
+For resizing, \path{naive_resize_adapt_50} gains 38 net answers over \path{naive_resize_50} ($+3.80$\,pp [$+2.13,+5.57$]; cluster Holm $p=0.00080$, exact McNemar Holm $p=0.000137$) at $+2.04$\,ms. Because this full-benchmark contrast toggles both $F=256$ and upward target snapping $q=32$ jointly, the $+38$ lift must not be attributed to the floor alone. Offline bypass-only resizing recovers 31 of the 38 answers (820/1,000 at 238.9\,ms; 46 wins, 15 losses on $N\leq256$), leaving 7 net answers across the 422 larger prompts (12 wins, 5 losses). A separate 128-page $2{\times}2$ resize factorial isolates the floor from snapping in Appendix~C (Table~\ref{tab:factorial}).
+
+\begin{table}[!htbp]
+\centering\caption{Mechanism decomposition for adding $F=256$ to calibrated PixelPrune on official OCRBench (floored minus raw, pointwise paired 95\% CIs). The indented row is a subset of $N>256$.}\label{tab:mechanism}
+\footnotesize
+\begin{fittabular}{lrrrrll}
+\toprule
+Native size & $n$ & Raw & Floor & Wins/losses & Accuracy $\Delta$ (pp) & E2E $\Delta$ (ms) \\
+\midrule
+All prompts & \val{1000} & \val{785} & \val{830} & \val{54}/\val{9} & \val{+4.50} [\val{+3.01}, \val{+6.05}] & \val{-4.76} [\val{-5.36}, \val{-4.19}] \\ %data @ocrbench.primary_contrasts:1 n|i @ocrbench.official:7 correct|i @ocrbench.official:5 correct|i @ocrbench.primary_contrasts:1 score.mcnemar.left_only|i score.mcnemar.right_only|i score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.2f e2e_ttft_ms.ci95.0|+.2f e2e_ttft_ms.ci95.1|+.2f
+$N\leq256$ & \val{578} & \val{430} & \val{473} & \val{50}/\val{7} & \val{+7.44} [\val{+5.01}, \val{+9.97}] & \val{-9.03} [\val{-9.45}, \val{-8.63}] \\ %data @ocrbench.mechanism_contrasts:1 n|i @ocrbench.mechanism_arms:7 correct|i @ocrbench.mechanism_arms:5 correct|i @ocrbench.mechanism_contrasts:1 score.mcnemar.left_only|i score.mcnemar.right_only|i score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.2f e2e_ttft_ms.ci95.0|+.2f e2e_ttft_ms.ci95.1|+.2f
+$N>256$ & \val{422} & \val{355} & \val{357} & \val{4}/\val{2} & \val{+0.47} [\val{-0.67}, \val{+1.67}] & \val{+1.08} [\val{+0.17}, \val{+2.02}] \\ %data @ocrbench.mechanism_contrasts:4 n|i @ocrbench.mechanism_arms:16 correct|i @ocrbench.mechanism_arms:14 correct|i @ocrbench.mechanism_contrasts:4 score.mcnemar.left_only|i score.mcnemar.right_only|i score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.2f e2e_ttft_ms.ci95.0|+.2f e2e_ttft_ms.ci95.1|+.2f
+\quad raw $K<256$ & \val{123} & \val{102} & \val{104} & \val{4}/\val{2} & \val{+1.63} [\val{-2.40}, \val{+5.69}] & \val{+2.27} [\val{+1.76}, \val{+2.82}] \\ %data @ocrbench.mechanism_contrasts:7 n|i @ocrbench.mechanism_arms:25 correct|i @ocrbench.mechanism_arms:23 correct|i @ocrbench.mechanism_contrasts:7 score.mcnemar.left_only|i score.mcnemar.right_only|i score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.2f e2e_ttft_ms.ci95.0|+.2f e2e_ttft_ms.ci95.1|+.2f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\emph{Cross-GPU PixelPrune selector forensics.} Table~\ref{tab:device} replays official \path{pred_2d.py} on the exact same 32 Qwen3-VL-4B images across L4, T4 and V100-SXM2 (prepositioned tensors, CPU before GPU at each $\tau$, 4/4 CPU threads, selector-only wall time without warm-up). On every GPU and threshold, CPU and GPU return 32/32 identical masks, and T4 and V100 match fresh L4 reference mask SHA-256 digests on 32/32 images. At $\tau=0$, the vectorized predictor is fast on GPU after its cold first call (189.96/210.09/117.91\,ms on L4/T4/V100), reaching warm medians of 0.97, 1.40 and 0.95\,ms. At calibrated $\tau=0.2969$, however, the official anchored recurrence runs nested Python row/column loops with scalar \texttt{.item()} reads that force device synchronization: all-32 mean latency worsens from $\approx149$--$152$\,ms on CPU to 399.00\,ms on L4 ($2.63\times$), 401.54\,ms on T4 ($2.69\times$) and 410.02\,ms on V100-SXM2 ($2.72\times$). Near-identical slowdown across a 70\,W T4, 72\,W L4 and 300\,W 900\,GB/s V100-SXM2 confirms this is an implementation-specific host-synchronization bottleneck, not GPU compute deficiency. Main end-to-end arms therefore execute the official selector on CPU inside the outer clock (consistent with~\cite{ko2026streamembed}'s parallelization critique), while Table~\ref{tab:ocr} and Section~\ref{sec:panel} report the counterfactual zero-selector bound to show what an ideal fused kernel could change.
+
+\begin{table}[!htbp]
+\centering\caption{Cross-GPU selector-only replay of official PixelPrune \texttt{pred\_2d.py} on 32 identical Qwen3-VL-4B images (prepositioned tensors, CPU then GPU; 384 total device calls). Call 1 is the first image (\texttt{DocVQA/1088}); warm covers calls 2--32. Paired $\Delta$ is GPU minus CPU all-32 mean with pointwise 95\% CI. CPU/GPU masks match 32/32 in every row; T4 and V100 also match L4 reference SHA-256 digests 32/32.}\label{tab:device}
+\footnotesize
+\begin{fittabular}{lrrrrrrlr}
+\toprule
+GPU & $\tau$ & \multicolumn{2}{c}{Call 1 (ms)} & \multicolumn{2}{c}{Warm med.\ (ms)} & \multicolumn{2}{c}{All-32 mean (ms) / $\Delta$ [95\% CI]} & Ratio \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+ & & CPU & GPU & CPU & GPU & CPU / GPU & GPU $-$ CPU & G/C \\
+\midrule
+L4 & \val{0.0000} & \val{64.95} & \val{189.96} & \val{3.83} & \val{0.97} & \val{28.22} / \val{7.89} & \val{-20.33} [\val{-35.93}, \val{-5.15}] & \val{0.28}$\times$ \\ %data @reb.sel:L4_0 tau|.4f call1_cpu|.2f call1_gpu|.2f warm_med_cpu|.2f warm_med_gpu|.2f all_mean_cpu|.2f all_mean_gpu|.2f all_delta|+.2f all_ci0|+.2f all_ci1|+.2f ratio|.2f
+T4 & \val{0.0000} & \val{36.65} & \val{210.09} & \val{4.16} & \val{1.40} & \val{33.62} / \val{8.87} & \val{-24.75} [\val{-44.13}, \val{-4.83}] & \val{0.26}$\times$ \\ %data @reb.sel:T4_0 tau|.4f call1_cpu|.2f call1_gpu|.2f warm_med_cpu|.2f warm_med_gpu|.2f all_mean_cpu|.2f all_mean_gpu|.2f all_delta|+.2f all_ci0|+.2f all_ci1|+.2f ratio|.2f
+V100 & \val{0.0000} & \val{12.74} & \val{117.91} & \val{4.81} & \val{0.95} & \val{33.59} / \val{4.88} & \val{-28.72} [\val{-46.99}, \val{-11.16}] & \val{0.15}$\times$ \\ %data @reb.sel:V100_0 tau|.4f call1_cpu|.2f call1_gpu|.2f warm_med_cpu|.2f warm_med_gpu|.2f all_mean_cpu|.2f all_mean_gpu|.2f all_delta|+.2f all_ci0|+.2f all_ci1|+.2f ratio|.2f
+\midrule
+L4 & \val{0.2969} & \val{117.51} & \val{306.70} & \val{63.89} & \val{170.49} & \val{151.84} / \val{399.00} & \val{+247.16} [\val{+170.76}, \val{+342.90}] & \val{2.63}$\times$ \\ %data @reb.sel:L4_pos tau|.4f call1_cpu|.2f call1_gpu|.2f warm_med_cpu|.2f warm_med_gpu|.2f all_mean_cpu|.2f all_mean_gpu|.2f all_delta|+.2f all_ci0|+.2f all_ci1|+.2f ratio|.2f
+T4 & \val{0.2969} & \val{124.46} & \val{315.60} & \val{60.61} & \val{169.84} & \val{149.41} / \val{401.54} & \val{+252.12} [\val{+173.45}, \val{+351.56}] & \val{2.69}$\times$ \\ %data @reb.sel:T4_pos tau|.4f call1_cpu|.2f call1_gpu|.2f warm_med_cpu|.2f warm_med_gpu|.2f all_mean_cpu|.2f all_mean_gpu|.2f all_delta|+.2f all_ci0|+.2f all_ci1|+.2f ratio|.2f
+V100 & \val{0.2969} & \val{115.00} & \val{321.88} & \val{61.08} & \val{176.02} & \val{150.97} / \val{410.02} & \val{+259.05} [\val{+179.65}, \val{+358.78}] & \val{2.72}$\times$ \\ %data @reb.sel:V100_pos tau|.4f call1_cpu|.2f call1_gpu|.2f warm_med_cpu|.2f warm_med_gpu|.2f all_mean_cpu|.2f all_mean_gpu|.2f all_delta|+.2f all_ci0|+.2f all_ci1|+.2f ratio|.2f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\subsection{Three checkpoints across three budgets on 160 unseen pages}\label{sec:panel}
+Across all 1,440 panel page--model--budget triples (160 pages $\times$ 3 checkpoints $\times$ 3 budgets), native scaling, ClearExit and PreViT-Grad share exact page-by-page realized $K$. PixelPrune instead matches nominal retention on \texttt{cal\_64}, leaving its realized $K$ content-dependent. Figure~\ref{fig:panel_pareto} plots all 20 operating points per checkpoint, Table~\ref{tab:panel_summary} condenses the core floored arms alongside zero-selector counterfactual times, and Tables~\ref{tab:q4}--\ref{tab:q8} in Appendix~A list all 60 arms with plain/raw variants, peak memory and retention ratios.
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig5_panel_pareto.tex}}
+\caption{Score versus mean outer E2E TTFT (shared logarithmic time axis) across three checkpoints from two model families on 160 unseen pages. The vertical score interval $(0.54,0.60)$ is omitted across all panels (no observation lies inside it). Qwen3-VL-8B full summarizes its 151/160 successful requests (9 OOMs); every compressed arm reflects 160/160 completions. On InternVL3-8B, plain and floored tile reduction coincide.}\label{fig:panel_pareto}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\caption{Compact summary of core operating points on \texttt{panel\_160} (L4, BF16, $F=256$). Entries give score / mean E2E ms / p95 ms (and zero-selector counterfactual mean ms for pruning arms). For Qwen3-VL-8B full, stats are among its 151/160 successes (unconditional score assigning 0 to the 9 OOM failures is 0.855; unconditional empirical p95 is infinite because $9/160=5.625\%$ fail). Complete 20-arm per-model tables appear in Appendix~A (Tables~\ref{tab:q4}--\ref{tab:q8}).}\label{tab:panel_summary}
+\footnotesize
+\begin{fittabular}{rlcccccc}
+\toprule
+$b$ (\%) & Operator & \multicolumn{2}{c}{Qwen3-VL-4B (160/160)} & \multicolumn{2}{c}{InternVL3-8B (160/160)} & \multicolumn{2}{c}{Qwen3-VL-8B (160/160$^*$)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(l){7-8}
+ & & Score & Mean (CF) / p95 & Score & Mean (CF) / p95 & Score & Mean (CF) / p95 \\
+\midrule
+-- & Full & \val{0.877} & \val{1928} / \val{14374} & \val{0.882} & \val{1060} / \val{1658} & \val{0.906}$^*$ & \val{1807} / \val{5680}$^*$ \\ %data @matrix.qwen3_4b_main_matrix:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune $\tau=0$ & \val{0.888} & \val{967} (\val{905}) / \val{2976} & \val{0.870} & \val{836} (\val{820}) / \val{1387} & \val{0.898} & \val{1376} (\val{1336}) / \val{4125} \\ %data @matrix.qwen3_4b_main_matrix:13 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:pixelprune_tau0 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:13 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:13 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:pixelprune_tile_tau0 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:13 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:13 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:pixelprune_tau0 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:13 p95_e2e_ttft_ms|.0f
+\midrule
+50 & Floored scaling & \val{0.865} & \val{799} / \val{5209} & \val{0.860} & \val{575} / \val{1018} & \val{0.893} & \val{1212} / \val{7578} \\ %data @matrix.qwen3_4b_main_matrix:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PreViT-Grad & \val{0.874} & \val{832} (\val{829}) / \val{5656} & \val{0.771} & \val{593} (\val{591}) / \val{1049} & \val{0.904} & \val{1236} (\val{1233}) / \val{7840} \\ %data @matrix.qwen3_4b_main_matrix:19 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:previt_grad_matched_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:19 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:19 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:previt_grad_matched_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:19 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:19 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:previt_grad_matched_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:19 p95_e2e_ttft_ms|.0f
+ & ClearExit & \val{0.881} & \val{1020} (\val{1003}) / \val{7187} & \val{0.835} & \val{641} (\val{617}) / \val{1112} & \val{0.916} & \val{1607} (\val{1586}) / \val{11009} \\ %data @matrix.qwen3_4b_main_matrix:2 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:clearexit_L5_matched_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:2 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:2 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:clearexit_matched_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:2 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:2 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:clearexit_L8_matched_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:2 p95_e2e_ttft_ms|.0f
+ & PixelPrune floored & \val{0.869} & \val{831} (\val{535}) / \val{3001} & \val{0.845} & \val{794} (\val{580}) / \val{1296} & \val{0.898} & \val{1058} (\val{769}) / \val{3342} \\ %data @matrix.qwen3_4b_main_matrix:12 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:pixelprune_adapt_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:12 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:12 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:pixelprune_tile_adapt_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:12 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:12 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:pixelprune_adapt_50 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:12 p95_e2e_ttft_ms|.0f
+\midrule
+35 & Floored scaling & \val{0.876} & \val{546} / \val{3283} & \val{0.807} & \val{396} / \val{706} & \val{0.888} & \val{813} / \val{4691} \\ %data @matrix.qwen3_4b_main_matrix:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PreViT-Grad & \val{0.860} & \val{594} (\val{592}) / \val{3815} & \val{0.627} & \val{419} (\val{417}) / \val{717} & \val{0.880} & \val{850} (\val{848}) / \val{5099} \\ %data @matrix.qwen3_4b_main_matrix:18 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:previt_grad_matched_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:18 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:18 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:previt_grad_matched_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:18 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:18 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:previt_grad_matched_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:18 p95_e2e_ttft_ms|.0f
+ & ClearExit & \val{0.840} & \val{817} (\val{800}) / \val{5656} & \val{0.709} & \val{485} (\val{461}) / \val{804} & \val{0.891} & \val{1303} (\val{1279}) / \val{8949} \\ %data @matrix.qwen3_4b_main_matrix:1 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:clearexit_L5_matched_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:1 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:1 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:clearexit_matched_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:1 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:1 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:clearexit_L8_matched_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:1 p95_e2e_ttft_ms|.0f
+ & PixelPrune floored & \val{0.778} & \val{757} (\val{462}) / \val{2891} & \val{0.773} & \val{700} (\val{486}) / \val{1119} & \val{0.800} & \val{941} (\val{653}) / \val{3227} \\ %data @matrix.qwen3_4b_main_matrix:11 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:pixelprune_adapt_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:11 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:11 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:pixelprune_tile_adapt_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:11 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:11 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:pixelprune_adapt_35 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:11 p95_e2e_ttft_ms|.0f
+\midrule
+25 & Floored scaling & \val{0.890} & \val{397} / \val{2258} & \val{0.760} & \val{331} / \val{672} & \val{0.896} & \val{590} / \val{3239} \\ %data @matrix.qwen3_4b_main_matrix:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PreViT-Grad & \val{0.810} & \val{458} (\val{455}) / \val{2861} & \val{0.537} & \val{359} (\val{356}) / \val{707} & \val{0.843} & \val{639} (\val{637}) / \val{3694} \\ %data @matrix.qwen3_4b_main_matrix:17 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:previt_grad_matched_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:17 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:17 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:previt_grad_matched_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:17 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:17 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:previt_grad_matched_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:17 p95_e2e_ttft_ms|.0f
+ & ClearExit & \val{0.823} & \val{700} (\val{683}) / \val{4862} & \val{0.639} & \val{429} (\val{406}) / \val{801} & \val{0.864} & \val{1126} (\val{1103}) / \val{7797} \\ %data @matrix.qwen3_4b_main_matrix:0 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:clearexit_L5_matched_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:0 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:0 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:clearexit_matched_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:0 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:0 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:clearexit_L8_matched_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:0 p95_e2e_ttft_ms|.0f
+ & PixelPrune floored & \val{0.610} & \val{706} (\val{412}) / \val{2810} & \val{0.613} & \val{634} (\val{422}) / \val{1065} & \val{0.665} & \val{859} (\val{571}) / \val{3133} \\ %data @matrix.qwen3_4b_main_matrix:10 score|.3f mean_e2e_ttft_ms|.0f @off.p2_cf:pixelprune_adapt_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_4b_main_matrix:10 p95_e2e_ttft_ms|.0f @matrix.internvl3_8b_matrix:10 score|.3f mean_e2e_ttft_ms|.0f @off.p3_cf:pixelprune_tile_adapt_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.internvl3_8b_matrix:10 p95_e2e_ttft_ms|.0f @matrix.qwen3_8b_matrix:10 score|.3f mean_e2e_ttft_ms|.0f @off.p4_cf:pixelprune_adapt_25 e2e_no_selector_ms.mean.estimate|.0f @matrix.qwen3_8b_matrix:10 p95_e2e_ttft_ms|.0f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\emph{Score differences shift toward scaling as budgets tighten.} On every checkpoint, the observed pruning-minus-scaling score difference decreases monotonically from 50\% to 35\% to 25\% (Table~\ref{tab:interactions}). Note that InternVL3-8B already favors tile scaling at 50\% and widens that gap at 25\%. For the prespecified interaction $(S_{\mathrm{prune}}-S_{\mathrm{scale}})_{25}-(S_{\mathrm{prune}}-S_{\mathrm{scale}})_{50}$, all six matched-$K$ pointwise 95\% CIs exclude zero negatively, yet none of the three ClearExit interactions clears the primary 75-contrast Holm threshold ($p_{\mathrm{H},75}=0.180, 0.361, 1.000$). Only the matched InternVL3-8B PreViT-Grad interaction clears it ($-13.45$\,pp, $p_{\mathrm{H},75}=0.0256$). Under a power analysis reflecting $n=160$ paired dispersion (Table~\ref{tab:textvqa_power}, Appendix~B), two-sided 80\%-power MDEs span 7.67--10.81\,pp uncorrected, 9.52--13.43\,pp at $\alpha=0.05/6$, and 11.62--16.38\,pp at $\alpha=0.05/75$, showing why moderate ClearExit shifts fail the conservative 75-test barrier; in an exploratory 6-test Holm sensitivity restricted to the matched-$K$ interactions, four of six clear 0.05 ($0.0144, 0.0065, 0.0246, 0.0024$). The large Qwen PixelPrune interactions ($-28.44$ and $-23.59$\,pp, both $p_{\mathrm{H},75}=0.0075$) compare nominal budgets and combine selector loss with lower realized retention ($r_\Sigma=0.228$ vs.\ $0.267$ at 25\%). Using the same 160 pages across three checkpoints from two families also bounds cross-family replication.
+
+\begin{table}[!htbp]
+\centering\caption{Paired pruning minus floored scaling on 160 pages (pp). The interaction equals the 25\% gap minus the 50\% gap; intervals are pointwise 95\% percentile CIs. ClearExit and PreViT-Grad match realized $K$ page by page; PixelPrune transfers nominal calibration thresholds. $p_{\mathrm{H},75}$ adjusts the full 75-contrast matrix family; $p_{\mathrm{H},6}$ is an exploratory sensitivity over the six matched-$K$ interactions.}\label{tab:interactions}
+\footnotesize
+\begin{fittabular}{llrrrlrr}
+\toprule
+Model & Pruning operator & 50\% & 35\% & 25\% & Interaction [pointwise 95\% CI] & $p_{\mathrm{H},75}$ & $p_{\mathrm{H},6}$ \\
+\midrule
+Qwen3-VL-4B & ClearExit & \val{+1.63} & \val{-3.53} & \val{-6.75} & \val{-8.38} [\val{-14.13}, \val{-2.97}] & \val{0.1800} & \val{0.0144} \\ %data @matrix.primary_contrasts:0 score.delta|+.2f|100 @matrix.primary_contrasts:5 score.delta|+.2f|100 @matrix.primary_contrasts:15 score.delta|+.2f|100 @matrix.primary_contrasts:16 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f @off.power:0 holm_6|.4f
+ & PreViT-Grad & \val{+0.89} & \val{-1.60} & \val{-8.01} & \val{-8.90} [\val{-14.32}, \val{-3.68}] & \val{0.0728} & \val{0.0065} \\ %data @matrix.primary_contrasts:1 score.delta|+.2f|100 @matrix.primary_contrasts:7 score.delta|+.2f|100 @matrix.primary_contrasts:17 score.delta|+.2f|100 @matrix.primary_contrasts:18 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f @off.power:1 holm_6|.4f
+ & Floored PixelPrune & \val{+0.42} & \val{-9.77} & \val{-28.03} & \val{-28.44} [\val{-35.43}, \val{-21.89}] & \val{0.0075} & -- \\ %data @matrix.primary_contrasts:2 score.delta|+.2f|100 @matrix.primary_contrasts:9 score.delta|+.2f|100 @matrix.primary_contrasts:19 score.delta|+.2f|100 @matrix.primary_contrasts:20 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f
+\midrule
+InternVL3-8B & ClearExit & \val{-2.48} & \val{-9.84} & \val{-12.16} & \val{-9.69} [\val{-16.81}, \val{-2.54}] & \val{0.3608} & \val{0.0246} \\ %data @matrix.primary_contrasts:25 score.delta|+.2f|100 @matrix.primary_contrasts:30 score.delta|+.2f|100 @matrix.primary_contrasts:40 score.delta|+.2f|100 @matrix.primary_contrasts:41 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f @off.power:2 holm_6|.4f
+ & PreViT-Grad & \val{-8.92} & \val{-17.96} & \val{-22.37} & \val{-13.45} [\val{-20.81}, \val{-6.20}] & \val{0.0256} & \val{0.0024} \\ %data @matrix.primary_contrasts:26 score.delta|+.2f|100 @matrix.primary_contrasts:32 score.delta|+.2f|100 @matrix.primary_contrasts:42 score.delta|+.2f|100 @matrix.primary_contrasts:43 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f @off.power:3 holm_6|.4f
+ & Floored PixelPrune & \val{-1.47} & \val{-3.44} & \val{-14.73} & \val{-13.26} [\val{-21.46}, \val{-5.21}] & \val{0.0590} & -- \\ %data @matrix.primary_contrasts:27 score.delta|+.2f|100 @matrix.primary_contrasts:34 score.delta|+.2f|100 @matrix.primary_contrasts:44 score.delta|+.2f|100 @matrix.primary_contrasts:45 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f
+\midrule
+Qwen3-VL-8B & ClearExit & \val{+2.33} & \val{+0.29} & \val{-3.19} & \val{-5.52} [\val{-11.07}, \val{-0.52}] & \val{1.0000} & \val{0.0576} \\ %data @matrix.primary_contrasts:50 score.delta|+.2f|100 @matrix.primary_contrasts:55 score.delta|+.2f|100 @matrix.primary_contrasts:65 score.delta|+.2f|100 @matrix.primary_contrasts:66 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f @off.power:4 holm_6|.4f
+ & PreViT-Grad & \val{+1.15} & \val{-0.80} & \val{-5.34} & \val{-6.48} [\val{-12.28}, \val{-0.75}] & \val{1.0000} & \val{0.0576} \\ %data @matrix.primary_contrasts:51 score.delta|+.2f|100 @matrix.primary_contrasts:57 score.delta|+.2f|100 @matrix.primary_contrasts:67 score.delta|+.2f|100 @matrix.primary_contrasts:68 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f @off.power:5 holm_6|.4f
+ & Floored PixelPrune & \val{+0.53} & \val{-8.79} & \val{-23.06} & \val{-23.59} [\val{-30.11}, \val{-17.34}] & \val{0.0075} & -- \\ %data @matrix.primary_contrasts:52 score.delta|+.2f|100 @matrix.primary_contrasts:59 score.delta|+.2f|100 @matrix.primary_contrasts:69 score.delta|+.2f|100 @matrix.primary_contrasts:70 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 score.p_holm|.4f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\emph{Zero-overhead selector counterfactual.} Subtracting \texttt{selector\_ms} once yielded positive latency on all 18,723 successful confirmation arm observations ($\min=90.16$\,ms; full table in Table~\ref{tab:selector_cf}, Appendix~A). At 50\%, unfused Python selection governs PixelPrune's speed deficit: paired PixelPrune-minus-resize mean latency shifts from $+31.5$ to $-38.8$\,ms [$-65.1,-15.7$] on OCRBench, from $+32.5$ to $-263.7$\,ms [$-382.8,-158.1$] on Qwen3-VL-4B, from $+218.7$ to $+4.2$\,ms [$-26.0,+33.8$] on InternVL3-8B, and from $-154.6$ to $-443.8$\,ms [$-632.8,-274.7$] on Qwen3-VL-8B. At 25\%, however, even a hypothetical 0\,ms kernel cannot save PixelPrune: its counterfactual mean stays slower than resizing on Qwen3-VL-4B ($412.0$ vs.\ $397$\,ms) and InternVL3-8B ($421.8$ vs.\ $331$\,ms), and only $19.4$\,ms faster on Qwen3-VL-8B ($571.0$ vs.\ $590$\,ms), while losing $28.0$, $14.7$ and $23.1$\,pp from intrinsic spatial fidelity loss. ClearExit's selector adds only 17--25\,ms on the panels, so its latency gap reflects dense early encoder blocks rather than eigensolving.
+
+\emph{Completion, finite-panel fluctuations and scoring sensitivity.} On Qwen3-VL-8B, full resolution exhausted 24\,GB memory on 9/160 high-resolution DocVQA pages (six with $N=16{,}240$, two with $16{,}280$, one with $16{,}170$), whereas we observed 0/160 failures in every compressed arm. Assigning score zero to failed requests yields 0.855 for full versus 0.896 for 25\% floored resizing (which scored 1.0 on all nine failed pages), and full's unconditional empirical p95 is infinite. Conditioned on the 151 common completers, 25\% floored resizing scores 0.890 vs.\ 0.906 ($-1.63$\,pp [$-4.36,+0.82$], Holm $p=1$) while saving 1,376\,ms mean latency (Table~\ref{tab:q8}). Note also that at 50\%, floored PixelPrune beats floored resizing on all-160 mean latency (1,058 vs.\ 1,212\,ms), but reverses on the 151 common completers (895 vs.\ 830\,ms) because the nine largest scans dominate resize latency.
+
+On Qwen3-VL-4B, floored resizing ticks up from 0.8651 at 50\% to 0.8901 at 25\% ($+2.50$\,pp [$-0.43,+5.81$], Holm $p=1$; six pages rose, seven fell, 147 tied), and from 0.8926 to 0.8960 on Qwen3-VL-8B ($+0.34$\,pp [$-2.28,+3.07$], Holm $p=1$). This finite-sample fluctuation gives no evidence that removing detail helps: all 24 TextVQA pages became newly floor-bound at 25\% (contributing $+1.042$\,pp on 4B), and reweighting to equal tasks with discovery's 8\% high-resolution DocVQA prompt prevalence narrows Qwen3-VL-8B's 25\% resize-vs-ClearExit gap from 0.896/0.864 to 0.859/0.858 (289 vs.\ 432\,ms; Table~\ref{tab:weights}, Appendix~B). Conversely, tightening InternVL3-8B tile reduction from 50\% to 25\% drops score by 9.95\,pp [$-15.41,-4.60$] (Holm $p=0.0108$; high-resolution DocVQA contributes $-4.482$\,pp) because quantized $448{\times}448$ canvases leave exact floored targets unattainable on 150/157/149 of 160 pages.
+
+Regrading saved TextVQA predictions under the bundled 10-fold LOO evaluator changes 311/1,440 arm--page scores but preserves every conclusion (Table~\ref{tab:textvqa_power}, Appendix~B): ClearExit interactions shift from $-8.38, -9.69, -5.52$\,pp to $-8.28, -9.75, -5.48$\,pp ($p_{\mathrm{H},75}=0.175, 0.321, 1.000$), and InternVL3-8B PreViT-Grad stays significant at $-13.45$\,pp ($p_{\mathrm{H},75}=0.0195$). Splitting each stratum at median $8{\times}8$ grayscale thumbnail luminance range yielded 0/54 Holm-significant density interactions (at 25\%, panel-weighted $+2.03$, $-6.48$, $-7.38$\,pp for Qwen3-VL-4B, InternVL3-8B and Qwen3-VL-8B).
+
+\subsection{Five-point floor Pareto ablation on Qwen3-VL-8B}\label{sec:q8floor}
+To resolve the gap between Qwen3-VL-8B's L4 Roofline plateau ($K_{\mathrm{plat}}=64$, $K_\times=96$) and the frozen confirmation policy ($F=256$), \texttt{rebuttal-01} executed a single-session interleaved sweep of all 22 arms on \texttt{panel\_160} ($F\in\{0,64,96,128,256\}$ with $q=32$ snapping for resizing plus unsnapped raw $F=0$, and $F\in\{0,64,96,128,256\}$ for PixelPrune, at 25\% and 50\%; 1,263 live and 2,257 shared observations, 0 OOM). Across all 1,280 overlapping cells ($8\times160$) shared with archived \texttt{shield-01}, predictions, scores and realized $K$ matched 1,280/1,280 identically, while cross-session mean TTFT drifted by $-63.7$ to $+47.6$\,ms---demonstrating why within-session interleaving is essential for resolving sub-millisecond floor costs.
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig7_qwen8_floor.tex}}
+\caption{Single-session interleaved five-point floor Pareto ablation on Qwen3-VL-8B (\texttt{panel\_160}, L4 BF16, 0 OOM). (a)~Mean task score versus policy floor $F$ (broken vertical axis omitting the empty interval between 0.69 and 0.81); the shaded band marks L4's measured batch-one knee zone ($K_{\mathrm{plat}}=64$ to $K_\times=96$). (b)~Paired $\Delta$ mean E2E TTFT relative to $F=0$ (pointwise 95\% CIs; broken vertical axis expanding $[-2,+3.5]$\,ms near zero), contrasting sub-millisecond or negative hardware-floor deltas at $F=64$--$128$ against the sharp paid step at $F=256$.}\label{fig:q8_floor}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\caption{Qwen3-VL-8B single-session five-point floor ablation on \texttt{panel\_160} ($n=160$, 0 OOM). Paired deltas compare each $F>0$ against the same-operator $F=0$ reference (\texttt{s32} for resize, isolating floor from snapping). For snapping at $F=0$, \texttt{s32} minus \texttt{raw} is $+1.63$\,pp [$-2.00,+5.14$] ($+3.20$\,ms) at 25\% and $+1.72$\,pp [$-1.04,+4.64$] ($+10.01$\,ms) at 50\%. $p_{\mathrm{H}}$ adjusts each 9-hypothesis within-operator family separately per endpoint. All p95 latencies are unchanged across $F$ (3,075/3,355\,ms at 25\%; 7,220/3,367\,ms at 50\%).}\label{tab:q8_floor}
+\footnotesize
+\begin{fittabular}{rllrrlllr}
+\toprule
+$b$ & Operator & $F$ & Score & Mean ms & $\Delta$ score vs.\ $F{=}0$ (pp) & $p_{\mathrm{H}}^{\mathrm{sc}}$ & $\Delta$ ms vs.\ $F{=}0$ & $p_{\mathrm{H}}^{\mathrm{ms}}$ \\
+\midrule
+25\% & Resize (raw) & 0 & \val{0.823} & \val{540.9} & -- & -- & -- & -- \\ %data @reb.q8_arms:naive_resize_raw_f0_25 mean_score|.3f mean_e2e_ttft_ms|.1f
+ & Resize (\texttt{s32}) & 0 & \val{0.839} & \val{544.1} & ref. & -- & ref. & -- \\ %data @reb.q8_arms:naive_resize_s32_f0_25 mean_score|.3f mean_e2e_ttft_ms|.1f
+ & Resize (\texttt{s32}) & 64 & \val{0.864} & \val{544.4} & \val{+2.50} [\val{+0.62}, \val{+5.00}] & \val{0.4354} & \val{+0.29} [\val{+0.16}, \val{+0.42}] & \val{0.0009} \\ %data @reb.q8_arms:naive_resize_s32_f64_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r25_64 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & Resize (\texttt{s32}) & 96 & \val{0.871} & \val{544.7} & \val{+3.12} [\val{+0.62}, \val{+6.25}] & \val{0.2664} & \val{+0.56} [\val{+0.34}, \val{+0.82}] & \val{0.0009} \\ %data @reb.q8_arms:naive_resize_s32_f96_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r25_96 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & Resize (\texttt{s32}) & 128 & \val{0.866} & \val{545.1} & \val{+2.62} [\val{-0.62}, \val{+6.25}] & \val{0.5813} & \val{+0.99} [\val{+0.70}, \val{+1.31}] & \val{0.0009} \\ %data @reb.q8_arms:naive_resize_s32_f128_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r25_128 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & Resize (\texttt{s32}) & 256 & \val{0.896} & \val{559.4} & \val{+5.66} [\val{+1.25}, \val{+10.33}] & \val{0.1278} & \val{+15.26} [\val{+13.20}, \val{+17.36}] & \val{0.0009} \\ %data @reb.q8_arms:naive_resize_s32_f256_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r25_256 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+\midrule
+25\% & PixelPrune & 0 & \val{0.502} & \val{885.1} & ref. & -- & ref. & -- \\ %data @reb.q8_arms:pixelprune_tau_f0_25 mean_score|.3f mean_e2e_ttft_ms|.1f
+ & PixelPrune & 64 & \val{0.565} & \val{884.9} & \val{+6.25} [\val{+3.12}, \val{+9.38}] & \val{0.0015} & \val{-0.14} [\val{-1.14}, \val{+0.89}] & \val{1.0000} \\ %data @reb.q8_arms:pixelprune_tau_f64_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p25_64 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & PixelPrune & 96 & \val{0.598} & \val{885.1} & \val{+9.53} [\val{+5.16}, \val{+13.91}] & \val{0.0012} & \val{+0.04} [\val{-0.89}, \val{+0.89}] & \val{1.0000} \\ %data @reb.q8_arms:pixelprune_tau_f96_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p25_96 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & PixelPrune & 128 & \val{0.614} & \val{886.2} & \val{+11.19} [\val{+6.88}, \val{+15.57}] & \val{0.0009} & \val{+1.18} [\val{-0.01}, \val{+2.38}] & \val{0.2096} \\ %data @reb.q8_arms:pixelprune_tau_f128_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p25_128 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & PixelPrune & 256 & \val{0.665} & \val{904.7} & \val{+16.30} [\val{+11.35}, \val{+21.25}] & \val{0.0009} & \val{+19.63} [\val{+16.13}, \val{+23.25}] & \val{0.0009} \\ %data @reb.q8_arms:pixelprune_tau_f256_25 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p25_256 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+\midrule
+50\% & Resize (raw) & 0 & \val{0.888} & \val{1136.5} & -- & -- & -- & -- \\ %data @reb.q8_arms:naive_resize_raw_f0_50 mean_score|.3f mean_e2e_ttft_ms|.1f
+ & Resize (\texttt{s32}) & 0 & \val{0.905} & \val{1146.5} & ref. & -- & ref. & -- \\ %data @reb.q8_arms:naive_resize_s32_f0_50 mean_score|.3f mean_e2e_ttft_ms|.1f
+ & Resize (\texttt{s32}) & 64 & \val{0.905} & \val{1146.4} & \val{+0.00} [\val{+0.00}, \val{+0.00}] & \val{1.0000} & \val{-0.03} [\val{-0.08}, \val{+0.01}] & \val{1.0000} \\ %data @reb.q8_arms:naive_resize_s32_f64_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r50_64 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & Resize (\texttt{s32}) & 96 & \val{0.905} & \val{1146.5} & \val{+0.00} [\val{+0.00}, \val{+0.00}] & \val{1.0000} & \val{+0.03} [\val{-0.09}, \val{+0.17}] & \val{1.0000} \\ %data @reb.q8_arms:naive_resize_s32_f96_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r50_96 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & Resize (\texttt{s32}) & 128 & \val{0.905} & \val{1146.6} & \val{+0.00} [\val{+0.00}, \val{+0.00}] & \val{1.0000} & \val{+0.10} [\val{-0.11}, \val{+0.32}] & \val{1.0000} \\ %data @reb.q8_arms:naive_resize_s32_f128_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r50_128 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & Resize (\texttt{s32}) & 256 & \val{0.893} & \val{1148.7} & \val{-1.25} [\val{-3.12}, \val{+0.00}] & \val{1.0000} & \val{+2.21} [\val{+1.26}, \val{+3.27}] & \val{0.0009} \\ %data @reb.q8_arms:naive_resize_s32_f256_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:r50_256 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+\midrule
+50\% & PixelPrune & 0 & \val{0.885} & \val{1044.0} & ref. & -- & ref. & -- \\ %data @reb.q8_arms:pixelprune_tau_f0_50 mean_score|.3f mean_e2e_ttft_ms|.1f
+ & PixelPrune & 64 & \val{0.892} & \val{1044.1} & \val{+0.62} [\val{+0.00}, \val{+1.88}] & \val{1.0000} & \val{+0.03} [\val{-0.08}, \val{+0.18}] & \val{1.0000} \\ %data @reb.q8_arms:pixelprune_tau_f64_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p50_64 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & PixelPrune & 96 & \val{0.892} & \val{1043.3} & \val{+0.62} [\val{+0.00}, \val{+1.88}] & \val{1.0000} & \val{-0.73} [\val{-1.10}, \val{-0.42}] & \val{0.0025} \\ %data @reb.q8_arms:pixelprune_tau_f96_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p50_96 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & PixelPrune & 128 & \val{0.898} & \val{1043.3} & \val{+1.25} [\val{+0.00}, \val{+3.12}] & \val{1.0000} & \val{-0.71} [\val{-1.14}, \val{-0.33}] & \val{0.0036} \\ %data @reb.q8_arms:pixelprune_tau_f128_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p50_128 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+ & PixelPrune & 256 & \val{0.898} & \val{1049.9} & \val{+1.25} [\val{+0.00}, \val{+3.12}] & \val{1.0000} & \val{+5.88} [\val{+3.97}, \val{+7.80}] & \val{0.0009} \\ %data @reb.q8_arms:pixelprune_tau_f256_50 mean_score|.3f mean_e2e_ttft_ms|.1f @reb.q8_con:p50_256 score_pp|+.2f score_ci0|+.2f score_ci1|+.2f score_ph|.4f ms|+.2f ms_ci0|+.2f ms_ci1|+.2f ms_ph|.4f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+Table~\ref{tab:q8_floor} and Fig.~\ref{fig:q8_floor} reveal a sharp two-regime Pareto knee matching Section~\ref{sec:roof_results}. At 25\%, placing the floor in Qwen3-VL-8B's hardware knee zone ($F=64$--$96$) delivers substantial recovery at virtually zero latency cost: $+2.50$ to $+3.12$\,pp for only $+0.29$ to $+0.56$\,ms on snapped resizing, and $+6.25$ to $+9.53$\,pp ($p_{\mathrm{H}}\leq0.0015$) for $-0.14$ to $+0.04$\,ms on PixelPrune. Pushing past $F=128$ to $F=256$ enters the compute-bound regime, incurring a $15\times$ larger latency step ($+14.27$\,ms on resizing and $+18.45$\,ms on PixelPrune for $128{\to}256$, both $p_{\mathrm{H}}=0.0009$) in exchange for an additional $+3.04$\,pp (resizing) and $+5.11$\,pp (PixelPrune, $p_{\mathrm{H}}=0.0084$). Combining snapping and $F=256$ versus raw $F=0$ yields $+7.29$\,pp [$+3.12,+11.67$] ($p_{\mathrm{H}}=0.0044$) at $+18.47$\,ms. Even at identical floors $F\in\{0,64,96,128,256\}$, 25\% PixelPrune trails snapped resizing by $-33.70$ to $-23.06$\,pp and adds $+340.4$ to $+345.3$\,ms (all Holm $p=0.0010$). At 50\%, resizing scores identically (0.905) across $F=0$--$128$ and dips descriptively at $F=256$ (0.893, $+2.21$\,ms), while PixelPrune captures 100\% of its $F=256$ score (0.898) by $F=128$ while running 0.71\,ms faster than raw ($p_{\mathrm{H}}=0.0036$); raising $F$ from 128 to 256 adds $+6.59$\,ms for zero extra score. Every floor leaves p95 unchanged because only small and medium pages activate the floor.
+
+\subsection{High-resolution DocVQA tail and cross-budget anchor}\label{sec:tail}
+Combining the 48 high-resolution panel pages ($N>4096$) with all 22 additional eligible validation pages yields 70 pooled DocVQA scans evaluated on Qwen3-VL-4B (Table~\ref{tab:tail}). Crucially, zero groups were restored by the $F=256$ floor on every one of the 70 pages; raw and floored PixelPrune are nearly identical and retain 28.9\% of pooled tokens versus 50.3\% for floored resizing.
+
+\begin{table}[!htbp]
+\centering\caption{High-resolution DocVQA pages ($N>4096$, Qwen3-VL-4B): 48 panel pages plus 22 additional eligible pages (70 pooled). Budgeted rows request 50\% except the cross-budget 25\% anchor (measured on the 48 panel pages only; the extra 22 were run only at 50\%). Parentheses in the pooled column give zero-selector counterfactual mean/p95 ms.}\label{tab:tail}
+\footnotesize
+\begin{fittabular}{lrrrrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Panel ($n=48$)} & \multicolumn{3}{c}{Extra ($n=22$)} & \multicolumn{3}{c}{Pooled ($n=70$)} \\\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Operator & Score & Mean & p95 & Score & Mean & p95 & Score & Mean (CF) & p95 (CF) \\
+\midrule
+Full & \val{0.922} & \val{5031} & \val{14464} & \val{0.922} & \val{3768} & \val{13958} & \val{0.922} & \val{4634} & \val{14463} \\ %data @tail.tail_arms:1 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:13 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+Floored scaling (50\%) & \val{0.923} & \val{1966} & \val{5312} & \val{0.914} & \val{1519} & \val{5112} & \val{0.920} & \val{1826} (\val{1826}) & \val{5309} (\val{5309}) \\ %data @tail.tail_arms:2 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:14 score|.3f mean_e2e_ttft_ms|.0f @off.tail70:naive_resize_adapt_50 e2e_no_selector_ms.mean.estimate|.0f @tail.tail_arms:14 p95_e2e_ttft_ms|.0f @off.tail70:naive_resize_adapt_50 e2e_no_selector_ms.p95.estimate|.0f
+PreViT-Grad (50\%) & \val{0.901} & \val{2069} & \val{5713} & \val{0.917} & \val{1579} & \val{5483} & \val{0.906} & \val{1915} & \val{5708} \\ %data @tail.tail_arms:5 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:11 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:17 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ClearExit (50\%) & \val{0.922} & \val{2579} & \val{7285} & \val{0.917} & \val{1946} & \val{6982} & \val{0.920} & \val{2380} & \val{7271} \\ %data @tail.tail_arms:0 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:6 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:12 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+PixelPrune raw (50\%) & \val{0.941} & \val{1852} & \val{3429} & \val{0.895} & \val{1488} & \val{2945} & \val{0.926} & \val{1738} & \val{3426} \\ %data @tail.tail_arms:4 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:10 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:16 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+PixelPrune floored (50\%) & \val{0.941} & \val{1854} & \val{3442} & \val{0.895} & \val{1488} & \val{2963} & \val{0.926} & \val{1739} (\val{1081}) & \val{3429} (\val{2084}) \\ %data @tail.tail_arms:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f @tail.tail_arms:15 score|.3f mean_e2e_ttft_ms|.0f @off.tail70:pixelprune_adapt_50 e2e_no_selector_ms.mean.estimate|.0f @tail.tail_arms:15 p95_e2e_ttft_ms|.0f @off.tail70:pixelprune_adapt_50 e2e_no_selector_ms.p95.estimate|.0f
+PixelPrune $\tau=0$ & \val{0.941} & \val{2158} & \val{3938} & -- & -- & -- & -- & -- & -- \\ %data @matrix.qwen3_4b_main_strata:65 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+\midrule
+Floored scaling (25\% anchor) & \val{0.937} & \val{882} & \val{2275} & -- & -- & -- & -- & -- & -- \\ %data @matrix.qwen3_4b_main_strata:35 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+At the matched nominal 50\% budget, floored PixelPrune reduces pooled p95 from 5,308.76 to 3,429.16\,ms ($\Delta=-1{,}880$\,ms [$-2{,}187,-1{,}085$], Holm $p=0.0336$; driven by the slowest 4--5 scans at $n=70$), while mean latency differs by only $-86$\,ms [$-293,+107$]. Removing the 658.3\,ms mean selector overhead widens the counterfactual win to $-745$\,ms [$-1{,}039,-475$] mean and $-3{,}225$\,ms [$-3{,}507,-2{,}209$] p95 (2,084 vs.\ 5,309\,ms). Paired score differences are uncertain and flip sign between the panel 48 ($+1.80$\,pp [$-0.58,+6.25$]) and extra 22 ($-1.90$\,pp [$-6.82,+1.12$]), pooling to $+0.64$\,pp [$-2.12,+4.30$] (all Holm $p=1$). Note that repeated blank margins offer a plausible explanation for $\tau=0$ also reaching 3,938\,ms p95 on the panel 48, though margin area was not annotated.
+
+Crucially, however, an engineer selecting a budget rather than holding $b=0.50$ fixed must inspect the cross-budget 25\% resize anchor on the original 48 large pages. On Qwen3-VL-4B, 25\% floored resizing achieves 0.937 score at 882\,ms mean and 2,275\,ms p95---beating 50\% PixelPrune by $-972$\,ms mean and $-1{,}167$\,ms p95 with $-0.41$\,pp [$-6.51,+5.92$] score difference. On Qwen3-VL-8B over the same 48 pages, 25\% floored resizing scores 0.969 at 1,302\,ms mean / 3,267\,ms p95 versus 0.951 / 2,275\,ms / 3,921\,ms for 50\% PixelPrune ($+1.82$\,pp [$-0.70,+6.28$]). Only on rigid-tile InternVL3-8B does 25\% scaling lose sharply on those 48 scans: 0.724 vs.\ 0.901 for 50\% tile PixelPrune ($-17.69$\,pp [$-29.32,-6.50$]). Thus PixelPrune's tail win on Qwen3-VL is strictly a matched-nominal-50\% property unless 25\% resizing fails a service's fine-print checks.
+
+\emph{Frozen controller falsification (summary; full table in Appendix~B).} Across all nine checkpoint--budget pairs on \texttt{panel\_160} (Table~\ref{tab:controller}), our prespecified geometry switch was strictly slower on mean E2E TTFT than fixed floored native scaling ($+65.2$ to $+522.9$\,ms; all 9/9 clear the 72-comparison Holm family at $p=0.0072$) and scored lower in point estimate at every point (none surviving Holm; $-0.04$\,pp on Qwen3-VL-4B 50\% to $-12.16$\,pp on InternVL3-8B 25\%, where it routed 3 full / 0 scaling / 157 ClearExit). Because the penalty includes the latency of the dispatched ClearExit branch, it reflects poor branch selection rather than router compute. Three-repeat first-token checks on 32 pages per pair showed 0.5--1.1\% median within-page CV and 100\% identical first tokens across repeats.
+
+\section{Representation and causal diagnostic analyses}\label{sec:diagnostics}
+\subsection{Independent glyph-mask probe across encoder depth}\label{sec:glyph}
+We probed foreground separability on 24 rendered pages whose decoded RGB SHA-256 digests match across all three checkpoints (concatenated digest prefix \texttt{f7893256818625e8}). Groups are labeled foreground if maximum normalized glyph-mask intensity is $\geq0.50$ and background if $\leq0.02$ (omitting ambiguous boundary groups). Fixed-polarity AUROC is averaged across pages, so values below 0.50 indicate ranking inversion (Fig.~\ref{fig:glyph_probe}).
+
+On Qwen3-VL-4B block 5, \emph{patch-first} scoring (removing singular directions from individual patches, then averaging residual norms per $2{\times}2$ group) yields raw AUROC 0.892 [0.881, 0.902]. Simply reversing the order---\emph{group-mean-first} (averaging feature vectors before taking norms)---collapses raw AUROC to 0.044 [0.032, 0.057], because opposite-sign patch vectors partly cancel upon averaging. Rank-1 uncentered deflation restores both to 0.972 ($+0.080$ [0.070, 0.090]) and 0.933 ($+0.889$ [0.877, 0.902]). At block 11, deflation rank matters too: Patch-first rank-1 and rank-2 give 0.628 and 0.948. On InternVL3-8B block 5, patch-first rank-1 reaches 0.998; on Qwen3-VL-8B's final block (effective rank 1.001), raw AUROC climbs from 0.235 to 0.911 after rank-1 removal. At final emitted merger/projector outputs, patch-first rank-1 AUROCs fall to 0.664 (Qwen3-VL-4B), 0.705 (InternVL3-8B) and 0.640 (Qwen3-VL-8B). Note that these synthetic ink masks measure foreground--paper separation rather than question relevance, and 8B archives omit rank-2/4 and group-mean-first curves.
+
+\emph{GeoPrune pre- vs.\ post-merger placement.} On 80 DocVQA pages at matched $K$ (mean $K=2{,}955.69$, Qwen3-VL-4B), scoring before the merger reaches 0.916 versus 0.891 post-merger ($+2.49$\,pp [$-0.77,+6.56$], $p=0.188$) while reducing mean E2E latency by $-61.25$\,ms [$-67.41,-53.24$] (selector time falls from 90.91 to 18.15\,ms).
+
+\subsection{Same-schedule causal attribution on InternVL3-8B}\label{sec:causal}
+Table~\ref{tab:attribution} and Fig.~\ref{fig:diagnostics}b cross three spectral-residual modes (absent, cached at L5, recomputed at L5 and L11) with Sobel edge magnitude (on/off) and spatial anchors (on/off) across 96 panel pages (80 DocVQA, 16 OCRBench). All 12 arms share the exact same L5$\to$L11 exit schedule, final tile quotas and pages; with no signal or anchors, stable ties select in raster order. Every request executed its expected number of eigensolves (0, 1 or 2).
+
+\begin{figure}[!t]
+\centering\resizebox{\linewidth}{!}{\input{figures/fig6_diagnostics.tex}}
+\caption{(a)~Paired ClearExit-minus-scaling level gaps across nominal budgets. (b)~Twelve-cell same-schedule signal attribution on InternVL3-8B ($n=96$, fixed L5$\to$L11). (c)~Marginal and simple effects in the $2{\times}2$ resize Floor$\times$Snap32 factorial on Qwen3-VL-4B ($n=128$). Whiskers show pointwise paired 95\% CIs.}\label{fig:diagnostics}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering\caption{Same-schedule causal signal interventions on InternVL3-8B ($n=96$: 80 DocVQA + 16 OCRBench). Exit depths (L5$\to$L11), final quotas and pages are held fixed across all 12 cells.}\label{tab:attribution}
+\footnotesize
+\begin{fittabular}{lrrrrrrr}
+\toprule
+Residual & Sobel & Anchors & Score & 95\% CI & Solves & Selector ms & E2E ms \\
+\midrule
+Absent & \val{0} & \val{0} & \val{0.648} & [\val{0.557}, \val{0.739}] & \val{0} & \val{0.82} & \val{710.08} \\ %data @diagnostics.attribution_cells:0 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{0} & \val{1} & \val{0.680} & [\val{0.588}, \val{0.769}] & \val{0} & \val{1.97} & \val{710.92} \\ %data @diagnostics.attribution_cells:1 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{1} & \val{0} & \val{0.868} & [\val{0.804}, \val{0.927}] & \val{0} & \val{1.98} & \val{710.50} \\ %data @diagnostics.attribution_cells:2 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{1} & \val{1} & \val{0.857} & [\val{0.789}, \val{0.920}] & \val{0} & \val{3.41} & \val{710.67} \\ %data @diagnostics.attribution_cells:3 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+\midrule
+Cached L5 & \val{0} & \val{0} & \val{0.868} & [\val{0.803}, \val{0.928}] & \val{1} & \val{22.77} & \val{721.95} \\ %data @diagnostics.attribution_cells:4 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{0} & \val{1} & \val{0.837} & [\val{0.763}, \val{0.904}] & \val{1} & \val{24.47} & \val{722.44} \\ %data @diagnostics.attribution_cells:5 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{1} & \val{0} & \val{0.857} & [\val{0.790}, \val{0.919}] & \val{1} & \val{24.00} & \val{723.01} \\ %data @diagnostics.attribution_cells:6 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{1} & \val{1} & \val{0.854} & [\val{0.786}, \val{0.918}] & \val{1} & \val{25.39} & \val{722.85} \\ %data @diagnostics.attribution_cells:7 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+\midrule
+Recomputed & \val{0} & \val{0} & \val{0.828} & [\val{0.756}, \val{0.897}] & \val{2} & \val{45.82} & \val{736.55} \\ %data @diagnostics.attribution_cells:8 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{0} & \val{1} & \val{0.815} & [\val{0.743}, \val{0.882}] & \val{2} & \val{47.13} & \val{736.82} \\ %data @diagnostics.attribution_cells:9 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{1} & \val{0} & \val{0.866} & [\val{0.800}, \val{0.926}] & \val{2} & \val{46.62} & \val{736.60} \\ %data @diagnostics.attribution_cells:10 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+ & \val{1} & \val{1} & \val{0.851} & [\val{0.779}, \val{0.916}] & \val{2} & \val{48.00} & \val{738.29} \\ %data @diagnostics.attribution_cells:11 sobel|i anchors|i score|.3f score_ci95.0|.3f score_ci95.1|.3f expected_calls|i mean_selector_ms|.2f mean_e2e_ttft_ms|.2f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+Alone on the raster-order baseline (0.648), cached L5 residuals and Sobel edges each lift score to 0.868 ($+22.0$\,pp), with Sobel requiring zero eigensolves. Averaging equally across all Sobel and anchor settings yields a marginal cached-minus-absent effect of $+9.07$\,pp [$+4.00,+14.26$] (Holm $p=0.0024$). In the deployed combination where Sobel and anchors are already active (0.857), however, adding cached L5 changes score to 0.854: a paired conditional contrast of $-0.33$\,pp [$-5.32,+4.76$] and $+12.18$\,ms [$+11.30,+13.03$] E2E ($+21.98$\,ms selector) in frozen manifest order (the live summary script, which iterated an unsorted shard order, printed [$-5.34,+4.69$]\,pp and [$+11.30,+13.06$]\,ms). The latency cost is tightly resolved, whereas meaningful quality differences in either direction remain compatible with the wide score interval.
+
+Crucially, because every arm in Table~\ref{tab:attribution} holds depth fixed at L5$\to$L11, this experiment isolates score construction and does not causally prove that delayed exit depth explains ClearExit's panel lead over PreViT-Grad (0.835 vs.\ 0.771 at 50\%). Pairing delayed Sobel-plus-anchors (L5$\to$L11) against layer-0 PreViT-Grad on the same 96 pages gives an exploratory difference of $+5.86$\,pp [$-0.73,+12.54$] at $+42.73$\,ms [$+39.59,+45.71$], suggesting a possible contextualization benefit whose causal isolation would require varying exit depth directly.
+
+\emph{Floor$\times$Snap32 factorial and donor-$K$ reverse replay (summaries; full tables in Appendix~C).} In the 128-page Qwen3-VL-4B resize factorial at 50\% (Table~\ref{tab:factorial}, Fig.~\ref{fig:diagnostics}c), the $257$--$512$ stratum ($n=64$) yields a marginal floor effect of $+4.84$\,pp [$-1.41,+11.09$] versus $+0.15$\,pp [$-0.63,+1.71$] for snapping (both Holm $p=1$); no score changes in $513$--$1024$. In the 32-image reverse replay (Table~\ref{tab:replay}), ClearExit and resizing request PixelPrune's previously stored realized count $K$ retrieved \emph{before} the timed request. ClearExit matches 32/32 donors; resizing hits 14/32 zero-threshold and 7/32 calibrated donors (maximum errors 19 and 23 tokens). Conditional on that already-known $\tau_{50}$ count, resizing saves 156.19\,ms on Qwen3-VL-4B (matching score 0.792) and scores 0.885 vs.\ 0.833 at 421.7 vs.\ 579.4\,ms on Qwen3-VL-8B (all replay score contrasts Holm $p=1$). A deployed system that had to invoke PixelPrune merely to discover $K$ would pay the selector cost instead.
+
+\section{Practical deployment guidance and limitations}\label{sec:discussion}
+\subsection{Operating-point guidance and mechanism}\label{sec:guidance}
+Table~\ref{tab:deployment} distills our measurements into concrete operating recommendations. The consistent first step is to run the short synthetic decoder-prefill sweep on the exact serving GPU, precision, batch size and attention backend before picking $F$. On small budgets, native bicubic resizing preserves continuous low-frequency stroke and layout evidence across a regular grid while saving compute in every encoder block. By contrast, dropping discrete $2{\times}2$ groups leaves missing strokes or table separators that preserved M-RoPE coordinates can locate but not reconstruct. On very large scans containing extensive repeated backgrounds, exact- or low-threshold predictive coding can skip redundant patches while keeping fine text at native scale---explaining its matched-50\% p95 advantage---whereas raising $\tau$ on dense pages discards answer-bearing characters.
+
+\begin{table}[!htbp]
+\centering\caption{Verified operating choices for single-GPU document understanding. Every recommendation identifies its hardware, workload, completion denominator and key boundary.}\label{tab:deployment}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}Y Y@{}}
+\toprule
+Service priority & Operating choice & Measured evidence and boundary \\
+\midrule
+Calibrating floor $F$ on a new GPU / batch & Measure $K_\times(\mathcal{H},B)$ directly; do not copy $F=256$ or use datasheet ridge ratios. & Qwen3-VL-4B FP16 $B=1$: $K_\times=96$ (T4), $160$ (L4), $352$ (V100). Copying $F=256$ costs $2.53\times$ prefill on T4 vs.\ $1.03\times$ on V100. \\
+Small-page fidelity ($N\leq256$) & Enable native bypass; underfill restoration is secondary on OCRBench. & 578 small OCRBench prompts match full identically; offline bypass-only hits 828/1,000 (PixelPrune) and 820/1,000 (resize). \\
+8B latency vs.\ quality floor (L4) & Use $F=64$--$96$ for sub-millisecond protection; choose $F=256$ only if $+14$--$20$\,ms buys needed quality. & Qwen3-VL-8B 25\%: $F=96$ adds $+0.56$\,ms ($+3.12$\,pp) on resize; $128{\to}256$ adds $+14.27$\,ms. At 50\%, PixelPrune peaks at $F=128$ ($-0.71$\,ms). \\
+Mixed pages, lowest mean TTFT & Default to floored native resizing on Qwen3-VL; validate 25\% vs.\ 50\% on production task mix. & Qwen3-VL-4B 25\%: 0.890 score, 397\,ms mean, 2,258\,ms p95, 9,652\,MiB peak (160/160). \\
+Strict text fidelity, native scale & Compare full resolution against lossless PixelPrune ($\tau=0$). & OCRBench: 839 vs.\ 838/1,000; p95 1,658 vs.\ 1,304\,ms (neither establishes equivalence). \\
+Large scans constrain p95 ($N>4096$) & Compare 50\% PixelPrune \emph{and} 25\% resizing on high-resolution traffic directly. & At 50\% ($n=70$), PixelPrune p95 is 3.43 vs.\ 5.31\,s (Holm $p=0.0336$, 0 groups restored). On the panel 48, 25\% resize hits 2.27\,s (0.937 score). \\
+Rigid multi-tile VLM (InternVL3-8B) & Start at 50\% tile reduction; audit tile quantization before tightening to 25\%. & Score drops $0.860{\to}0.760$ at 25\% (Holm $p=0.0108$; $-17.69$\,pp vs.\ 50\% tile PixelPrune on 48 large scans). One tile enforces $F=256$. \\
+24\,GB memory ceiling (Qwen3-VL-8B) & Compress oversized scans and report completion rate beside latency. & Full completed 151/160 (9 OOMs, uncond.\ score 0.855, infinite p95). Every compressed arm completed 160/160 (25\% resize: 0.896, 18,118\,MiB). \\
+Geometry-only routing & Keep a fixed policy until a router beats it prospectively on E2E latency. & Frozen switch added $+65.2$ to $+522.9$\,ms (9/9 Holm $p=0.0072$) and lowered observed score in all 9 pairs. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Limitations and threats to validity}\label{sec:limits}
+Several boundaries restrict generalization. \emph{Benchmarks and scoring:} Public QA datasets approximate enterprise document workflows without measuring decimal-point financial risk, layout export fidelity or human correction time. RGB-hash separation excludes discovery overlap but not model pretraining exposure. Deliberate oversampling of large DocVQA pages (60\% vs.\ 8\% discovery prompt rate) and shared images across OCRBench prompts affect population means. \emph{Serving stack and hardware:} Full end-to-end panel benchmarks reflect steady-state batch-one execution on one L4 in eager HuggingFace Transformers (excluding image decode, network, queueing, concurrency, quantization, vLLM/SGLang scheduling and long generation). Cross-GPU checks on T4 and V100-SXM2 cover decoder Roofline and selector replays (not full 160-page end-to-end runs) and use non-Flash SDPA backends mandated by SM70/SM75 hardware. \emph{Baselines and implementations:} The official Python PixelPrune loop is unfused; our counterfactual lower bound estimates ideal zero-overhead speed without implementing a fused CUDA kernel. InternVL3 PixelPrune is a tile-local port, and direct serving evaluations of SAINT, QuietPrune, PACE, CARES and Qwen3.5 remain future work. \emph{Statistical precision:} On $n=160$, 80\%-power MDEs under 75-test Holm adjustment exceed 11.6\,pp; null-centered CIs on strata, 32-image replays and the 70-page tail remain wide, and the 12-cell InternVL3 ablation manipulates score signals only at fixed depth.
+
+\section{Conclusion}\label{sec:conclusion}
+First-token compression for document VLMs should be evaluated at the decoded-image wall clock and compared at matched realized token count $K$. Across 73,708 scheduled evaluation cells, 360 cross-GPU Roofline timings and 384 selector replays, four practical rules hold. First, calibrate the decoder floor directly on the target hardware and software stack: T4, L4 and V100-SXM2 yield crossings of 96, 160 and 352 tokens in half precision, inverting V100's datasheet ridge point, and Qwen3-VL-8B's five-point sweep separates sub-millisecond hardware protection ($F=64$--$96$) from a paid quality floor ($F=256$). Second, bypass compression on small images ($N\leq256$), which recovers 43 of 45 net official OCRBench answers for PixelPrune at lower latency. Third, default to floored native scaling for tight budgets: tightening from 50\% to 25\% moved all matched-$K$ pruning-minus-scaling gaps toward scaling across three checkpoints from two families (though the three ClearExit interactions did not survive 75-test Holm adjustment, and tightening InternVL3-8B tiles reduced absolute score by 9.95\,pp), while completing 160/160 Qwen3-VL-8B requests where full resolution hit 9/160 OOMs. Fourth, evaluate pixel selection separately on high-resolution traffic, comparing matched-50\% PixelPrune against lower-budget resizing (25\%) and accounting for unfused host-synchronization costs, rather than relying on unvalidated geometry switches.
+
+\section*{CRediT authorship contribution statement}
+\textbf{Xiaoyu He}: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Visualization, Writing -- original draft, Writing -- review \& editing.
+
+\section*{Declaration of competing interest}
+The author declares that he has no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
+
+\section*{Funding}
+This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
+
+\section*{Data and code availability}
+All evaluation tasks derive from public benchmarks (DocVQA, ChartQA, OCRBench, TextVQA, MMBench, CV-Bench) and public model checkpoints pinned by commit hash in Section~\ref{sec:setup}. All evaluation scripts, unit tests, deterministic aggregators (\path{exp_v2/build_paper_stats.py}, \path{exp_v2/compute_rebuttal_offline.py}, \path{exp_v2/build_rebuttal_summary.py}), automated manuscript verification (\path{exp_v2/check_tex_numbers.py}), programmatic TikZ figure generators (\path{manuscript/build_figures.py}), authoritative summary tables, and all 1,087 SHA-256-verified raw payloads across the five archived runs (prediction shards, decoded responses, per-request timings, OOM records, panel manifests, Roofline timings, selector replays, and checksum manifests) are provided in the public replication repository at \url{https://github.com/hxttty/vlm-doc-resize-vs-prune}. Six raw worker console logs and four intermediate local-path reports from the 1,143-file complete local archive are omitted to remove private infrastructure identifiers, leaving 1,133 public archive files with identical evaluation records.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work the author used OpenAI Codex (GPT-6.2-Astra) and Antigravity (Neon) in order to assist with manuscript organization, LaTeX formatting, and language polishing. After using these tools, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.
+
+\bibliographystyle{elsarticle-num}
+{\small\bibliography{references}}
+
+\clearpage
+\appendix
+\section{Discovery summary, complete 20-arm panel tables and selector counterfactuals}\label{app:panels}
+This appendix provides the consolidated discovery table (Table~\ref{tab:discovery}), the full 20-arm per-model confirmation tables on \texttt{panel\_160} (Tables~\ref{tab:q4}--\ref{tab:q8}), and the complete paired zero-selector counterfactual summary (Table~\ref{tab:selector_cf}).
+
+\begin{table}[!htbp]
+\centering\caption{Consolidated discovery runs on shared seeded prompts (L4, BF16, model-side TTFT excluding host preprocessing). Budgeted arms request 50\%. \emph{DART-style} denotes our post-projector high-norm visual pivot adaptation. Qwen3-VL-8B rows use common full completers.}\label{tab:discovery}
+\footnotesize
+\begin{fittabular}{llrrrrr}
+\toprule
+Run cohort & Arm & $n$ & Score & ViT & Prefill & TTFT \\
+\midrule
+Qwen3-VL-4B, four tasks & Full & \val{1\,000} & \val{0.857} & \val{276} & \val{258} & \val{537} \\ %data @discovery.qwen4_four:7 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & DivPrune & \val{1\,000} & \val{0.766} & \val{353} & \val{137} & \val{492} \\ %data @discovery.qwen4_four:5 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & DART-style (post-proj.) & \val{1\,000} & \val{0.658} & \val{277} & \val{142} & \val{422} \\ %data @discovery.qwen4_four:4 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & GeoPrune & \val{1\,000} & \val{0.736} & \val{306} & \val{137} & \val{445} \\ %data @discovery.qwen4_four:8 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Random early & \val{1\,000} & \val{0.522} & \val{172} & \val{141} & \val{316} \\ %data @discovery.qwen4_four:16 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Uniform grid & \val{1\,000} & \val{0.607} & \val{173} & \val{141} & \val{316} \\ %data @discovery.qwen4_four:17 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Plain resize & \val{1\,000} & \val{0.826} & \val{104} & \val{138} & \val{244} \\ %data @discovery.qwen4_four:10 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Floored resize & \val{1\,000} & \val{0.842} & \val{106} & \val{139} & \val{247} \\ %data @discovery.qwen4_four:11 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Floored ClearExit L5 & \val{1\,000} & \val{0.832} & \val{163} & \val{143} & \val{308} \\ %data @discovery.qwen4_four:0 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & PixelPrune $\tau=0$ & \val{1\,000} & \val{0.853} & \val{159} & \val{184} & \val{345} \\ %data @discovery.qwen4_four:12 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Calibrated PixelPrune & \val{1\,000} & \val{0.743} & \val{90} & \val{127} & \val{219} \\ %data @discovery.qwen4_four:13 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+\midrule
+Qwen3-VL-4B, six tasks & Full & \val{1\,320} & \val{0.846} & \val{222} & \val{217} & \val{442} \\ %data @discovery.qwen4_six:3 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Floored ClearExit L5 & \val{1\,320} & \val{0.826} & \val{134} & \val{127} & \val{263} \\ %data @discovery.qwen4_six:0 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Floored PreViT & \val{1\,320} & \val{0.819} & \val{93} & \val{127} & \val{222} \\ %data @discovery.qwen4_six:5 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+\midrule
+InternVL3-8B, four tasks & Full & \val{500} & \val{0.877} & \val{167} & \val{638} & \val{807} \\ %data @discovery.internvl3_8b_legacy:4 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & GeoPrune & \val{500} & \val{0.760} & \val{253} & \val{308} & \val{563} \\ %data @discovery.internvl3_8b_legacy:5 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Two-stage ClearExit & \val{500} & \val{0.847} & \val{121} & \val{325} & \val{447} \\ %data @discovery.internvl3_8b_legacy:2 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & PreViT & \val{500} & \val{0.806} & \val{74} & \val{328} & \val{403} \\ %data @discovery.internvl3_8b_legacy:6 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+\midrule
+Qwen3-VL-8B, four tasks & Full & \val{605} & \val{0.875} & \val{302} & \val{378} & \val{683} \\ %data @discovery.qwen3_8b_legacy:17 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & GeoPrune & \val{605} & \val{0.833} & \val{357} & \val{208} & \val{567} \\ %data @discovery.qwen3_8b_legacy:19 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Floored ClearExit L8 & \val{605} & \val{0.872} & \val{196} & \val{225} & \val{424} \\ %data @discovery.qwen3_8b_legacy:1 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+ & Floored PreViT & \val{605} & \val{0.874} & \val{128} & \val{225} & \val{356} \\ %data @discovery.qwen3_8b_legacy:23 n|count score|.3f mean_vit_ms|.0f mean_llm_prefill_ms|.0f mean_model_ttft_ms|.0f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Complete 20-arm table for Qwen3-VL-4B on \texttt{panel\_160} (160/160 completions). Times are outer E2E ms; MiB is peak first-token allocated memory.}\label{tab:q4}
+\footnotesize
+\begin{fittabular}{rlrrrrrr}
+\toprule
+$b$ (\%) & Operator & Score & Mean & p95 & MiB & $\bar r$ & $r_\Sigma$ \\
+\midrule
+-- & Full & \val{0.877} & \val{1928} & \val{14374} & \val{13149} & \val{1.000} & \val{1.000} \\ %data @matrix.qwen3_4b_main_matrix:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune $\tau=0$ & \val{0.888} & \val{967} & \val{2976} & \val{10704} & \val{0.777} & \val{0.572} \\ %data @matrix.qwen3_4b_main_matrix:13 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\midrule
+\val{50} & Plain scaling & \val{0.850} & \val{793} & \val{5220} & \val{10813} & \val{0.502} & \val{0.500} \\ %data @matrix.qwen3_4b_main_matrix:6 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & Floored scaling & \val{0.865} & \val{799} & \val{5209} & \val{10829} & \val{0.595} & \val{0.508} \\ %data @matrix.qwen3_4b_main_matrix:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PreViT-Grad & \val{0.874} & \val{832} & \val{5656} & \val{10796} & \val{0.595} & \val{0.508} \\ %data @matrix.qwen3_4b_main_matrix:19 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & ClearExit & \val{0.881} & \val{1020} & \val{7187} & \val{11050} & \val{0.595} & \val{0.508} \\ %data @matrix.qwen3_4b_main_matrix:2 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune floored & \val{0.869} & \val{831} & \val{3001} & \val{10704} & \val{0.539} & \val{0.336} \\ %data @matrix.qwen3_4b_main_matrix:12 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune raw & \val{0.850} & \val{832} & \val{2974} & \val{10704} & \val{0.469} & \val{0.330} \\ %data @matrix.qwen3_4b_main_matrix:16 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\midrule
+\val{35} & Plain scaling & \val{0.828} & \val{540} & \val{3281} & \val{10121} & \val{0.351} & \val{0.350} \\ %data @matrix.qwen3_4b_main_matrix:5 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & Floored scaling & \val{0.876} & \val{546} & \val{3283} & \val{10121} & \val{0.492} & \val{0.362} \\ %data @matrix.qwen3_4b_main_matrix:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PreViT-Grad & \val{0.860} & \val{594} & \val{3815} & \val{10704} & \val{0.492} & \val{0.362} \\ %data @matrix.qwen3_4b_main_matrix:18 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & ClearExit & \val{0.840} & \val{817} & \val{5656} & \val{11050} & \val{0.492} & \val{0.362} \\ %data @matrix.qwen3_4b_main_matrix:1 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune floored & \val{0.778} & \val{757} & \val{2891} & \val{10704} & \val{0.469} & \val{0.275} \\ %data @matrix.qwen3_4b_main_matrix:11 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune raw & \val{0.688} & \val{758} & \val{2919} & \val{10704} & \val{0.330} & \val{0.261} \\ %data @matrix.qwen3_4b_main_matrix:15 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\midrule
+\val{25} & Plain scaling & \val{0.817} & \val{393} & \val{2236} & \val{9652} & \val{0.253} & \val{0.252} \\ %data @matrix.qwen3_4b_main_matrix:4 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & Floored scaling & \val{0.890} & \val{397} & \val{2258} & \val{9652} & \val{0.435} & \val{0.267} \\ %data @matrix.qwen3_4b_main_matrix:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PreViT-Grad & \val{0.810} & \val{458} & \val{2861} & \val{10704} & \val{0.435} & \val{0.267} \\ %data @matrix.qwen3_4b_main_matrix:17 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & ClearExit & \val{0.823} & \val{700} & \val{4862} & \val{11050} & \val{0.435} & \val{0.267} \\ %data @matrix.qwen3_4b_main_matrix:0 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune floored & \val{0.610} & \val{706} & \val{2810} & \val{10704} & \val{0.433} & \val{0.228} \\ %data @matrix.qwen3_4b_main_matrix:10 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune raw & \val{0.498} & \val{704} & \val{2797} & \val{10704} & \val{0.245} & \val{0.202} \\ %data @matrix.qwen3_4b_main_matrix:14 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Complete 20-arm table for InternVL3-8B on \texttt{panel\_160} (160/160 completions). Scaling adjusts native $448{\times}448$ tile caps; PixelPrune uses the custom tile-local port.}\label{tab:iv}
+\footnotesize
+\begin{fittabular}{rlrrrrrr}
+\toprule
+$b$ (\%) & Operator & Score & Mean & p95 & MiB & $\bar r$ & $r_\Sigma$ \\
+\midrule
+-- & Full & \val{0.882} & \val{1060} & \val{1658} & \val{15884} & \val{1.000} & \val{1.000} \\ %data @matrix.internvl3_8b_matrix:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune $\tau=0$ & \val{0.870} & \val{836} & \val{1387} & \val{15858} & \val{0.760} & \val{0.741} \\ %data @matrix.internvl3_8b_matrix:13 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\midrule
+\val{50} & Plain scaling & \val{0.860} & \val{576} & \val{1021} & \val{15555} & \val{0.541} & \val{0.531} \\ %data @matrix.internvl3_8b_matrix:6 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & Floored scaling & \val{0.860} & \val{575} & \val{1018} & \val{15555} & \val{0.541} & \val{0.531} \\ %data @matrix.internvl3_8b_matrix:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PreViT-Grad & \val{0.771} & \val{593} & \val{1049} & \val{15555} & \val{0.541} & \val{0.531} \\ %data @matrix.internvl3_8b_matrix:19 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & ClearExit & \val{0.835} & \val{641} & \val{1112} & \val{15555} & \val{0.541} & \val{0.531} \\ %data @matrix.internvl3_8b_matrix:2 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune floored & \val{0.845} & \val{794} & \val{1296} & \val{15819} & \val{0.476} & \val{0.469} \\ %data @matrix.internvl3_8b_matrix:12 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune raw & \val{0.839} & \val{794} & \val{1303} & \val{15819} & \val{0.471} & \val{0.469} \\ %data @matrix.internvl3_8b_matrix:16 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\midrule
+\val{35} & Plain scaling & \val{0.807} & \val{396} & \val{704} & \val{15555} & \val{0.338} & \val{0.337} \\ %data @matrix.internvl3_8b_matrix:5 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & Floored scaling & \val{0.807} & \val{396} & \val{706} & \val{15555} & \val{0.338} & \val{0.337} \\ %data @matrix.internvl3_8b_matrix:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PreViT-Grad & \val{0.627} & \val{419} & \val{717} & \val{15554} & \val{0.338} & \val{0.337} \\ %data @matrix.internvl3_8b_matrix:18 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & ClearExit & \val{0.709} & \val{485} & \val{804} & \val{15554} & \val{0.338} & \val{0.337} \\ %data @matrix.internvl3_8b_matrix:1 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune floored & \val{0.773} & \val{700} & \val{1119} & \val{15763} & \val{0.350} & \val{0.343} \\ %data @matrix.internvl3_8b_matrix:11 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune raw & \val{0.760} & \val{696} & \val{1121} & \val{15763} & \val{0.338} & \val{0.339} \\ %data @matrix.internvl3_8b_matrix:15 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\midrule
+\val{25} & Plain scaling & \val{0.760} & \val{331} & \val{672} & \val{15445} & \val{0.260} & \val{0.265} \\ %data @matrix.internvl3_8b_matrix:4 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & Floored scaling & \val{0.760} & \val{331} & \val{672} & \val{15445} & \val{0.260} & \val{0.265} \\ %data @matrix.internvl3_8b_matrix:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PreViT-Grad & \val{0.537} & \val{359} & \val{707} & \val{15454} & \val{0.260} & \val{0.265} \\ %data @matrix.internvl3_8b_matrix:17 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & ClearExit & \val{0.639} & \val{429} & \val{801} & \val{15504} & \val{0.260} & \val{0.265} \\ %data @matrix.internvl3_8b_matrix:0 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune floored & \val{0.613} & \val{634} & \val{1065} & \val{15705} & \val{0.268} & \val{0.260} \\ %data @matrix.internvl3_8b_matrix:10 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+ & PixelPrune raw & \val{0.603} & \val{624} & \val{1069} & \val{15705} & \val{0.237} & \val{0.242} \\ %data @matrix.internvl3_8b_matrix:14 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Complete 20-arm table for Qwen3-VL-8B on \texttt{panel\_160}. Full completed 151/160 pages (9 OOMs; unconditional score assigning 0 to failures is 0.855, unconditional empirical p95 is infinite). Every compressed arm observed 0/160 failures. The last three columns pair every arm on the exact same 151 full completers.}\label{tab:q8}
+\footnotesize
+\begin{fittabular}{rlcrrrrrrrrr}
+\toprule
+& & & \multicolumn{6}{c}{Among each arm's successes} & \multicolumn{3}{c}{Common 151} \\\cmidrule(lr){4-9}\cmidrule(l){10-12}
+$b$ (\%) & Operator & Done & Score & Mean & p95 & MiB & $\bar r$ & $r_\Sigma$ & Score & Mean & p95 \\
+\midrule
+-- & Full & 151/160 & \val{0.906} & \val{1807} & \val{5680} & \val{20076} & \val{1.000} & \val{1.000} & \val{0.906} & \val{1807} & \val{5680} \\ %data @matrix.qwen3_8b_matrix:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:3 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune $\tau=0$ & 160/160 & \val{0.898} & \val{1376} & \val{4125} & \val{19168} & \val{0.777} & \val{0.572} & \val{0.906} & \val{1298} & \val{3944} \\ %data @matrix.qwen3_8b_matrix:13 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:13 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+\midrule
+\val{50} & Plain scaling & 160/160 & \val{0.888} & \val{1199} & \val{7543} & \val{19484} & \val{0.502} & \val{0.500} & \val{0.881} & \val{817} & \val{2344} \\ %data @matrix.qwen3_8b_matrix:6 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:6 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & Floored scaling & 160/160 & \val{0.893} & \val{1212} & \val{7578} & \val{19504} & \val{0.595} & \val{0.508} & \val{0.886} & \val{830} & \val{2356} \\ %data @matrix.qwen3_8b_matrix:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:9 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PreViT-Grad & 160/160 & \val{0.904} & \val{1236} & \val{7840} & \val{19366} & \val{0.595} & \val{0.508} & \val{0.905} & \val{836} & \val{2388} \\ %data @matrix.qwen3_8b_matrix:19 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:19 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & ClearExit & 160/160 & \val{0.916} & \val{1607} & \val{11009} & \val{19582} & \val{0.595} & \val{0.508} & \val{0.911} & \val{1037} & \val{3088} \\ %data @matrix.qwen3_8b_matrix:2 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:2 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune floored & 160/160 & \val{0.898} & \val{1058} & \val{3342} & \val{19168} & \val{0.539} & \val{0.336} & \val{0.892} & \val{895} & \val{2567} \\ %data @matrix.qwen3_8b_matrix:12 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:12 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune raw & 160/160 & \val{0.885} & \val{1049} & \val{3313} & \val{19168} & \val{0.469} & \val{0.330} & \val{0.879} & \val{887} & \val{2553} \\ %data @matrix.qwen3_8b_matrix:16 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:16 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+\midrule
+\val{35} & Plain scaling & 160/160 & \val{0.867} & \val{796} & \val{4688} & \val{18670} & \val{0.351} & \val{0.350} & \val{0.866} & \val{560} & \val{1566} \\ %data @matrix.qwen3_8b_matrix:5 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:5 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & Floored scaling & 160/160 & \val{0.888} & \val{813} & \val{4691} & \val{18670} & \val{0.492} & \val{0.362} & \val{0.882} & \val{577} & \val{1596} \\ %data @matrix.qwen3_8b_matrix:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:8 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PreViT-Grad & 160/160 & \val{0.880} & \val{850} & \val{5099} & \val{19168} & \val{0.492} & \val{0.362} & \val{0.880} & \val{594} & \val{1644} \\ %data @matrix.qwen3_8b_matrix:18 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:18 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & ClearExit & 160/160 & \val{0.891} & \val{1303} & \val{8949} & \val{19582} & \val{0.492} & \val{0.362} & \val{0.885} & \val{842} & \val{2485} \\ %data @matrix.qwen3_8b_matrix:1 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:1 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune floored & 160/160 & \val{0.800} & \val{941} & \val{3227} & \val{19168} & \val{0.469} & \val{0.275} & \val{0.789} & \val{776} & \val{2247} \\ %data @matrix.qwen3_8b_matrix:11 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:11 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune raw & 160/160 & \val{0.736} & \val{926} & \val{3226} & \val{19168} & \val{0.330} & \val{0.261} & \val{0.720} & \val{760} & \val{2244} \\ %data @matrix.qwen3_8b_matrix:15 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:15 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+\midrule
+\val{25} & Plain scaling & 160/160 & \val{0.823} & \val{565} & \val{3166} & \val{18118} & \val{0.253} & \val{0.252} & \val{0.813} & \val{406} & \val{1052} \\ %data @matrix.qwen3_8b_matrix:4 budget|i score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:4 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & Floored scaling & 160/160 & \val{0.896} & \val{590} & \val{3239} & \val{18118} & \val{0.435} & \val{0.267} & \val{0.890} & \val{431} & \val{1080} \\ %data @matrix.qwen3_8b_matrix:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:7 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PreViT-Grad & 160/160 & \val{0.843} & \val{639} & \val{3694} & \val{19168} & \val{0.435} & \val{0.267} & \val{0.833} & \val{456} & \val{1157} \\ %data @matrix.qwen3_8b_matrix:17 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:17 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & ClearExit & 160/160 & \val{0.864} & \val{1126} & \val{7797} & \val{19582} & \val{0.435} & \val{0.267} & \val{0.856} & \val{722} & \val{2084} \\ %data @matrix.qwen3_8b_matrix:0 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:0 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune floored & 160/160 & \val{0.665} & \val{859} & \val{3133} & \val{19168} & \val{0.433} & \val{0.228} & \val{0.646} & \val{693} & \val{2021} \\ %data @matrix.qwen3_8b_matrix:10 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:10 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+ & PixelPrune raw & 160/160 & \val{0.502} & \val{837} & \val{3217} & \val{19168} & \val{0.245} & \val{0.202} & \val{0.473} & \val{668} & \val{1997} \\ %data @matrix.qwen3_8b_matrix:14 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f peak_mib|.0f mean_retention|.3f pooled_retention|.3f @matrix.qwen8_full_completers:14 score|.3f mean_e2e_ttft_ms|.0f p95_e2e_ttft_ms|.0f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Zero-overhead selector counterfactual ($T-\mathrm{selector\_ms}$, subtracted once) comparing floored PixelPrune minus floored native scaling (negative favors PixelPrune). Brackets show pointwise 95\% paired bootstrap CIs (10,000 draws, seed 42).}\label{tab:selector_cf}
+\footnotesize
+\begin{fittabular}{llrrrll}
+\toprule
+Cohort & $b$ / Stat & Meas.\ ms & Sel.\ ms & CF ms & Meas.\ $\Delta$ [95\% CI] & CF $\Delta$ [95\% CI] \\
+\midrule
+OCRBench, Qwen3-VL-4B ($n=1000$) & 50\% mean & \val{272.0} & \val{70.3} & \val{201.7} & \val{+31.5} [\val{+13.7}, \val{+48.1}] & \val{-38.8} [\val{-65.1}, \val{-15.7}] \\ %data @off.cf_row:p1_50 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+Panel, Qwen3-VL-4B ($n=160$) & 50\% mean & \val{831.2} & \val{296.2} & \val{535.1} & \val{+32.5} [\val{-52.4}, \val{+109.7}] & \val{-263.7} [\val{-382.8}, \val{-158.1}] \\ %data @off.cf_row:p2_50 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 35\% mean & \val{756.8} & \val{294.3} & \val{462.5} & \val{+211.1} [\val{+167.2}, \val{+256.0}] & \val{-83.3} [\val{-147.0}, \val{-24.7}] \\ %data @off.cf_row:p2_35 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 25\% mean & \val{705.8} & \val{293.9} & \val{412.0} & \val{+309.3} [\val{+261.3}, \val{+361.4}] & \val{+15.4} [\val{-29.0}, \val{+60.9}] \\ %data @off.cf_row:p2_25 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+Panel, InternVL3-8B ($n=160$) & 50\% mean & \val{794.1} & \val{214.6} & \val{579.6} & \val{+218.7} [\val{+186.3}, \val{+250.0}] & \val{+4.2} [\val{-26.0}, \val{+33.8}] \\ %data @off.cf_row:p3_50 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 35\% mean & \val{699.6} & \val{213.1} & \val{486.5} & \val{+303.6} [\val{+276.3}, \val{+331.6}] & \val{+90.5} [\val{+64.6}, \val{+116.6}] \\ %data @off.cf_row:p3_35 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 25\% mean & \val{633.7} & \val{211.9} & \val{421.8} & \val{+303.0} [\val{+277.2}, \val{+328.7}] & \val{+91.1} [\val{+67.1}, \val{+115.3}] \\ %data @off.cf_row:p3_25 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+Panel, Qwen3-VL-8B ($n=160$) & 50\% mean & \val{1057.8} & \val{289.2} & \val{768.6} & \val{-154.6} [\val{-310.6}, \val{-13.2}] & \val{-443.8} [\val{-632.8}, \val{-274.7}] \\ %data @off.cf_row:p4_50 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 35\% mean & \val{941.2} & \val{288.0} & \val{653.2} & \val{+128.1} [\val{+43.5}, \val{+208.0}] & \val{-159.9} [\val{-268.8}, \val{-60.8}] \\ %data @off.cf_row:p4_35 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 25\% mean & \val{859.3} & \val{288.3} & \val{571.0} & \val{+268.9} [\val{+200.9}, \val{+340.7}] & \val{-19.4} [\val{-97.1}, \val{+58.6}] \\ %data @off.cf_row:p4_25 meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+DocVQA tail, Qwen3-VL-4B ($n=70$) & 50\% mean & \val{1739.3} & \val{658.3} & \val{1081.0} & \val{-86.3} [\val{-292.8}, \val{+106.5}] & \val{-744.6} [\val{-1039.5}, \val{-474.8}] \\ %data @off.cf_row:tail_mean meas|.1f sel|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+ & 50\% p95 & \val{3429.2} & -- & \val{2083.8} & \val{-1879.6} [\val{-2187.3}, \val{-1085.0}] & \val{-3224.9} [\val{-3506.7}, \val{-2209.2}] \\ %data @off.cf_row:tail_p95 meas|.1f cf|.1f dm|+.1f dm0|+.1f dm1|+.1f dc|+.1f dc0|+.1f dc1|+.1f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\clearpage
+\section{Category counts, reweighting, TextVQA sensitivity, power and controller}\label{app:sensitivity}
+Tables~\ref{tab:categories}--\ref{tab:controller} report official OCRBench category and provenance counts, panel stratum and reweighted estimates, the 80\%-power MDE and TextVQA 10-fold LOO regrading sensitivity, and the frozen geometry-based controller evaluation.
+
+\begin{table}[!htbp]
+\centering\caption{Correct answers by official OCRBench category and provenance (column codes defined in Table~\ref{tab:ocr}). The image-disjoint subset is nested within the fresh subset.}\label{tab:categories}
+\footnotesize
+\begin{fittabular}{lrrrrrrrrrr}
+\toprule
+Category or subset & $n$ & F & P0 & PF & RF & G & S & C & R & P \\
+\midrule
+Handwritten mathematical expressions & \val{100} & \val{51} & \val{51} & \val{51} & \val{51} & \val{51} & \val{51} & \val{51} & \val{48} & \val{43} \\ %data @ocrbench.categories:1 n|i correct|i @ocrbench.categories:6 correct|i @ocrbench.categories:5 correct|i @ocrbench.categories:4 correct|i @ocrbench.categories:2 correct|i @ocrbench.categories:8 correct|i @ocrbench.categories:0 correct|i @ocrbench.categories:3 correct|i @ocrbench.categories:7 correct|i
+Key information extraction & \val{200} & \val{168} & \val{171} & \val{170} & \val{160} & \val{166} & \val{163} & \val{163} & \val{151} & \val{172} \\ %data @ocrbench.categories:10 n|i correct|i @ocrbench.categories:15 correct|i @ocrbench.categories:14 correct|i @ocrbench.categories:13 correct|i @ocrbench.categories:11 correct|i @ocrbench.categories:17 correct|i @ocrbench.categories:9 correct|i @ocrbench.categories:12 correct|i @ocrbench.categories:16 correct|i
+Document-oriented VQA & \val{200} & \val{169} & \val{166} & \val{162} & \val{167} & \val{160} & \val{159} & \val{153} & \val{162} & \val{159} \\ %data @ocrbench.categories:19 n|i correct|i @ocrbench.categories:24 correct|i @ocrbench.categories:23 correct|i @ocrbench.categories:22 correct|i @ocrbench.categories:20 correct|i @ocrbench.categories:26 correct|i @ocrbench.categories:18 correct|i @ocrbench.categories:21 correct|i @ocrbench.categories:25 correct|i
+Scene text-centric VQA & \val{200} & \val{176} & \val{176} & \val{172} & \val{174} & \val{174} & \val{176} & \val{176} & \val{160} & \val{170} \\ %data @ocrbench.categories:28 n|i correct|i @ocrbench.categories:33 correct|i @ocrbench.categories:32 correct|i @ocrbench.categories:31 correct|i @ocrbench.categories:29 correct|i @ocrbench.categories:35 correct|i @ocrbench.categories:27 correct|i @ocrbench.categories:30 correct|i @ocrbench.categories:34 correct|i
+Handwriting recognition & \val{50} & \val{37} & \val{36} & \val{37} & \val{37} & \val{37} & \val{37} & \val{37} & \val{34} & \val{32} \\ %data @ocrbench.categories:37 n|i correct|i @ocrbench.categories:42 correct|i @ocrbench.categories:41 correct|i @ocrbench.categories:40 correct|i @ocrbench.categories:38 correct|i @ocrbench.categories:44 correct|i @ocrbench.categories:36 correct|i @ocrbench.categories:39 correct|i @ocrbench.categories:43 correct|i
+Non-semantic text recognition & \val{50} & \val{47} & \val{47} & \val{47} & \val{47} & \val{47} & \val{47} & \val{47} & \val{47} & \val{39} \\ %data @ocrbench.categories:46 n|i correct|i @ocrbench.categories:51 correct|i @ocrbench.categories:50 correct|i @ocrbench.categories:49 correct|i @ocrbench.categories:47 correct|i @ocrbench.categories:53 correct|i @ocrbench.categories:45 correct|i @ocrbench.categories:48 correct|i @ocrbench.categories:52 correct|i
+Artistic text recognition & \val{50} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{48} & \val{49} & \val{46} \\ %data @ocrbench.categories:55 n|i correct|i @ocrbench.categories:60 correct|i @ocrbench.categories:59 correct|i @ocrbench.categories:58 correct|i @ocrbench.categories:56 correct|i @ocrbench.categories:62 correct|i @ocrbench.categories:54 correct|i @ocrbench.categories:57 correct|i @ocrbench.categories:61 correct|i
+Digit string recognition & \val{50} & \val{44} & \val{44} & \val{44} & \val{44} & \val{44} & \val{44} & \val{44} & \val{42} & \val{44} \\ %data @ocrbench.categories:64 n|i correct|i @ocrbench.categories:69 correct|i @ocrbench.categories:68 correct|i @ocrbench.categories:67 correct|i @ocrbench.categories:65 correct|i @ocrbench.categories:71 correct|i @ocrbench.categories:63 correct|i @ocrbench.categories:66 correct|i @ocrbench.categories:70 correct|i
+Regular text recognition & \val{50} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{50} & \val{39} \\ %data @ocrbench.categories:73 n|i correct|i @ocrbench.categories:78 correct|i @ocrbench.categories:77 correct|i @ocrbench.categories:76 correct|i @ocrbench.categories:74 correct|i @ocrbench.categories:80 correct|i @ocrbench.categories:72 correct|i @ocrbench.categories:75 correct|i @ocrbench.categories:79 correct|i
+Irregular text recognition & \val{50} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{49} & \val{46} & \val{41} \\ %data @ocrbench.categories:82 n|i correct|i @ocrbench.categories:87 correct|i @ocrbench.categories:86 correct|i @ocrbench.categories:85 correct|i @ocrbench.categories:83 correct|i @ocrbench.categories:89 correct|i @ocrbench.categories:81 correct|i @ocrbench.categories:84 correct|i @ocrbench.categories:88 correct|i
+\midrule
+Legacy questions & \val{400} & \val{341} & \val{341} & \val{335} & \val{337} & \val{333} & \val{334} & \val{333} & \val{328} & \val{315} \\ %data @ocrbench.subsets:1 n|i correct|i @ocrbench.subsets:6 correct|i @ocrbench.subsets:5 correct|i @ocrbench.subsets:4 correct|i @ocrbench.subsets:2 correct|i @ocrbench.subsets:8 correct|i @ocrbench.subsets:0 correct|i @ocrbench.subsets:3 correct|i @ocrbench.subsets:7 correct|i
+Fresh questions & \val{600} & \val{498} & \val{497} & \val{495} & \val{490} & \val{493} & \val{490} & \val{484} & \val{461} & \val{470} \\ %data @ocrbench.subsets:10 n|i correct|i @ocrbench.subsets:15 correct|i @ocrbench.subsets:14 correct|i @ocrbench.subsets:13 correct|i @ocrbench.subsets:11 correct|i @ocrbench.subsets:17 correct|i @ocrbench.subsets:9 correct|i @ocrbench.subsets:12 correct|i @ocrbench.subsets:16 correct|i
+Image-disjoint from legacy & \val{558} & \val{464} & \val{461} & \val{458} & \val{459} & \val{463} & \val{456} & \val{451} & \val{433} & \val{432} \\ %data @ocrbench.subsets:19 n|i correct|i @ocrbench.subsets:24 correct|i @ocrbench.subsets:23 correct|i @ocrbench.subsets:22 correct|i @ocrbench.subsets:20 correct|i @ocrbench.subsets:26 correct|i @ocrbench.subsets:18 correct|i @ocrbench.subsets:21 correct|i @ocrbench.subsets:25 correct|i
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Scores written as floored native scaling / ClearExit across the five sampling strata (upper) and alternative task/prevalence weightings (lower). Doc 8\% replaces the 60\% panel high-resolution DocVQA share with the 16/200 discovery prompt rate.}\label{tab:weights}
+\footnotesize
+\begin{fittabular}{lrrrrrr}
+\toprule
+Model & $b$ (\%) & Doc high & Doc other & ChartQA & OCRBench & TextVQA \\
+\midrule
+Qwen3-VL-4B & 50 & \val{.923}/\val{.922} & \val{.899}/\val{.858} & \val{.833}/\val{.792} & \val{.844}/\val{.906} & \val{.764}/\val{.889} \\ %data @matrix.qwen3_4b_main_strata:45 score|bare @matrix.qwen3_4b_main_strata:10 score|bare @matrix.qwen3_4b_main_strata:46 score|bare @matrix.qwen3_4b_main_strata:11 score|bare @matrix.qwen3_4b_main_strata:48 score|bare @matrix.qwen3_4b_main_strata:13 score|bare @matrix.qwen3_4b_main_strata:47 score|bare @matrix.qwen3_4b_main_strata:12 score|bare @matrix.qwen3_4b_main_strata:49 score|bare @matrix.qwen3_4b_main_strata:14 score|bare
+ & 35 & \val{.910}/\val{.882} & \val{.858}/\val{.774} & \val{.833}/\val{.792} & \val{.875}/\val{.875} & \val{.875}/\val{.847} \\ %data @matrix.qwen3_4b_main_strata:40 score|bare @matrix.qwen3_4b_main_strata:5 score|bare @matrix.qwen3_4b_main_strata:41 score|bare @matrix.qwen3_4b_main_strata:6 score|bare @matrix.qwen3_4b_main_strata:43 score|bare @matrix.qwen3_4b_main_strata:8 score|bare @matrix.qwen3_4b_main_strata:42 score|bare @matrix.qwen3_4b_main_strata:7 score|bare @matrix.qwen3_4b_main_strata:44 score|bare @matrix.qwen3_4b_main_strata:9 score|bare
+ & 25 & \val{.937}/\val{.865} & \val{.920}/\val{.805} & \val{.833}/\val{.792} & \val{.875}/\val{.844} & \val{.833}/\val{.764} \\ %data @matrix.qwen3_4b_main_strata:35 score|bare @matrix.qwen3_4b_main_strata:0 score|bare @matrix.qwen3_4b_main_strata:36 score|bare @matrix.qwen3_4b_main_strata:1 score|bare @matrix.qwen3_4b_main_strata:38 score|bare @matrix.qwen3_4b_main_strata:3 score|bare @matrix.qwen3_4b_main_strata:37 score|bare @matrix.qwen3_4b_main_strata:2 score|bare @matrix.qwen3_4b_main_strata:39 score|bare @matrix.qwen3_4b_main_strata:4 score|bare
+InternVL3-8B & 50 & \val{.873}/\val{.832} & \val{.906}/\val{.939} & \val{.833}/\val{.792} & \val{.812}/\val{.812} & \val{.861}/\val{.778} \\ %data @matrix.internvl3_8b_strata:45 score|bare @matrix.internvl3_8b_strata:10 score|bare @matrix.internvl3_8b_strata:46 score|bare @matrix.internvl3_8b_strata:11 score|bare @matrix.internvl3_8b_strata:48 score|bare @matrix.internvl3_8b_strata:13 score|bare @matrix.internvl3_8b_strata:47 score|bare @matrix.internvl3_8b_strata:12 score|bare @matrix.internvl3_8b_strata:49 score|bare @matrix.internvl3_8b_strata:14 score|bare
+ & 35 & \val{.774}/\val{.680} & \val{.884}/\val{.826} & \val{.750}/\val{.667} & \val{.781}/\val{.688} & \val{.861}/\val{.681} \\ %data @matrix.internvl3_8b_strata:40 score|bare @matrix.internvl3_8b_strata:5 score|bare @matrix.internvl3_8b_strata:41 score|bare @matrix.internvl3_8b_strata:6 score|bare @matrix.internvl3_8b_strata:43 score|bare @matrix.internvl3_8b_strata:8 score|bare @matrix.internvl3_8b_strata:42 score|bare @matrix.internvl3_8b_strata:7 score|bare @matrix.internvl3_8b_strata:44 score|bare @matrix.internvl3_8b_strata:9 score|bare
+ & 25 & \val{.724}/\val{.621} & \val{.820}/\val{.774} & \val{.667}/\val{.542} & \val{.781}/\val{.625} & \val{.819}/\val{.611} \\ %data @matrix.internvl3_8b_strata:35 score|bare @matrix.internvl3_8b_strata:0 score|bare @matrix.internvl3_8b_strata:36 score|bare @matrix.internvl3_8b_strata:1 score|bare @matrix.internvl3_8b_strata:38 score|bare @matrix.internvl3_8b_strata:3 score|bare @matrix.internvl3_8b_strata:37 score|bare @matrix.internvl3_8b_strata:2 score|bare @matrix.internvl3_8b_strata:39 score|bare @matrix.internvl3_8b_strata:4 score|bare
+Qwen3-VL-8B & 50 & \val{.982}/\val{.954} & \val{.896}/\val{.888} & \val{.750}/\val{.833} & \val{.906}/\val{.938} & \val{.833}/\val{.931} \\ %data @matrix.qwen3_8b_strata:45 score|bare @matrix.qwen3_8b_strata:10 score|bare @matrix.qwen3_8b_strata:46 score|bare @matrix.qwen3_8b_strata:11 score|bare @matrix.qwen3_8b_strata:48 score|bare @matrix.qwen3_8b_strata:13 score|bare @matrix.qwen3_8b_strata:47 score|bare @matrix.qwen3_8b_strata:12 score|bare @matrix.qwen3_8b_strata:49 score|bare @matrix.qwen3_8b_strata:14 score|bare
+ & 35 & \val{.961}/\val{.920} & \val{.886}/\val{.888} & \val{.750}/\val{.833} & \val{.906}/\val{.875} & \val{.861}/\val{.917} \\ %data @matrix.qwen3_8b_strata:40 score|bare @matrix.qwen3_8b_strata:5 score|bare @matrix.qwen3_8b_strata:41 score|bare @matrix.qwen3_8b_strata:6 score|bare @matrix.qwen3_8b_strata:43 score|bare @matrix.qwen3_8b_strata:8 score|bare @matrix.qwen3_8b_strata:42 score|bare @matrix.qwen3_8b_strata:7 score|bare @matrix.qwen3_8b_strata:44 score|bare @matrix.qwen3_8b_strata:9 score|bare
+ & 25 & \val{.969}/\val{.880} & \val{.880}/\val{.865} & \val{.750}/\val{.833} & \val{.938}/\val{.844} & \val{.861}/\val{.889} \\ %data @matrix.qwen3_8b_strata:35 score|bare @matrix.qwen3_8b_strata:0 score|bare @matrix.qwen3_8b_strata:36 score|bare @matrix.qwen3_8b_strata:1 score|bare @matrix.qwen3_8b_strata:38 score|bare @matrix.qwen3_8b_strata:3 score|bare @matrix.qwen3_8b_strata:37 score|bare @matrix.qwen3_8b_strata:2 score|bare @matrix.qwen3_8b_strata:39 score|bare @matrix.qwen3_8b_strata:4 score|bare
+\midrule
+Model & $b$ (\%) & Panel & Macro & Doc 8\% & Macro 8\% & Mix 8\% \\
+\midrule
+Qwen3-VL-4B & 50 & \val{.865}/\val{.881} & \val{.839}/\val{.871} & \val{.901}/\val{.863} & \val{.836}/\val{.862} & \val{.859}/\val{.865} \\ %data @matrix.qwen3_4b_main_matrix:9 score|bare @matrix.qwen3_4b_main_matrix:2 score|bare @matrix.weighted:9 equal_task_macro|bare @matrix.weighted:2 equal_task_macro|bare @matrix.weighted:9 natural_doc_only|bare @matrix.weighted:2 natural_doc_only|bare @matrix.weighted:9 equal_task_natural_doc|bare @matrix.weighted:2 equal_task_natural_doc|bare @matrix.weighted:9 panel_task_mix_natural_doc|bare @matrix.weighted:2 panel_task_mix_natural_doc|bare
+ & 35 & \val{.876}/\val{.840} & \val{.868}/\val{.838} & \val{.862}/\val{.783} & \val{.861}/\val{.824} & \val{.862}/\val{.812} \\ %data @matrix.qwen3_4b_main_matrix:8 score|bare @matrix.qwen3_4b_main_matrix:1 score|bare @matrix.weighted:8 equal_task_macro|bare @matrix.weighted:1 equal_task_macro|bare @matrix.weighted:8 natural_doc_only|bare @matrix.weighted:1 natural_doc_only|bare @matrix.weighted:8 equal_task_natural_doc|bare @matrix.weighted:1 equal_task_natural_doc|bare @matrix.weighted:8 panel_task_mix_natural_doc|bare @matrix.weighted:1 panel_task_mix_natural_doc|bare
+ & 25 & \val{.890}/\val{.823} & \val{.868}/\val{.810} & \val{.921}/\val{.810} & \val{.866}/\val{.802} & \val{.886}/\val{.807} \\ %data @matrix.qwen3_4b_main_matrix:7 score|bare @matrix.qwen3_4b_main_matrix:0 score|bare @matrix.weighted:7 equal_task_macro|bare @matrix.weighted:0 equal_task_macro|bare @matrix.weighted:7 natural_doc_only|bare @matrix.weighted:0 natural_doc_only|bare @matrix.weighted:7 equal_task_natural_doc|bare @matrix.weighted:0 equal_task_natural_doc|bare @matrix.weighted:7 panel_task_mix_natural_doc|bare @matrix.weighted:0 panel_task_mix_natural_doc|bare
+InternVL3-8B & 50 & \val{.860}/\val{.835} & \val{.848}/\val{.814} & \val{.904}/\val{.930} & \val{.853}/\val{.828} & \val{.868}/\val{.863} \\ %data @matrix.internvl3_8b_matrix:9 score|bare @matrix.internvl3_8b_matrix:2 score|bare @matrix.weighted:29 equal_task_macro|bare @matrix.weighted:22 equal_task_macro|bare @matrix.weighted:29 natural_doc_only|bare @matrix.weighted:22 natural_doc_only|bare @matrix.weighted:29 equal_task_natural_doc|bare @matrix.weighted:22 equal_task_natural_doc|bare @matrix.weighted:29 panel_task_mix_natural_doc|bare @matrix.weighted:22 panel_task_mix_natural_doc|bare
+ & 35 & \val{.807}/\val{.709} & \val{.803}/\val{.693} & \val{.876}/\val{.814} & \val{.817}/\val{.712} & \val{.836}/\val{.747} \\ %data @matrix.internvl3_8b_matrix:8 score|bare @matrix.internvl3_8b_matrix:1 score|bare @matrix.weighted:28 equal_task_macro|bare @matrix.weighted:21 equal_task_macro|bare @matrix.weighted:28 natural_doc_only|bare @matrix.weighted:21 natural_doc_only|bare @matrix.weighted:28 equal_task_natural_doc|bare @matrix.weighted:21 equal_task_natural_doc|bare @matrix.weighted:28 panel_task_mix_natural_doc|bare @matrix.weighted:21 panel_task_mix_natural_doc|bare
+ & 25 & \val{.760}/\val{.639} & \val{.757}/\val{.615} & \val{.813}/\val{.761} & \val{.770}/\val{.635} & \val{.786}/\val{.679} \\ %data @matrix.internvl3_8b_matrix:7 score|bare @matrix.internvl3_8b_matrix:0 score|bare @matrix.weighted:27 equal_task_macro|bare @matrix.weighted:20 equal_task_macro|bare @matrix.weighted:27 natural_doc_only|bare @matrix.weighted:20 natural_doc_only|bare @matrix.weighted:27 equal_task_natural_doc|bare @matrix.weighted:20 equal_task_natural_doc|bare @matrix.weighted:27 panel_task_mix_natural_doc|bare @matrix.weighted:20 panel_task_mix_natural_doc|bare
+Qwen3-VL-8B & 50 & \val{.893}/\val{.916} & \val{.859}/\val{.907} & \val{.903}/\val{.894} & \val{.848}/\val{.899} & \val{.870}/\val{.899} \\ %data @matrix.qwen3_8b_matrix:9 score|bare @matrix.qwen3_8b_matrix:2 score|bare @matrix.weighted:49 equal_task_macro|bare @matrix.weighted:42 equal_task_macro|bare @matrix.weighted:49 natural_doc_only|bare @matrix.weighted:42 natural_doc_only|bare @matrix.weighted:49 equal_task_natural_doc|bare @matrix.weighted:42 equal_task_natural_doc|bare @matrix.weighted:49 panel_task_mix_natural_doc|bare @matrix.weighted:42 panel_task_mix_natural_doc|bare
+ & 35 & \val{.888}/\val{.891} & \val{.862}/\val{.883} & \val{.892}/\val{.891} & \val{.852}/\val{.879} & \val{.869}/\val{.883} \\ %data @matrix.qwen3_8b_matrix:8 score|bare @matrix.qwen3_8b_matrix:1 score|bare @matrix.weighted:48 equal_task_macro|bare @matrix.weighted:41 equal_task_macro|bare @matrix.weighted:48 natural_doc_only|bare @matrix.weighted:41 natural_doc_only|bare @matrix.weighted:48 equal_task_natural_doc|bare @matrix.weighted:41 equal_task_natural_doc|bare @matrix.weighted:48 panel_task_mix_natural_doc|bare @matrix.weighted:41 panel_task_mix_natural_doc|bare
+ & 25 & \val{.896}/\val{.864} & \val{.871}/\val{.860} & \val{.887}/\val{.866} & \val{.859}/\val{.858} & \val{.873}/\val{.860} \\ %data @matrix.qwen3_8b_matrix:7 score|bare @matrix.qwen3_8b_matrix:0 score|bare @matrix.weighted:47 equal_task_macro|bare @matrix.weighted:40 equal_task_macro|bare @matrix.weighted:47 natural_doc_only|bare @matrix.weighted:40 natural_doc_only|bare @matrix.weighted:47 equal_task_natural_doc|bare @matrix.weighted:40 equal_task_natural_doc|bare @matrix.weighted:47 panel_task_mix_natural_doc|bare @matrix.weighted:40 panel_task_mix_natural_doc|bare
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Two-sided 80\%-power MDEs (pp, normal approximation from observed paired SD at $n=160$) and 10-fold leave-one-annotator-out (LOO) TextVQA regrading sensitivity across the six matched-$K$ interactions (311/1,440 TextVQA arm--page scores changed).}\label{tab:textvqa_power}
+\footnotesize
+\begin{fittabular}{llrrrrlrr}
+\toprule
+Model & Method & SD & MDE$_{.05}$ & MDE$_{.05/6}$ & MDE$_{.05/75}$ & LOO $\Delta$ [95\% CI] (pp) & LOO $p_{\mathrm{H},75}$ & LOO $p_{\mathrm{H},6}$ \\
+\midrule
+Qwen3-VL-4B & ClearExit & \val{36.24} & \val{8.03} & \val{9.97} & \val{12.16} & \val{-8.28} [\val{-13.86}, \val{-2.97}] & \val{0.1750} & \val{0.0140} \\ %data @off.power:0 sd_pp|.2f mde_05|.2f mde_6|.2f mde_75|.2f loo_delta|+.2f loo_ci0|+.2f loo_ci1|+.2f loo_holm_75|.4f loo_holm_6|.4f
+ & PreViT-Grad & \val{34.94} & \val{7.74} & \val{9.61} & \val{11.73} & \val{-8.81} [\val{-14.18}, \val{-3.60}] & \val{0.0672} & \val{0.0060} \\ %data @off.power:1 sd_pp|.2f mde_05|.2f mde_6|.2f mde_75|.2f loo_delta|+.2f loo_ci0|+.2f loo_ci1|+.2f loo_holm_75|.4f loo_holm_6|.4f
+InternVL3-8B & ClearExit & \val{46.66} & \val{10.33} & \val{12.84} & \val{15.66} & \val{-9.75} [\val{-16.85}, \val{-2.65}] & \val{0.3212} & \val{0.0219} \\ %data @off.power:2 sd_pp|.2f mde_05|.2f mde_6|.2f mde_75|.2f loo_delta|+.2f loo_ci0|+.2f loo_ci1|+.2f loo_holm_75|.4f loo_holm_6|.4f
+ & PreViT-Grad & \val{48.80} & \val{10.81} & \val{13.43} & \val{16.38} & \val{-13.45} [\val{-20.79}, \val{-6.24}] & \val{0.0195} & \val{0.0018} \\ %data @off.power:3 sd_pp|.2f mde_05|.2f mde_6|.2f mde_75|.2f loo_delta|+.2f loo_ci0|+.2f loo_ci1|+.2f loo_holm_75|.4f loo_holm_6|.4f
+Qwen3-VL-8B & ClearExit & \val{34.62} & \val{7.67} & \val{9.52} & \val{11.62} & \val{-5.48} [\val{-11.02}, \val{-0.47}] & \val{1.0000} & \val{0.0612} \\ %data @off.power:4 sd_pp|.2f mde_05|.2f mde_6|.2f mde_75|.2f loo_delta|+.2f loo_ci0|+.2f loo_ci1|+.2f loo_holm_75|.4f loo_holm_6|.4f
+ & PreViT-Grad & \val{37.13} & \val{8.22} & \val{10.21} & \val{12.46} & \val{-6.34} [\val{-12.03}, \val{-0.66}] & \val{1.0000} & \val{0.0612} \\ %data @off.power:5 sd_pp|.2f mde_05|.2f mde_6|.2f mde_75|.2f loo_delta|+.2f loo_ci0|+.2f loo_ci1|+.2f loo_holm_75|.4f loo_holm_6|.4f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Live frozen geometry controller on \texttt{panel\_160}. Routes count full / native scaling / ClearExit (never routing to PixelPrune). Paired differences subtract fixed floored scaling. All nine mean-latency penalties clear the 72-test Holm family ($p=0.0072$); no score difference clears it. CV is median within-page coefficient of variation across three first-token repeats ($n=32$).}\label{tab:controller}
+\footnotesize
+\begin{fittabular}{lrlrrlrr}
+\toprule
+Model & $b$ (\%) & Routes & Score & Mean ms & Score diff.\ [95\% CI], pp & Diff.\ ms & CV (\%) \\
+\midrule
+Qwen3-VL-4B & 50 & \val{24}/\val{87}/\val{49} & \val{0.865} & \val{984} & \val{-0.04} [\val{-1.91}, \val{+1.84}] & \val{+185.2} & \val{0.50} \\ %data @diagnostics.controllers:0 branch_counts.full|i branch_counts.resize|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:0 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:0 median_cv_pct|.2f
+ & 35 & \val{24}/\val{35}/\val{101} & \val{0.842} & \val{813} & \val{-3.32} [\val{-6.56}, \val{-0.47}] & \val{+267.5} & \val{0.78} \\ %data @diagnostics.controllers:1 branch_counts.full|i branch_counts.resize|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:8 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:1 median_cv_pct|.2f
+ & 25 & \val{24}/\val{51}/\val{85} & \val{0.835} & \val{693} & \val{-5.53} [\val{-9.80}, \val{-1.48}] & \val{+296.4} & \val{0.72} \\ %data @diagnostics.controllers:2 branch_counts.full|i branch_counts.resize|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:16 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:2 median_cv_pct|.2f
+\midrule
+InternVL3-8B & 50 & \val{3}/0/\val{157} & \val{0.835} & \val{641} & \val{-2.48} [\val{-6.76}, \val{+1.68}] & \val{+65.2} & \val{0.74} \\ %data @diagnostics.controllers:3 branch_counts.full|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:24 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:3 median_cv_pct|.2f
+ & 35 & \val{3}/0/\val{157} & \val{0.709} & \val{485} & \val{-9.84} [\val{-16.03}, \val{-3.87}] & \val{+89.1} & \val{1.09} \\ %data @diagnostics.controllers:4 branch_counts.full|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:32 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:4 median_cv_pct|.2f
+ & 25 & \val{3}/0/\val{157} & \val{0.639} & \val{429} & \val{-12.16} [\val{-19.08}, \val{-5.10}] & \val{+98.4} & \val{0.87} \\ %data @diagnostics.controllers:5 branch_counts.full|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:40 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:5 median_cv_pct|.2f
+\midrule
+Qwen3-VL-8B & 50 & \val{24}/\val{87}/\val{49} & \val{0.884} & \val{1543} & \val{-0.85} [\val{-2.55}, \val{+0.27}] & \val{+330.5} & \val{0.74} \\ %data @diagnostics.controllers:6 branch_counts.full|i branch_counts.resize|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:48 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:6 median_cv_pct|.2f
+ & 35 & \val{24}/\val{35}/\val{101} & \val{0.879} & \val{1297} & \val{-0.96} [\val{-3.46}, \val{+1.46}] & \val{+483.4} & \val{1.03} \\ %data @diagnostics.controllers:7 branch_counts.full|i branch_counts.resize|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:56 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:7 median_cv_pct|.2f
+ & 25 & \val{24}/\val{51}/\val{85} & \val{0.854} & \val{1113} & \val{-4.24} [\val{-8.29}, \val{-0.48}] & \val{+522.9} & \val{0.80} \\ %data @diagnostics.controllers:8 branch_counts.full|i branch_counts.resize|i branch_counts.clearexit|i score|.3f mean_e2e_ttft_ms|.0f @diagnostics.controller_contrasts:64 score.delta|+.2f|100 score.ci95.0|+.2f|100 score.ci95.1|+.2f|100 e2e_ttft_ms.delta|+.1f @diagnostics.repeat_stability:8 median_cv_pct|.2f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\clearpage
+\section{Resize factorial and conditional donor-\texorpdfstring{$K$}{K} reverse replay}\label{app:controls}
+Tables~\ref{tab:factorial} and~\ref{tab:replay} present the $2{\times}2$ resize Floor$\times$Snap32 factorial and the conditional donor-$K$ reverse replay.
+
+\begin{table}[!htbp]
+\centering\caption{Qwen3-VL-4B $2{\times}2$ resize factorial at nominal 50\% ($n=64$ pages per stratum). Snapping operates upward on target $k$ in multiples of 32.}\label{tab:factorial}
+\footnotesize
+\begin{fittabular}{lrrrrrr}
+\toprule
+Native $N$ & Floor & Snap & $n$ & Mean $K$ & Score & Mean E2E ms \\
+\midrule
+257--512 & 0 & 0 & \val{64} & \val{203.7} & \val{0.794} & \val{110.65} \\ %data @diagnostics.factorial_cells:0 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+ & 0 & 1 & \val{64} & \val{218.5} & \val{0.797} & \val{112.46} \\ %data @diagnostics.factorial_cells:1 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+ & 1 & 0 & \val{64} & \val{261.0} & \val{0.844} & \val{113.99} \\ %data @diagnostics.factorial_cells:2 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+ & 1 & 1 & \val{64} & \val{261.0} & \val{0.844} & \val{114.03} \\ %data @diagnostics.factorial_cells:3 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+\midrule
+513--1024 & 0 & 0 & \val{64} & \val{364.9} & \val{0.828} & \val{140.57} \\ %data @diagnostics.factorial_cells:4 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+ & 0 & 1 & \val{64} & \val{375.1} & \val{0.818} & \val{142.43} \\ %data @diagnostics.factorial_cells:5 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+ & 1 & 0 & \val{64} & \val{364.9} & \val{0.828} & \val{140.90} \\ %data @diagnostics.factorial_cells:6 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+ & 1 & 1 & \val{64} & \val{375.1} & \val{0.818} & \val{142.31} \\ %data @diagnostics.factorial_cells:7 n|i mean_kept|.1f score|.3f mean_e2e_ttft_ms|.2f
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\caption{Conditional donor-$K$ reverse replay on 32 images per model and donor. Donor counts $K$ are read from archived PixelPrune predictions \emph{before} the timed request; reported timings therefore exclude the cost of running PixelPrune to discover $K$. Integer grid rounding limits exact resize matches to 14/32 ($\tau=0$) and 7/32 ($\tau_{50}$).}\label{tab:replay}
+\footnotesize
+\begin{fittabular}{lllrrrrr}
+\toprule
+Model & Donor & Operator & Score & Mean & p95 & Exact / 32 & Max $|\Delta K|$ \\
+\midrule
+Qwen3-VL-4B & $\tau=0$ & PixelPrune & \val{0.854} & \val{629.8} & \val{2193.5} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:0 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & ClearExit & \val{0.823} & \val{636.1} & \val{2124.2} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:1 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & Resize (cond.\ on $K$) & \val{0.854} & \val{607.8} & \val{2116.2} & \val{14} & \val{19} \\ %data @diagnostics.pixel_k_replay_arms:2 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+\midrule
+Qwen3-VL-4B & $\tau_{50}$ & PixelPrune & \val{0.792} & \val{439.5} & \val{1345.3} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:3 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & ClearExit & \val{0.760} & \val{370.0} & \val{1183.8} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:4 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & Resize (cond.\ on $K$) & \val{0.792} & \val{283.3} & \val{871.7} & \val{7} & \val{23} \\ %data @diagnostics.pixel_k_replay_arms:5 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+\midrule
+Qwen3-VL-8B & $\tau=0$ & PixelPrune & \val{0.875} & \val{945.3} & \val{3288.6} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:6 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & ClearExit & \val{0.875} & \val{976.2} & \val{3245.3} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:7 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & Resize (cond.\ on $K$) & \val{0.875} & \val{932.0} & \val{3246.5} & \val{14} & \val{19} \\ %data @diagnostics.pixel_k_replay_arms:8 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+\midrule
+Qwen3-VL-8B & $\tau_{50}$ & PixelPrune & \val{0.833} & \val{579.4} & \val{1752.2} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:9 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & ClearExit & \val{0.823} & \val{576.3} & \val{1890.1} & \val{32} & \val{0} \\ %data @diagnostics.pixel_k_replay_arms:10 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+ &  & Resize (cond.\ on $K$) & \val{0.885} & \val{421.7} & \val{1355.2} & \val{7} & \val{23} \\ %data @diagnostics.pixel_k_replay_arms:11 score|.3f mean_e2e_ttft_ms|.1f p95_e2e_ttft_ms|.1f exact_realized_K|i max_abs_K_error|i
+\bottomrule
+\end{fittabular}
+\end{table}
+
+\end{document}

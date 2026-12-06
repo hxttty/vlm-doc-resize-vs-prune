@@ -1,0 +1,8 @@
+{
+  "pages_sha256": "09dd7259e4addaef917eda05b55b1342f49debbec5019675e927504fd3214483",
+  "rule": "unweighted mean per-image retention",
+  "method": "pred_2d",
+  "metric": "max",
+  "anchored": true,
+  "device": "cpu"
+}

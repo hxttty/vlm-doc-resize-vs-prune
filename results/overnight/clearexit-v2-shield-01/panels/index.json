@@ -1,0 +1,18 @@
+{
+  "digests": {
+    "panel_160": "ca78e1c624e09ee4d89a4f57e2b207cdaede95df1e87e75b40e077e021255d14",
+    "docvqa_tail_extra": "bfb296625a67a45d161edd464ee4c76ed038561c8f3a1f9395035850d67d8af8",
+    "cal_64": "09dd7259e4addaef917eda05b55b1342f49debbec5019675e927504fd3214483",
+    "factorial_128": "ad5504425d8165bfde84232c243f96fc83b1ff20c72502ec97b4ccb90f308316",
+    "replay_32": "a13db7af6b76bd5fbbfaca8567b738e293d006d4fee0db3eab3e270fe3547459",
+    "attribution_96": "2778e36741e04e0498d09d144339c977a54da11e12b8b46fb551228ee032fd76",
+    "ocrbench_1000": "bd69da208b7580a51ce0cef4474d14803fcd4a3592f7470cf0b6da05bd791347",
+    "legacy_32": "ac715b190cb46cb97e0896ae2171e83a671e3178b5d20b4d03a75347e9225e82"
+  },
+  "tail": {
+    "panel_high": 48,
+    "extra_requested": 80,
+    "extra_found": 22,
+    "exhausted_validation": true
+  }
+}

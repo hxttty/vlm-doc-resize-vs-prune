@@ -1,0 +1,192 @@
+{
+  "936": {
+    "geoprune_pre_merger_50": {
+      "prediction": "394",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1102.300537109375,
+      "prefill_wall_ms": 1102.3883049999768,
+      "vit_ms": 771.7396240234375,
+      "llm_prefill_ms": 327.5397033691406,
+      "generation_wall_ms": 1287.008243999935,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 85.87082500002907,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4244524360000241
+  },
+  "1930": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Showing by SA dietitians in cities where Sugar Information program is functioning.",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1102.6715087890625,
+      "prefill_wall_ms": 1102.7597099999866,
+      "vit_ms": 769.42236328125,
+      "llm_prefill_ms": 330.32806396484375,
+      "generation_wall_ms": 2018.9300460000368,
+      "generated_tokens": 15,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 85.47442600001887,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 2.1399961989999383
+  },
+  "117": {
+    "geoprune_pre_merger_50": {
+      "prediction": "ITC Limited",
+      "original_tokens": 3975,
+      "kept_tokens": 1988,
+      "kept_ratio": 0.500125786163522,
+      "model_ttft_ms": 1228.4332275390625,
+      "prefill_wall_ms": 1228.5200139999688,
+      "vit_ms": 878.59814453125,
+      "llm_prefill_ms": 346.6925964355469,
+      "generation_wall_ms": 1412.3273369999652,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9270.56982421875,
+      "preprocess_ms": 93.65803999992295,
+      "orig_tokens": 3975,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.531218893000073
+  },
+  "2567": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$261,542.47",
+      "original_tokens": 884,
+      "kept_tokens": 442,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 202.5410614013672,
+      "prefill_wall_ms": 202.60665999990124,
+      "vit_ms": 114.1391372680664,
+      "llm_prefill_ms": 86.24127960205078,
+      "generation_wall_ms": 867.0719589999862,
+      "generated_tokens": 11,
+      "peak_vram_mib": 8650.8466796875,
+      "preprocess_ms": 22.24527800001397,
+      "orig_tokens": 884,
+      "score": 0.6363636363636364
+    },
+    "_evaluation_seconds": 0.9024364370000058
+  },
+  "1204": {
+    "geoprune_pre_merger_50": {
+      "prediction": "ITC Limited",
+      "original_tokens": 3796,
+      "kept_tokens": 1898,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1159.6988525390625,
+      "prefill_wall_ms": 1159.7979389999864,
+      "vit_ms": 819.5512084960938,
+      "llm_prefill_ms": 337.10797119140625,
+      "generation_wall_ms": 1346.4230589999033,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9234.681640625,
+      "preprocess_ms": 88.51237299995773,
+      "orig_tokens": 3796,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4553753849999111
+  },
+  "3320": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1.25",
+      "original_tokens": 3848,
+      "kept_tokens": 1924,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1184.6142578125,
+      "prefill_wall_ms": 1184.7050610000451,
+      "vit_ms": 836.8179321289062,
+      "llm_prefill_ms": 344.7664489746094,
+      "generation_wall_ms": 1430.856370000015,
+      "generated_tokens": 4,
+      "peak_vram_mib": 9245.10693359375,
+      "preprocess_ms": 91.06223599997065,
+      "orig_tokens": 3848,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5421179209999991
+  },
+  "4639": {
+    "geoprune_pre_merger_50": {
+      "prediction": "249",
+      "original_tokens": 4104,
+      "kept_tokens": 2052,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1281.8447265625,
+      "prefill_wall_ms": 1281.9442569999637,
+      "vit_ms": 922.007568359375,
+      "llm_prefill_ms": 356.7237243652344,
+      "generation_wall_ms": 1469.159713999943,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9296.43310546875,
+      "preprocess_ms": 95.0476500000832,
+      "orig_tokens": 4104,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.629319899000052
+  },
+  "358": {
+    "geoprune_pre_merger_50": {
+      "prediction": "DW",
+      "original_tokens": 3816,
+      "kept_tokens": 1908,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1176.54248046875,
+      "prefill_wall_ms": 1176.6352900000356,
+      "vit_ms": 827.7462768554688,
+      "llm_prefill_ms": 345.7689514160156,
+      "generation_wall_ms": 1239.0953980000177,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9238.69189453125,
+      "preprocess_ms": 88.69027299999743,
+      "orig_tokens": 3816,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.3462693889999855
+  },
+  "373": {
+    "geoprune_pre_merger_50": {
+      "prediction": "“Soda water” and “soda pop”",
+      "original_tokens": 4606,
+      "kept_tokens": 2303,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1493.5858154296875,
+      "prefill_wall_ms": 1493.6754939999446,
+      "vit_ms": 1095.9564208984375,
+      "llm_prefill_ms": 394.37310791015625,
+      "generation_wall_ms": 2175.1520020000044,
+      "generated_tokens": 11,
+      "peak_vram_mib": 9397.0810546875,
+      "preprocess_ms": 107.97657000000527,
+      "orig_tokens": 4606,
+      "score": 0.8518518518518519
+    },
+    "_evaluation_seconds": 2.3082211119999556
+  },
+  "4452": {
+    "geoprune_pre_merger_50": {
+      "prediction": "3",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1103.092529296875,
+      "prefill_wall_ms": 1103.1879120000667,
+      "vit_ms": 769.3721313476562,
+      "llm_prefill_ms": 330.714111328125,
+      "generation_wall_ms": 1166.4478060000647,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 85.43159900000319,
+      "orig_tokens": 3657,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.2711120709999477
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "1088": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Two Hundred and Eighty Two Pounds Twelve Shillings and 0 Pence",
+      "original_tokens": 1333,
+      "kept_tokens": 667,
+      "kept_ratio": 0.5003750937734434,
+      "model_ttft_ms": 1129.183837890625,
+      "prefill_wall_ms": 1129.2750449999858,
+      "vit_ms": 1008.2857055664062,
+      "llm_prefill_ms": 118.21260833740234,
+      "generation_wall_ms": 2121.3362479999773,
+      "generated_tokens": 16,
+      "peak_vram_mib": 8740.8681640625,
+      "preprocess_ms": 57.242363000000296,
+      "orig_tokens": 1333,
+      "score": 0.8064516129032258
+    },
+    "_evaluation_seconds": 2.192671340000004
+  },
+  "2949": {
+    "geoprune_pre_merger_50": {
+      "prediction": "C-3",
+      "original_tokens": 4248,
+      "kept_tokens": 2124,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1495.6500244140625,
+      "prefill_wall_ms": 1495.7438719999914,
+      "vit_ms": 1148.3607177734375,
+      "llm_prefill_ms": 343.93292236328125,
+      "generation_wall_ms": 1682.1639400000095,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9325.3037109375,
+      "preprocess_ms": 178.3053240000072,
+      "orig_tokens": 4248,
+      "score": 0.6666666666666667
+    },
+    "_evaluation_seconds": 1.9382498169999849
+  },
+  "2287": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Member's signature",
+      "original_tokens": 1508,
+      "kept_tokens": 754,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 368.4786376953125,
+      "prefill_wall_ms": 368.5535509999909,
+      "vit_ms": 232.27699279785156,
+      "llm_prefill_ms": 133.9514923095703,
+      "generation_wall_ms": 553.6413140000036,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8775.953125,
+      "preprocess_ms": 47.95721499999672,
+      "orig_tokens": 1508,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.617247969999994
+  },
+  "1778": {
+    "geoprune_pre_merger_50": {
+      "prediction": "3",
+      "original_tokens": 16280,
+      "kept_tokens": 8140,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 10590.9169921875,
+      "prefill_wall_ms": 10591.065450000031,
+      "vit_ms": 8819.8974609375,
+      "llm_prefill_ms": 1764.54345703125,
+      "generation_wall_ms": 10653.86435900001,
+      "generated_tokens": 1,
+      "peak_vram_mib": 11737.6337890625,
+      "preprocess_ms": 1099.5983339999498,
+      "orig_tokens": 16280,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 12.064787104999994
+  },
+  "2874": {
+    "geoprune_pre_merger_50": {
+      "prediction": "184",
+      "original_tokens": 3976,
+      "kept_tokens": 1988,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1232.18359375,
+      "prefill_wall_ms": 1232.2722000000113,
+      "vit_ms": 882.5999145507812,
+      "llm_prefill_ms": 346.4847412109375,
+      "generation_wall_ms": 1419.5433230000276,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9270.77001953125,
+      "preprocess_ms": 93.27608899997131,
+      "orig_tokens": 3976,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.562748608999982
+  },
+  "1740": {
+    "geoprune_pre_merger_50": {
+      "prediction": "59",
+      "original_tokens": 3905,
+      "kept_tokens": 1953,
+      "kept_ratio": 0.5001280409731114,
+      "model_ttft_ms": 1209.6258544921875,
+      "prefill_wall_ms": 1209.707385999991,
+      "vit_ms": 861.8936157226562,
+      "llm_prefill_ms": 344.6845397949219,
+      "generation_wall_ms": 1333.5048570000367,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9256.53662109375,
+      "preprocess_ms": 90.77082900000732,
+      "orig_tokens": 3905,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.488839702000007
+  },
+  "3510": {
+    "geoprune_pre_merger_50": {
+      "prediction": "camel club program (\"CCP\")",
+      "original_tokens": 3726,
+      "kept_tokens": 1863,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1142.0399169921875,
+      "prefill_wall_ms": 1142.124521000028,
+      "vit_ms": 807.1177978515625,
+      "llm_prefill_ms": 332.02789306640625,
+      "generation_wall_ms": 1575.264121000032,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9220.64697265625,
+      "preprocess_ms": 86.81874799998468,
+      "orig_tokens": 3726,
+      "score": 0.9615384615384616
+    },
+    "_evaluation_seconds": 1.6822612849999814
+  },
+  "5133": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Net Block",
+      "original_tokens": 4446,
+      "kept_tokens": 2223,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1416.530517578125,
+      "prefill_wall_ms": 1416.6161489999922,
+      "vit_ms": 1037.7257080078125,
+      "llm_prefill_ms": 375.6595153808594,
+      "generation_wall_ms": 1542.4644760000206,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9365.00341796875,
+      "preprocess_ms": 105.0385930000175,
+      "orig_tokens": 4446,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.6689147039999739
+  },
+  "695": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Regional Bureau Activities in NCF",
+      "original_tokens": 3604,
+      "kept_tokens": 1802,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1096.639404296875,
+      "prefill_wall_ms": 1096.7319769999904,
+      "vit_ms": 764.706787109375,
+      "llm_prefill_ms": 329.0982360839844,
+      "generation_wall_ms": 1466.618923999988,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9196.18701171875,
+      "preprocess_ms": 83.49325599999702,
+      "orig_tokens": 3604,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.593547674999968
+  },
+  "2268": {
+    "geoprune_pre_merger_50": {
+      "prediction": "St. Louis Children's Hospital",
+      "original_tokens": 1075,
+      "kept_tokens": 538,
+      "kept_ratio": 0.5004651162790698,
+      "model_ttft_ms": 269.2936706542969,
+      "prefill_wall_ms": 269.3602740000074,
+      "vit_ms": 153.42489624023438,
+      "llm_prefill_ms": 113.6394271850586,
+      "generation_wall_ms": 639.6892739999771,
+      "generated_tokens": 6,
+      "peak_vram_mib": 8689.14111328125,
+      "preprocess_ms": 26.442599999995764,
+      "orig_tokens": 1075,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.6785313650000262
+  }
+}

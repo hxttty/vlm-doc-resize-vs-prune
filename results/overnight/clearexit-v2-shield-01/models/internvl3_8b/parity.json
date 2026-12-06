@@ -1,0 +1,6 @@
+{
+  "tiles": 3,
+  "groups": 768,
+  "max_abs_logit_error": 0.0,
+  "cached_step_max_abs_error": 0.0
+}

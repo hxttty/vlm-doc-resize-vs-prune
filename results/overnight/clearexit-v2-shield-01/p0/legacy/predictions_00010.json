@@ -1,0 +1,775 @@
+{
+  "OCRBench/759": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "759",
+      "category": "Key Information Extraction",
+      "dataset_name": "SROIE",
+      "image_sha256": "13800b916977c8a6b2b45e6276b272aa342bef0b8080c53f0197cfa077f92e56",
+      "image_size": [
+        447,
+        1127
+      ],
+      "native_qwen4_n": 490,
+      "native_internvl3_tiles": 11,
+      "block_contrast_density": 0.21043198529411763,
+      "legacy_prompt_digest": "2a7f6c3562ca936f0955bc537e2b2025f12b05417dfd8746c56e4df149391223"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 167.06168999996862,
+        "preprocess_ms": 13.963547000003018,
+        "resize_ms": 4.36777599998095,
+        "selector_ms": 24.748031616210938,
+        "model_ttft_ms": 152.94464111328125,
+        "vit_ms": 73.63788604736328,
+        "llm_prefill_ms": 76.9771499633789,
+        "peak_vram_mib": 8571.853515625,
+        "requested_k": 245,
+        "original_tokens": 490,
+        "kept_tokens": 245,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 245,
+        "grid_mismatch": false,
+        "native_resize_ms": 4.36777599998095,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          35,
+          14
+        ],
+        "grid": [
+          35,
+          14
+        ],
+        "tiles": 1,
+        "visual_placeholders": 490,
+        "execution_signature": "((35, 14), 'geoprune', 245, [(23, 245)], None, True, True, None)",
+        "model_wall_to_first_ms": 153.0981429999656,
+        "first_token_id": 16,
+        "prediction": "1.00",
+        "prefill_wall_ms": 153.27208299993345,
+        "generation_wall_ms": 400.88347999994767,
+        "generated_tokens": 4,
+        "target_k": 245,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8571.853515625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.4264037970000345,
+    "question": "what is the total amount of this receipt? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+    "answers": [
+      "1.00"
+    ],
+    "category": "Key Information Extraction",
+    "dataset_name": "SROIE"
+  },
+  "TextVQA/4901": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "4901",
+      "image_sha256": "bf8def6c88e0492ab6eec803ed034ae04a6b9ec51797e300b44b31bc7b2c574b",
+      "image_size": [
+        1024,
+        768
+      ],
+      "native_qwen4_n": 768,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.21490502450980392,
+      "legacy_prompt_digest": "6ad3686ee0643cf2d938bc7ec91373fa6d7a7b3f6f80171e2e9a382bcd6a0ee5"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 203.7228280000818,
+        "preprocess_ms": 13.966733000074782,
+        "resize_ms": 0.06846600001608749,
+        "selector_ms": 15.3057279586792,
+        "model_ttft_ms": 189.58029174804688,
+        "vit_ms": 102.8321304321289,
+        "llm_prefill_ms": 84.45132446289062,
+        "peak_vram_mib": 8627.5888671875,
+        "requested_k": 384,
+        "original_tokens": 768,
+        "kept_tokens": 384,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 384,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.06846600001608749,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          24,
+          32
+        ],
+        "grid": [
+          24,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 768,
+        "execution_signature": "((24, 32), 'geoprune', 384, [(23, 384)], None, True, True, None)",
+        "model_wall_to_first_ms": 189.756095000007,
+        "first_token_id": 8470,
+        "prediction": "matanuska-susitna",
+        "prefill_wall_ms": 189.94946999998774,
+        "generation_wall_ms": 619.6388880000541,
+        "generated_tokens": 7,
+        "target_k": 384,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8627.5888671875,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.6542070360000025,
+    "question": "what county in alaska is this vehicle from based on its plates?\nAnswer with just the answer.",
+    "answers": [
+      "lithia",
+      "lithia",
+      "lithia",
+      "lithia",
+      "lithia",
+      "wonderful hobby life",
+      "usa",
+      "lithia",
+      "lithia",
+      "lithia"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "DocVQA/1778": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "1778",
+      "image_sha256": "e747801b48a8cafc2ab0ed0959bd09f9300146105296efe45e112c99d0e73b6a",
+      "image_size": [
+        5313,
+        7150
+      ],
+      "native_qwen4_n": 16280,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.15701593137254902,
+      "legacy_prompt_digest": "ff7d2826631be6ce46e527a16e18e0939f7738778cbd0d711dfa24f01e87d5d7"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 12295.149408000043,
+        "preprocess_ms": 1109.8566030000256,
+        "resize_ms": 409.7857510000722,
+        "selector_ms": 135.61651611328125,
+        "model_ttft_ms": 11185.0546875,
+        "vit_ms": 9332.9912109375,
+        "llm_prefill_ms": 1844.947998046875,
+        "peak_vram_mib": 11737.6337890625,
+        "requested_k": 8140,
+        "original_tokens": 16280,
+        "kept_tokens": 8140,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 8140,
+        "grid_mismatch": false,
+        "native_resize_ms": 409.7857510000722,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          148,
+          110
+        ],
+        "grid": [
+          148,
+          110
+        ],
+        "tiles": 1,
+        "visual_placeholders": 16280,
+        "execution_signature": "((148, 110), 'geoprune', 8140, [(23, 8140)], None, True, True, None)",
+        "model_wall_to_first_ms": 11185.292805000017,
+        "first_token_id": 18,
+        "prediction": "3",
+        "prefill_wall_ms": 11185.549400000014,
+        "generation_wall_ms": 11249.11987100006,
+        "generated_tokens": 1,
+        "target_k": 8140,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 11737.6337890625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 13.391529569,
+    "question": "What is the Duration (cycles) for Study Number Phase II \"2001\"?\nAnswer with just the answer.",
+    "answers": [
+      "3"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/2257": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "2257",
+      "image_sha256": "5f30c55225e9a66556e1b22cf0a844396b5af3aa176a265cc46f7f5a4f871859",
+      "image_size": [
+        800,
+        557
+      ],
+      "native_qwen4_n": 425,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.13973651960784314,
+      "legacy_prompt_digest": "a5fd35734756ee4eadb26cf32d2dd7418da3163d06e3697acd8047523a59431e"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 143.7203820000832,
+        "preprocess_ms": 12.513955000031274,
+        "resize_ms": 3.1944930000236127,
+        "selector_ms": 19.363840103149414,
+        "model_ttft_ms": 131.0433349609375,
+        "vit_ms": 57.636863708496094,
+        "llm_prefill_ms": 71.09222412109375,
+        "peak_vram_mib": 8558.822265625,
+        "requested_k": 213,
+        "original_tokens": 425,
+        "kept_tokens": 213,
+        "kept_ratio": 0.5011764705882353,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 213,
+        "grid_mismatch": false,
+        "native_resize_ms": 3.1944930000236127,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          17,
+          25
+        ],
+        "grid": [
+          17,
+          25
+        ],
+        "tiles": 1,
+        "visual_placeholders": 425,
+        "execution_signature": "((17, 25), 'geoprune', 213, [(23, 213)], None, True, True, None)",
+        "model_wall_to_first_ms": 131.20642700005192,
+        "first_token_id": 28203,
+        "prediction": "Radio Times",
+        "prefill_wall_ms": 131.40476000000945,
+        "generation_wall_ms": 256.5155859999777,
+        "generated_tokens": 2,
+        "target_k": 213,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8558.822265625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.29889025800002855,
+    "question": "What was the leading general magazine title in terms of overall reach in the UK from April 2019 to 2020?\nAnswer with just the answer.",
+    "answers": [
+      "Radio Times"
+    ],
+    "category": "augmented_test",
+    "dataset_name": ""
+  },
+  "OCRBench/828": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "828",
+      "category": "Key Information Extraction",
+      "dataset_name": "FUNSD",
+      "image_sha256": "c4f0047497cc423fb43ebd0d63b39c1c623e6fadcc2c0e457c86d34ca7d9c557",
+      "image_size": [
+        754,
+        1000
+      ],
+      "native_qwen4_n": 744,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.25971200980392156,
+      "legacy_prompt_digest": "c602e4b0ee193830140ed8b3a6e75832b46613c71212ea1cc98f61258f633452"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 211.15246299996215,
+        "preprocess_ms": 19.943047999959163,
+        "resize_ms": 6.479001000002427,
+        "selector_ms": 14.698495864868164,
+        "model_ttft_ms": 191.0476837158203,
+        "vit_ms": 101.23776245117188,
+        "llm_prefill_ms": 87.5489273071289,
+        "peak_vram_mib": 8622.77783203125,
+        "requested_k": 372,
+        "original_tokens": 744,
+        "kept_tokens": 372,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 372,
+        "grid_mismatch": false,
+        "native_resize_ms": 6.479001000002427,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          31,
+          24
+        ],
+        "grid": [
+          31,
+          24
+        ],
+        "tiles": 1,
+        "visual_placeholders": 744,
+        "execution_signature": "((31, 24), 'geoprune', 372, [(23, 372)], None, True, True, None)",
+        "model_wall_to_first_ms": 191.209415000003,
+        "first_token_id": 53,
+        "prediction": "Viceroy King Box and Viceroy Lights King Box",
+        "prefill_wall_ms": 191.3934720000725,
+        "generation_wall_ms": 938.5430749999841,
+        "generated_tokens": 12,
+        "target_k": 372,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8622.77783203125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.97481218300004,
+    "question": "what is the value for 'BRAND NAME:'? Answer this question using the text in the image directly.\nAnswer with just the answer.",
+    "answers": [
+      "VICEROY KING BOX AND VICEROY LIGHTS KING BOX"
+    ],
+    "category": "Key Information Extraction",
+    "dataset_name": "FUNSD"
+  },
+  "TextVQA/1524": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "1524",
+      "image_sha256": "de69040e7d53d717e564fd4e6c7ff920728c6af6273245f2004e6e054e9e9623",
+      "image_size": [
+        768,
+        768
+      ],
+      "native_qwen4_n": 576,
+      "native_internvl3_tiles": 5,
+      "block_contrast_density": 0.2978400735294118,
+      "legacy_prompt_digest": "28a7457c7ab9b41a5f8409a563b90c84a5a2861af1439f0491ea6fdec1378cc5"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 151.9900680000319,
+        "preprocess_ms": 11.043650000033267,
+        "resize_ms": 0.07889999994858954,
+        "selector_ms": 10.269696235656738,
+        "model_ttft_ms": 140.7722625732422,
+        "vit_ms": 68.79641723632812,
+        "llm_prefill_ms": 69.7886734008789,
+        "peak_vram_mib": 8589.09375,
+        "requested_k": 288,
+        "original_tokens": 576,
+        "kept_tokens": 288,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 288,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.07889999994858954,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          24,
+          24
+        ],
+        "grid": [
+          24,
+          24
+        ],
+        "tiles": 1,
+        "visual_placeholders": 576,
+        "execution_signature": "((24, 24), 'geoprune', 288, [(23, 288)], None, True, True, None)",
+        "model_wall_to_first_ms": 140.94641799999863,
+        "first_token_id": 9693,
+        "prediction": "yes",
+        "prefill_wall_ms": 141.12080200004584,
+        "generation_wall_ms": 203.47003899996707,
+        "generated_tokens": 1,
+        "target_k": 288,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8589.09375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.23080602199991063,
+    "question": "this is book material?\nAnswer with just the answer.",
+    "answers": [
+      "yes",
+      "unanswerable",
+      "yes",
+      "god",
+      "not a question",
+      "unanswerable",
+      "yes",
+      "not a question",
+      "yes",
+      "answering does not require reading text in the image"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "DocVQA/2874": {
+    "page": {
+      "source": "DocVQA",
+      "dataset": "DocVQA",
+      "id": "2874",
+      "image_sha256": "4bd8e41aaf65ed7661950539d5720e9014f866ef8f6a1848901fb0e43950cb5f",
+      "image_size": [
+        2285,
+        1786
+      ],
+      "native_qwen4_n": 3976,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.23440563725490196,
+      "legacy_prompt_digest": "09e40a1f5cc918963b6cf26fcab47d9accd8244b73484fa700dedc6f9c263ec2"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 1492.9342080000652,
+        "preprocess_ms": 135.6297339999628,
+        "resize_ms": 49.32735499994578,
+        "selector_ms": 92.72319793701172,
+        "model_ttft_ms": 1357.0887451171875,
+        "vit_ms": 999.5284423828125,
+        "llm_prefill_ms": 354.16986083984375,
+        "peak_vram_mib": 9270.77001953125,
+        "requested_k": 1988,
+        "original_tokens": 3976,
+        "kept_tokens": 1988,
+        "kept_ratio": 0.5,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 1988,
+        "grid_mismatch": false,
+        "native_resize_ms": 49.32735499994578,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          56,
+          71
+        ],
+        "grid": [
+          56,
+          71
+        ],
+        "tiles": 1,
+        "visual_placeholders": 3976,
+        "execution_signature": "((56, 71), 'geoprune', 1988, [(23, 1988)], None, True, True, None)",
+        "model_wall_to_first_ms": 1357.3044740001023,
+        "first_token_id": 16,
+        "prediction": "184",
+        "prefill_wall_ms": 1357.5584970000136,
+        "generation_wall_ms": 1542.5562479999826,
+        "generated_tokens": 3,
+        "target_k": 1988,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 9270.77001953125,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 1.8244727000000012,
+    "question": "What is the school number?\nAnswer with just the answer.",
+    "answers": [
+      "184"
+    ],
+    "category": "",
+    "dataset_name": ""
+  },
+  "ChartQA/1223": {
+    "page": {
+      "source": "ChartQA",
+      "dataset": "ChartQA",
+      "id": "1223",
+      "image_sha256": "c2da2c42405d75f84cd42381177a8354d00ca90d9ffe8f7ff7ee40335581d30b",
+      "image_size": [
+        800,
+        557
+      ],
+      "native_qwen4_n": 425,
+      "native_internvl3_tiles": 7,
+      "block_contrast_density": 0.12306985294117648,
+      "legacy_prompt_digest": "b6402f803ef96d75d12006b3a2470b97f83f6b75682f854dcbd9860501bc6f53"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 141.67276099999526,
+        "preprocess_ms": 11.886548999996194,
+        "resize_ms": 2.9507980000289535,
+        "selector_ms": 19.323904037475586,
+        "model_ttft_ms": 129.63119506835938,
+        "vit_ms": 57.41462326049805,
+        "llm_prefill_ms": 70.00678253173828,
+        "peak_vram_mib": 8558.82177734375,
+        "requested_k": 213,
+        "original_tokens": 425,
+        "kept_tokens": 213,
+        "kept_ratio": 0.5011764705882353,
+        "score": 1.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 213,
+        "grid_mismatch": false,
+        "native_resize_ms": 2.9507980000289535,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          17,
+          25
+        ],
+        "grid": [
+          17,
+          25
+        ],
+        "tiles": 1,
+        "visual_placeholders": 425,
+        "execution_signature": "((17, 25), 'geoprune', 213, [(23, 213)], None, True, True, None)",
+        "model_wall_to_first_ms": 129.78621199999907,
+        "first_token_id": 9454,
+        "prediction": "Yes",
+        "prefill_wall_ms": 129.97276599992347,
+        "generation_wall_ms": 192.08600899992234,
+        "generated_tokens": 1,
+        "target_k": 213,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8558.82177734375,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.22709530700001324,
+    "question": "Is the sum value of Africa and Americas more then Asia and Oceania?\nAnswer with just the answer.",
+    "answers": [
+      "Yes"
+    ],
+    "category": "human_test",
+    "dataset_name": ""
+  },
+  "OCRBench/517": {
+    "page": {
+      "source": "OCRBench",
+      "dataset": "OCRBench",
+      "id": "517",
+      "category": "Doc-oriented VQA",
+      "dataset_name": "docVQA",
+      "image_sha256": "78ed8c9e34ed2c6d4a134353245ffb607db6cf7bf8b0d02eb9d97a33e98e49bb",
+      "image_size": [
+        1536,
+        2015
+      ],
+      "native_qwen4_n": 3024,
+      "native_internvl3_tiles": 13,
+      "block_contrast_density": 0.21361825980392157,
+      "legacy_prompt_digest": "5d5cedc8bb92ea40499ae14bf8c38ed0b1b45a23bcb4f48b91f8e0327487fb46"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 1047.8002639999886,
+        "preprocess_ms": 76.6855790000136,
+        "resize_ms": 19.165271000019857,
+        "selector_ms": 85.88390350341797,
+        "model_ttft_ms": 970.8922729492188,
+        "vit_ms": 684.2357788085938,
+        "llm_prefill_ms": 283.6725769042969,
+        "peak_vram_mib": 9079.900390625,
+        "requested_k": 1512,
+        "original_tokens": 3024,
+        "kept_tokens": 1512,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 1512,
+        "grid_mismatch": false,
+        "native_resize_ms": 19.165271000019857,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          63,
+          48
+        ],
+        "grid": [
+          63,
+          48
+        ],
+        "tiles": 1,
+        "visual_placeholders": 3024,
+        "execution_signature": "((63, 48), 'geoprune', 1512, [(23, 1512)], None, True, True, None)",
+        "model_wall_to_first_ms": 971.114684999975,
+        "first_token_id": 32,
+        "prediction": "Ardasley, New York",
+        "prefill_wall_ms": 971.3658630000737,
+        "generation_wall_ms": 1342.825901000083,
+        "generated_tokens": 6,
+        "target_k": 1512,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 9079.900390625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 1.481686642999989,
+    "question": "where is Geigy Industrial Chemicals located?\nAnswer with just the answer.",
+    "answers": [
+      "Ardsley, new york"
+    ],
+    "category": "Doc-oriented VQA",
+    "dataset_name": "docVQA"
+  },
+  "TextVQA/4654": {
+    "page": {
+      "source": "TextVQA",
+      "dataset": "TextVQA",
+      "id": "4654",
+      "image_sha256": "a5cfd6e5a3875ec1a1f0f2824751f1bed17b1ef9940f3ef0075bfb5a429652d0",
+      "image_size": [
+        1024,
+        1024
+      ],
+      "native_qwen4_n": 1024,
+      "native_internvl3_tiles": 10,
+      "block_contrast_density": 0.14689031862745097,
+      "legacy_prompt_digest": "a60003a0b717fec5ebf10b7d38fd66ba8fb2e8d80bbfab3847996f3e26e989ec"
+    },
+    "cells": {
+      "geoprune_50": {
+        "e2e_ttft_ms": 286.4950979999321,
+        "preprocess_ms": 17.436825999993744,
+        "resize_ms": 0.07452400006968674,
+        "selector_ms": 21.721088409423828,
+        "model_ttft_ms": 268.87066650390625,
+        "vit_ms": 149.6821746826172,
+        "llm_prefill_ms": 116.82099151611328,
+        "peak_vram_mib": 8678.9150390625,
+        "requested_k": 512,
+        "original_tokens": 1024,
+        "kept_tokens": 512,
+        "kept_ratio": 0.5,
+        "score": 0.0,
+        "error": null,
+        "method": "geoprune_50",
+        "budget_pct": 50,
+        "native_tiles": 1,
+        "nominal_k": 512,
+        "grid_mismatch": false,
+        "native_resize_ms": 0.07452400006968674,
+        "pil_resize_ms": 0.0,
+        "native_grid": [
+          32,
+          32
+        ],
+        "grid": [
+          32,
+          32
+        ],
+        "tiles": 1,
+        "visual_placeholders": 1024,
+        "execution_signature": "((32, 32), 'geoprune', 512, [(23, 512)], None, True, True, None)",
+        "model_wall_to_first_ms": 269.05827199993837,
+        "first_token_id": 25238,
+        "prediction": "campbell's",
+        "prefill_wall_ms": 269.27481600000647,
+        "generation_wall_ms": 455.1853000000392,
+        "generated_tokens": 3,
+        "target_k": 512,
+        "input_selector_ms": 0.0,
+        "eigensolve_calls": 1,
+        "actual_exit_quotas": {},
+        "request_peak_vram_mib": 8678.9150390625,
+        "decode_limit": 32,
+        "legacy_reference": "night-01",
+        "legacy_match": true,
+        "differences": {}
+      }
+    },
+    "evaluation_seconds": 0.5015721740001027,
+    "question": "what kind of contents is in the soup?\nAnswer with just the answer.",
+    "answers": [
+      "chicken noodle soup",
+      "chicken noodle",
+      "condensed",
+      "chicken noodle soup",
+      "chicken noodle",
+      "chicken noodle soup",
+      "chicken noodle soup",
+      "chicken noodle",
+      "chicken noodle",
+      "chicken noodle soup"
+    ],
+    "category": "",
+    "dataset_name": ""
+  }
+}

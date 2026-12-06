@@ -1,0 +1,153 @@
+{
+  "model": "OpenGVLab/InternVL3-8B-hf",
+  "revision": null,
+  "depth": 24,
+  "taps": [],
+  "vision_feature_layer": -1,
+  "backend": "sdpa",
+  "dtype": "torch.bfloat16",
+  "device": "cuda:0",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.26.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "processor": "InternVLProcessor",
+  "seed": 42,
+  "quick_smoke": false,
+  "methods": [
+    {
+      "name": "full",
+      "scorer": "full",
+      "stages": [],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 192,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    },
+    {
+      "name": "divprune_50",
+      "scorer": "divprune",
+      "stages": [
+        [
+          23,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 192,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    },
+    {
+      "name": "geoprune_50",
+      "scorer": "geoprune",
+      "stages": [
+        [
+          23,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 192,
+      "snap_32": true,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    },
+    {
+      "name": "previt_grad_50",
+      "scorer": "previt_grad",
+      "stages": [
+        [
+          -1,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    },
+    {
+      "name": "clearexit_eq_50",
+      "scorer": "clearexit_v2",
+      "stages": [
+        [
+          5,
+          0.8
+        ],
+        [
+          11,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    },
+    {
+      "name": "clearexit_L5_eq_50",
+      "scorer": "clearexit_v2",
+      "stages": [
+        [
+          5,
+          0.5
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    },
+    {
+      "name": "clearexit_eq_35",
+      "scorer": "clearexit_v2",
+      "stages": [
+        [
+          5,
+          0.75
+        ],
+        [
+          11,
+          0.5
+        ],
+        [
+          17,
+          0.35
+        ]
+      ],
+      "use_early_window": true,
+      "use_grad": true,
+      "use_anchors": true,
+      "min_tokens": 0,
+      "snap_32": false,
+      "deepstack_mode": "sync",
+      "rank_gated": false
+    }
+  ],
+  "datasets": {
+    "OCRBench": 200,
+    "DocVQA": 100,
+    "ChartQA": 100,
+    "MMBench": 100
+  },
+  "code_sha256": "7312e594ff6f08538df2078eee6ec1aa88bf2c84cb469ba965fef1a4d0fdd1fd",
+  "max_new_tokens": 32
+}

@@ -1,0 +1,192 @@
+{
+  "46": {
+    "geoprune_pre_merger_50": {
+      "prediction": "lead",
+      "original_tokens": 72,
+      "kept_tokens": 36,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.73436737060547,
+      "prefill_wall_ms": 93.78763100005472,
+      "vit_ms": 26.233856201171875,
+      "llm_prefill_ms": 65.74591827392578,
+      "generation_wall_ms": 154.68145600004846,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8488.771484375,
+      "preprocess_ms": 3.5880039999938163,
+      "orig_tokens": 72,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.15909657800000332
+  },
+  "982": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$\\frac { B M } { M N } = \\frac { A M } { M E } = 1$$",
+      "original_tokens": 75,
+      "kept_tokens": 38,
+      "kept_ratio": 0.5066666666666667,
+      "model_ttft_ms": 94.33261108398438,
+      "prefill_wall_ms": 94.38233799994578,
+      "vit_ms": 26.558399200439453,
+      "llm_prefill_ms": 66.00291442871094,
+      "generation_wall_ms": 1671.1879849999605,
+      "generated_tokens": 26,
+      "peak_vram_mib": 8491.0458984375,
+      "preprocess_ms": 3.897632000075646,
+      "orig_tokens": 75,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.6760891739999124
+  },
+  "841": {
+    "geoprune_pre_merger_50": {
+      "prediction": "0.5g",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 94.29228973388672,
+      "prefill_wall_ms": 94.34465399999681,
+      "vit_ms": 26.69772720336914,
+      "llm_prefill_ms": 65.6701431274414,
+      "generation_wall_ms": 336.109155000031,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8491.73583984375,
+      "preprocess_ms": 4.54838899997867,
+      "orig_tokens": 70,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.3420152239999652
+  },
+  "746": {
+    "geoprune_pre_merger_50": {
+      "prediction": "31/03/2017",
+      "original_tokens": 1254,
+      "kept_tokens": 627,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 306.01123046875,
+      "prefill_wall_ms": 306.0795189999226,
+      "vit_ms": 183.38406372070312,
+      "llm_prefill_ms": 120.33229064941406,
+      "generation_wall_ms": 914.6511169999485,
+      "generated_tokens": 10,
+      "peak_vram_mib": 8725.02978515625,
+      "preprocess_ms": 30.07308100006867,
+      "orig_tokens": 1254,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.9510238039999876
+  },
+  "824": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Lorillard",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 176.11264038085938,
+      "prefill_wall_ms": 176.17441100003361,
+      "vit_ms": 91.98489379882812,
+      "llm_prefill_ms": 82.0838394165039,
+      "generation_wall_ms": 361.0026710000511,
+      "generated_tokens": 3,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 18.863823999936358,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3853188369999998
+  },
+  "541": {
+    "geoprune_pre_merger_50": {
+      "prediction": "EXEC. ASSISTANT",
+      "original_tokens": 3850,
+      "kept_tokens": 1925,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1179.0933837890625,
+      "prefill_wall_ms": 1179.1788360000055,
+      "vit_ms": 835.6536254882812,
+      "llm_prefill_ms": 340.2956848144531,
+      "generation_wall_ms": 1491.1826709999332,
+      "generated_tokens": 5,
+      "peak_vram_mib": 9245.5087890625,
+      "preprocess_ms": 88.99636800003918,
+      "orig_tokens": 3850,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.599096904000021
+  },
+  "497": {
+    "geoprune_pre_merger_50": {
+      "prediction": "2016",
+      "original_tokens": 256,
+      "kept_tokens": 128,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 101.54764556884766,
+      "prefill_wall_ms": 101.6052979999813,
+      "vit_ms": 32.27228927612305,
+      "llm_prefill_ms": 67.43859100341797,
+      "generation_wall_ms": 349.04638499995144,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8524.9365234375,
+      "preprocess_ms": 8.133700999906068,
+      "orig_tokens": 256,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.35990666600002896
+  },
+  "379": {
+    "geoprune_pre_merger_50": {
+      "prediction": "www.phare-conference.eu",
+      "original_tokens": 768,
+      "kept_tokens": 384,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 177.9291534423828,
+      "prefill_wall_ms": 177.99181899999894,
+      "vit_ms": 94.22335815429688,
+      "llm_prefill_ms": 81.64044952392578,
+      "generation_wall_ms": 547.7563770000415,
+      "generated_tokens": 6,
+      "peak_vram_mib": 8627.58837890625,
+      "preprocess_ms": 12.988482000082513,
+      "orig_tokens": 768,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5650585449999426
+  },
+  "156": {
+    "geoprune_pre_merger_50": {
+      "prediction": "both",
+      "original_tokens": 78,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 95.17993927001953,
+      "prefill_wall_ms": 95.2393679999659,
+      "vit_ms": 27.12371253967285,
+      "llm_prefill_ms": 66.22418975830078,
+      "generation_wall_ms": 156.5161869999656,
+      "generated_tokens": 1,
+      "peak_vram_mib": 8489.619140625,
+      "preprocess_ms": 3.794486000060715,
+      "orig_tokens": 78,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.1611679699999513
+  },
+  "445": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Calvin Klein underwear",
+      "original_tokens": 1900,
+      "kept_tokens": 950,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 499.4310302734375,
+      "prefill_wall_ms": 499.50925000007373,
+      "vit_ms": 314.68646240234375,
+      "llm_prefill_ms": 182.18905639648438,
+      "generation_wall_ms": 749.354970000013,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8854.5478515625,
+      "preprocess_ms": 40.19569199999751,
+      "orig_tokens": 1900,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.7998976959999027
+  }
+}

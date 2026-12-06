@@ -1,0 +1,192 @@
+{
+  "75": {
+    "geoprune_pre_merger_50": {
+      "prediction": "basal diet",
+      "original_tokens": 4032,
+      "kept_tokens": 2016,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1236.837890625,
+      "prefill_wall_ms": 1236.9232300000021,
+      "vit_ms": 889.5242309570312,
+      "llm_prefill_ms": 344.2083740234375,
+      "generation_wall_ms": 1424.0202080000017,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9281.99755859375,
+      "preprocess_ms": 93.9929270000448,
+      "orig_tokens": 4032,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5758218140000508
+  },
+  "729": {
+    "geoprune_pre_merger_50": {
+      "prediction": "701998",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1113.5999755859375,
+      "prefill_wall_ms": 1113.6909650000462,
+      "vit_ms": 782.381103515625,
+      "llm_prefill_ms": 328.2575378417969,
+      "generation_wall_ms": 1484.94511399997,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9217.439453125,
+      "preprocess_ms": 86.81970600002842,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.5907026050000468
+  },
+  "2847": {
+    "geoprune_pre_merger_50": {
+      "prediction": "The six awards will be presented at the Food Editors' Conference next October in Chicago.",
+      "original_tokens": 2530,
+      "kept_tokens": 1265,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 711.2860107421875,
+      "prefill_wall_ms": 711.3730739999937,
+      "vit_ms": 464.38397216796875,
+      "llm_prefill_ms": 244.168701171875,
+      "generation_wall_ms": 1767.9966870000499,
+      "generated_tokens": 17,
+      "peak_vram_mib": 8980.857421875,
+      "preprocess_ms": 61.196913000003406,
+      "orig_tokens": 2530,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.8693345609999596
+  },
+  "96": {
+    "geoprune_pre_merger_50": {
+      "prediction": "AVAILABLE",
+      "original_tokens": 3905,
+      "kept_tokens": 1953,
+      "kept_ratio": 0.5001280409731114,
+      "model_ttft_ms": 1201.4713134765625,
+      "prefill_wall_ms": 1201.5577429999666,
+      "vit_ms": 858.3700561523438,
+      "llm_prefill_ms": 339.97515869140625,
+      "generation_wall_ms": 1264.2271600000186,
+      "generated_tokens": 1,
+      "peak_vram_mib": 9256.53662109375,
+      "preprocess_ms": 92.40301900001668,
+      "orig_tokens": 3905,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.4184060499999305
+  },
+  "2666": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Public Information Issue (Transferred)",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1115.7857666015625,
+      "prefill_wall_ms": 1115.8780639999577,
+      "vit_ms": 780.2337036132812,
+      "llm_prefill_ms": 332.5245361328125,
+      "generation_wall_ms": 1549.5771289999993,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9217.43896484375,
+      "preprocess_ms": 87.77243500003351,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.6581443149999586
+  },
+  "5164": {
+    "geoprune_pre_merger_50": {
+      "prediction": "147",
+      "original_tokens": 2835,
+      "kept_tokens": 1418,
+      "kept_ratio": 0.5001763668430335,
+      "model_ttft_ms": 784.66748046875,
+      "prefill_wall_ms": 784.765908000054,
+      "vit_ms": 538.0228881835938,
+      "llm_prefill_ms": 243.83999633789062,
+      "generation_wall_ms": 973.1705169999714,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9042.00830078125,
+      "preprocess_ms": 67.91661599993404,
+      "orig_tokens": 2835,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.0588304039999912
+  },
+  "1224": {
+    "geoprune_pre_merger_50": {
+      "prediction": "“Redefining” Scientific Terms",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1098.6165771484375,
+      "prefill_wall_ms": 1098.707314999956,
+      "vit_ms": 773.8193969726562,
+      "llm_prefill_ms": 321.7520751953125,
+      "generation_wall_ms": 1534.5500229999516,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 86.15164299999378,
+      "orig_tokens": 3657,
+      "score": 0.9310344827586207
+    },
+    "_evaluation_seconds": 1.6398751010000296
+  },
+  "1952": {
+    "geoprune_pre_merger_50": {
+      "prediction": "President, The Great Western Sugar Company",
+      "original_tokens": 3657,
+      "kept_tokens": 1829,
+      "kept_ratio": 0.5001367240907848,
+      "model_ttft_ms": 1104.0430908203125,
+      "prefill_wall_ms": 1104.1387300000451,
+      "vit_ms": 770.7852783203125,
+      "llm_prefill_ms": 330.2297668457031,
+      "generation_wall_ms": 1540.3603890000568,
+      "generated_tokens": 7,
+      "peak_vram_mib": 9206.81396484375,
+      "preprocess_ms": 86.0349669999323,
+      "orig_tokens": 3657,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.6580046639999182
+  },
+  "3135": {
+    "geoprune_pre_merger_50": {
+      "prediction": "40%",
+      "original_tokens": 4032,
+      "kept_tokens": 2016,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1236.137939453125,
+      "prefill_wall_ms": 1236.2318820000837,
+      "vit_ms": 889.5364990234375,
+      "llm_prefill_ms": 343.4987487792969,
+      "generation_wall_ms": 1424.9160800000027,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9281.99755859375,
+      "preprocess_ms": 94.49372100004894,
+      "orig_tokens": 4032,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.583833765999998
+  },
+  "5290": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Susan King",
+      "original_tokens": 3710,
+      "kept_tokens": 1855,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1119.6519775390625,
+      "prefill_wall_ms": 1119.7368509999706,
+      "vit_ms": 780.9248657226562,
+      "llm_prefill_ms": 335.6723327636719,
+      "generation_wall_ms": 1245.113606000018,
+      "generated_tokens": 2,
+      "peak_vram_mib": 9217.43896484375,
+      "preprocess_ms": 87.7844130000085,
+      "orig_tokens": 3710,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.352382566000074
+  }
+}

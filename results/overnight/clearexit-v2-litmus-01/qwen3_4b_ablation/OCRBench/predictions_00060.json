@@ -1,0 +1,192 @@
+{
+  "906": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$\\frac { 6 . 8 } { x } = \\frac { 1 . 7 } { 4 }$$",
+      "original_tokens": 70,
+      "kept_tokens": 35,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 93.67398071289062,
+      "prefill_wall_ms": 93.72957499999757,
+      "vit_ms": 26.408960342407227,
+      "llm_prefill_ms": 65.4909439086914,
+      "generation_wall_ms": 1843.9812149999852,
+      "generated_tokens": 28,
+      "peak_vram_mib": 8490.220703125,
+      "preprocess_ms": 3.76016100005927,
+      "orig_tokens": 70,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 1.84861356600004
+  },
+  "238": {
+    "geoprune_pre_merger_50": {
+      "prediction": "7962",
+      "original_tokens": 65,
+      "kept_tokens": 33,
+      "kept_ratio": 0.5076923076923077,
+      "model_ttft_ms": 93.40614318847656,
+      "prefill_wall_ms": 93.45876300005784,
+      "vit_ms": 26.31679916381836,
+      "llm_prefill_ms": 65.32710266113281,
+      "generation_wall_ms": 334.72452400008024,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8488.1162109375,
+      "preprocess_ms": 3.554062000034719,
+      "orig_tokens": 65,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3391408050000564
+  },
+  "781": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Baltimore",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 178.1907196044922,
+      "prefill_wall_ms": 178.24998600008257,
+      "vit_ms": 91.93164825439453,
+      "llm_prefill_ms": 84.21887969970703,
+      "generation_wall_ms": 299.5193059999792,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 18.837677999954394,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.32348692599998685
+  },
+  "978": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$m > \\frac { 2 } { 5 }$$",
+      "original_tokens": 77,
+      "kept_tokens": 39,
+      "kept_ratio": 0.5064935064935064,
+      "model_ttft_ms": 93.93017578125,
+      "prefill_wall_ms": 93.98245199997746,
+      "vit_ms": 26.513408660888672,
+      "llm_prefill_ms": 65.61382293701172,
+      "generation_wall_ms": 938.2429639999827,
+      "generated_tokens": 14,
+      "peak_vram_mib": 8491.32861328125,
+      "preprocess_ms": 3.725550000012845,
+      "orig_tokens": 77,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.9427966629999673
+  },
+  "875": {
+    "geoprune_pre_merger_50": {
+      "prediction": "17.2g",
+      "original_tokens": 96,
+      "kept_tokens": 48,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 96.02025604248047,
+      "prefill_wall_ms": 96.07212599996728,
+      "vit_ms": 28.518400192260742,
+      "llm_prefill_ms": 65.58096313476562,
+      "generation_wall_ms": 397.48924399998486,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8496.4951171875,
+      "preprocess_ms": 4.672716999948534,
+      "orig_tokens": 96,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.4036109920000399
+  },
+  "718": {
+    "geoprune_pre_merger_50": {
+      "prediction": "19.00",
+      "original_tokens": 1175,
+      "kept_tokens": 588,
+      "kept_ratio": 0.5004255319148936,
+      "model_ttft_ms": 288.8755187988281,
+      "prefill_wall_ms": 288.94580499991207,
+      "vit_ms": 171.37254333496094,
+      "llm_prefill_ms": 115.26758575439453,
+      "generation_wall_ms": 593.521242999941,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8709.189453125,
+      "preprocess_ms": 28.49005699999907,
+      "orig_tokens": 1175,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.627634733999912
+  },
+  "826": {
+    "geoprune_pre_merger_50": {
+      "prediction": "JACK REILLY",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 179.00595092773438,
+      "prefill_wall_ms": 179.0727400000378,
+      "vit_ms": 93.01708984375,
+      "llm_prefill_ms": 83.92499542236328,
+      "generation_wall_ms": 482.96367600005397,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 18.667256999947313,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5059176019999541
+  },
+  "511": {
+    "geoprune_pre_merger_50": {
+      "prediction": "years of birth",
+      "original_tokens": 4032,
+      "kept_tokens": 2016,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 1252.5247802734375,
+      "prefill_wall_ms": 1252.6106949999303,
+      "vit_ms": 900.56396484375,
+      "llm_prefill_ms": 348.6976013183594,
+      "generation_wall_ms": 1436.4670459999616,
+      "generated_tokens": 3,
+      "peak_vram_mib": 9281.99755859375,
+      "preprocess_ms": 92.78435699991405,
+      "orig_tokens": 4032,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.5520073370000773
+  },
+  "473": {
+    "geoprune_pre_merger_50": {
+      "prediction": "2016",
+      "original_tokens": 256,
+      "kept_tokens": 128,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 103.36109161376953,
+      "prefill_wall_ms": 103.43260800004828,
+      "vit_ms": 34.45964813232422,
+      "llm_prefill_ms": 66.88972473144531,
+      "generation_wall_ms": 347.26382000008016,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8524.9365234375,
+      "preprocess_ms": 8.115215000088938,
+      "orig_tokens": 256,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.3578031600000031
+  },
+  "387": {
+    "geoprune_pre_merger_50": {
+      "prediction": "steve jackson games",
+      "original_tokens": 768,
+      "kept_tokens": 384,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 181.74435424804688,
+      "prefill_wall_ms": 181.80768100000932,
+      "vit_ms": 95.91295623779297,
+      "llm_prefill_ms": 83.7570571899414,
+      "generation_wall_ms": 486.890389999985,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8627.5888671875,
+      "preprocess_ms": 18.015654000009818,
+      "orig_tokens": 768,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5103263250000509
+  }
+}

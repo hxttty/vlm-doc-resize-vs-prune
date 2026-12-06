@@ -1,0 +1,1210 @@
+{
+  "seed": 42,
+  "requested": 120,
+  "repo": "lmms-lab/MMBench_EN",
+  "config": null,
+  "split": "dev",
+  "fingerprint": "a9abf7760e62e7c4",
+  "rows": [
+    {
+      "id": "3580",
+      "image_sha256": "28fbaa582d2983f3a10f52a7ec93693a9a6bd15e31a5052bb74806390e645908",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "Athens was one of the most powerful independent city-states in ancient Greece. Look at the definitions below. Then answer the question.\nWhich of the following statements describess living in an independent city-state?\nA. All the decisions about my city are made by a faraway emperor.\nB. I live by myself in the wilderness.\nC. I vote for a president that rules over many different cities.\nD. My city rules itself and is not part of a larger country.\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2345",
+      "image_sha256": "53a3a9f02cf2e4925120f8b2092bbb87a0bcc59b056e7727338718bf0ddeac66",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Symbiotic relationship\nB. Predatory relationships\nC. Competitive relationships\nD. Parasitic relationships\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "4302",
+      "image_sha256": "7359f91a622fadb3b1f74f34f4ee038c44791de2ac749d0def5bbf53f78dfa4f",
+      "source": "",
+      "category": "spatial_relationship",
+      "question": "What direction is Chile in Argentina?\nA. south\nB. west\nC. north\nD. east\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3350",
+      "image_sha256": "2012e38b4a113f8fdd7073136bbcd667b41ae9c33b72b5afdd555a2afadfce30",
+      "source": "",
+      "category": "spatial_relationship",
+      "question": "What direction is Canada in the Atlantic Ocean?\nA. west\nB. north\nC. east\nD. south\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "2961",
+      "image_sha256": "4a59d7f5e0597441a1b142597ca9906584fea42614fa22ea76c4573244b1fdd4",
+      "source": "",
+      "category": "image_scene",
+      "question": "Does the picture show a mountainous landscape or a coastal landscape?\nA. plain\nB. basin\nC. Mountainous\nD. Coastal\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "352",
+      "image_sha256": "62df8dca6285205feb280fad513b4d76ca6d576d881ed606fff3ddb1477d45e5",
+      "source": "",
+      "category": "attribute_recognition",
+      "question": "What is the capital of Kentucky?\nA. Portland\nB. Lexington\nC. Frankfort\nD. Kansas City\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2314",
+      "image_sha256": "80354ef4b75023c911a7ebe768f8f81b4e8d9c6b0f613386505db2f8e38130c6",
+      "source": "",
+      "category": "action_recognition",
+      "question": "What kind of human behavior does this picture describe?\nA. A man is doing calisthenics in his home gym, using his bodyweight to build strength and endurance through push-ups, squats, and other exercises.\nB. The man dressed in black was surrounded in the middle by ten men dressed in white who practiced taekwondo.\nC. A man is fishing on a riverbank, casting his line and waiting patiently for a bite while enjoying the tranquility of nature.\nD. A group of hikers are trekking through a wilderness trail, hiking over rugged terrain and encountering breathtaking vistas along the way.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1582",
+      "image_sha256": "93f3f61f4d4e91e63c4676580dec0ccc1c96173cefd610c9d7c8436f6a2c94d3",
+      "source": "",
+      "category": "image_emotion",
+      "question": "What feeling is represented in this image?\nA. supportive\nB. engaged\nC. disordered\nD. angry\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1204",
+      "image_sha256": "805ab8113cafcfb98cefbc04b1f407a6efbd09e12e88145e612283deecf090cf",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "This time line shows important events during the California Gold Rush.\nBased on the time line, which event happens after James Marshall discovers gold and before gold becomes harder to find?\nA. Silver is discovered in Nevada.\nB. Many people move to California.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "683",
+      "image_sha256": "55f38326384904f95ab0ac9f295deabe2a3f799844f66b704868d9e326151ee8",
+      "source": "",
+      "category": "image_scene",
+      "question": "What kind of weather is depicted in the picture?\nA. sunny\nB. rainy\nC. windy\nD. snowy\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "2874",
+      "image_sha256": "fc08e5621e1def3f4195f105c3d5a04334f9af83dfdcaf7ded304f965e1b5c46",
+      "source": "",
+      "category": "function_reasoning",
+      "question": "What's the function of the demonstrated object?\nA. It is usually used to hold food\nB. It is usually used to hold drinks\nC. a sanitary facility used for excretion\nD. tool used for cleaning the toilet bowl\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1740",
+      "image_sha256": "6ca9bebe27035eae6290cd4b9405ed4e9d72756a838f6d10983df90bd4e2a951",
+      "source": "",
+      "category": "image_scene",
+      "question": "Which scene category matches this image the best?\nA. shopping_mall/indoor\nB. nursing_home\nC. crosswalk\nD. highway\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "2026",
+      "image_sha256": "3bacf7d5fed69bb4db2ee8231ce8522e2fa6c97bdaeee796e49845b52bfaf497",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "what landmark is this? and where is it?\nA. Blue Domed Church in Santorini, Greece\nB. The Statue of Liberty in New York, USA\nC. The Eiffel Tower in Paris, France\nD. St. Basil’s Cathedral in Moscow, Russia\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3638",
+      "image_sha256": "9dee7d7cf6944a9e6aebedf65500b26062e36cc35c75bc2978ecef3bb9cf922c",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. cooking chicken\nB. frying vegetables\nC. making tea\nD. tossing salad\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "756",
+      "image_sha256": "92c859e27d1af035d131a285b8933f0e7152383dceaa8f3dd14de0d928a701c9",
+      "source": "",
+      "category": "attribute_recognition",
+      "question": "what is the color of this object?\nA. red\nB. blue\nC. yellow\nD. green\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3180",
+      "image_sha256": "6edf2ad89dd5e11b28d3b6aadc5ff0999767954451e1ff68cea5d7cdc6e843f4",
+      "source": "",
+      "category": "image_style",
+      "question": "Which category does this image belong to?\nA. digital art\nB. painting\nC. medical CT image\nD. 8-bit\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "730",
+      "image_sha256": "2ab2792180d95ca7da479712138ead952b99a0abd0c51a3e606636607737c1d3",
+      "source": "",
+      "category": "social_relation",
+      "question": "What can be the relationship of these people in this image?\nA. Brothers and sisters\nB. Colleagues\nC. Lovers\nD. Classmates\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2366",
+      "image_sha256": "653d4a3a8dab2f2973f238c8ee28ee68d6ee74acdd7cd5a7dbeab8472cbc319b",
+      "source": "",
+      "category": "physical_property_reasoning",
+      "question": "The diagram below is a model of two solutions. Each purple ball represents one particle of solute.\nWhich solution has a higher concentration of purple particles?\nA. Solution B\nB. neither; their concentrations are the same\nC. Solution A\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1717",
+      "image_sha256": "ea46c4c701b7f8d93bfac215655c92827a34148185e96198da611c1509fa39f1",
+      "source": "",
+      "category": "image_quality",
+      "question": "Which image shows the highest sharpness?\nA. down right\nB. upper left\nC. upper right\nD. down left\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3938",
+      "image_sha256": "9ac7ad76af994134e3866ce9deab65e97579a01829f06559782549950884b49e",
+      "source": "",
+      "category": "attribute_recognition",
+      "question": "what is the shape of this object?\nA. triangle\nB. square\nC. rectangle\nD. circle\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "2933",
+      "image_sha256": "d27e0d65486ec1edc60abf2a4098c90958e6fccc28386d9c449820c211fd5949",
+      "source": "",
+      "category": "future_prediction",
+      "question": "What is the main event in this image?\nA. The man is stuck in the elevator\nB. The man is repairing the elevator\nC. The man successfully lands and fixes the elevator\nD. The man fails to land and breaks the elevator\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2790",
+      "image_sha256": "d486c3ac256d260629b7648228b6b50413ba2cacff79568b4810321eee4503ee",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "Who is the person in this image?\nA. Keanu Reeves\nB. Ming Yao\nC. Jay Chou\nD. Leonardo Dicaprio\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3237",
+      "image_sha256": "1f640c792a37d7c2d16fce7a2bc0beac83f97db476a8b9258c1dd1fec9f253cf",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "Which Python code can generate the content of the image?\nA. def printinfo( name, age = 33 ):\nprint \"Name: \", name\nprint \"Age \", age\nreturn\nprintinfo( age=52, name=\"miki\" )\nprintinfo( name=\"miki\" )\nB. def printinfo( name, age = 30 ):\nprint \"Name: \", name\nprint \"Age \", age\nreturn\nprintinfo( age=50, name=\"miki\" )\nprintinfo( name=\"miki\" )\nC. def printinfo( name, age = 35 ):\nprint \"Name: \", name\nprint \"Age \", age\nreturn\nprintinfo( age=50, name=\"miki\" )\nprintinfo( name=\"miki\" )\nD. def printinfo( name, age = 35 ):\nprint \"Name: \", name\nprint \"Age \", age\nreturn\nprintinfo( age=52, name=\"miki\" )\nprintinfo( name=\"miki\" )\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "232",
+      "image_sha256": "447a906d32fa8d6170565897daffa9c1c6df2e0908444ec494d428fd5cfedd7e",
+      "source": "",
+      "category": "physical_property_reasoning",
+      "question": "The object shown in this figure:\nA. Is a white solid that is commonly used as a pigment and sunscreen ingredient\nB. Has a high melting point of around 1,843°C\nC. Can be produced in both powder and nanoparticle forms\nD. All of these options are correct.\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2068",
+      "image_sha256": "40130e44c75a988d808f884c9fd553d6c31e140474dd00330b23001284aa7ed8",
+      "source": "",
+      "category": "object_localization",
+      "question": "which direction is the cat looking at?\nA. right\nB. up\nC. down\nD. left\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1830",
+      "image_sha256": "bfd62dc1a8a178cb33c8f95fd3a0e0f433b890f0c17f0283fd3e45b4a4bbded1",
+      "source": "",
+      "category": "physical_relation",
+      "question": "Based on the image, where is the laptop?\nA. The laptop is next to the bed\nB. The laptop is on the bed\nC. The laptop is on the small table\nD. The laptop is next to the small table\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1667",
+      "image_sha256": "484834692162760dd5901ff46e998d82941fbced6aaf3493aa65b23539305d77",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "What is the object in this picture?\nA. Train\nB. Car\nC. Trunk\nD. Tank\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "915",
+      "image_sha256": "e95d0da71fc25c9f034d867c444d7c637c9627e0a9f11ab9bc68392d4141908b",
+      "source": "",
+      "category": "image_style",
+      "question": "Which category does this image belong to?\nA. remote sense image\nB. photo\nC. painting\nD. map\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3120",
+      "image_sha256": "e65ffb1801f74c759efeaf7b11da08c15bc9a67dd7dd9760ae377db25e48202a",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "what landmark is this? and where is it?\nA. Tower of Pisa, Italy\nB. Mecca in Saudi Arabia\nC. Big Ben in London\nD. The Burj al Arab Hotel in Dubai\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "4352",
+      "image_sha256": "22fe9d1af8dc8f652bea099408211b113cdcf48c4ffc5ab678758668e8dd7b96",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Competitive relationships\nB. Parasitic relationships\nC. Symbiotic relationship\nD. Predatory relationships\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1161",
+      "image_sha256": "52d198ab0f9ee62c48688593a059ffdca58c299998f587a1c563201d3cbf2114",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Predatory relationships\nB. Competitive relationships\nC. Parasitic relationships\nD. Symbiotic relationship\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "809",
+      "image_sha256": "d297790a75eb9a7b050762c493a69917487cd97492910523b3c3f794bda31715",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "What's the profession of the people in this picture?\nA. mason\nB. postman\nC. singer\nD. tailor\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1917",
+      "image_sha256": "6f88c8df0cfcc2acae3b2b3aa986f1fe5b68cebb2f815b5deb4b3d368ca97eae",
+      "source": "",
+      "category": "attribute_recognition",
+      "question": "what is the shape of this object?\nA. Hexagon\nB. oval\nC. heart\nD. star\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "108",
+      "image_sha256": "422cac5c85e3976809cb20caac0aa419cafa747eaa8535c794b2dc8b0bdc551c",
+      "source": "",
+      "category": "attribute_comparison",
+      "question": "The diagram below is a model of two solutions. Each blue ball represents one particle of solute.\nWhich solution has a higher concentration of blue particles?\nA. Solution A\nB. Solution B\nC. neither; their concentrations are the same\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "891",
+      "image_sha256": "6f610a5e18f1ebadb427239a0d9e879f44ce36a850a38b9fe574710b7484c3e5",
+      "source": "",
+      "category": "object_localization",
+      "question": "where is the cat?\nA. top-right\nB. top-left\nC. bottom-left\nD. bottom-right\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "2532",
+      "image_sha256": "15c6d5e9d96b059dbfcee9c68411255eca7d6b4d96d06c76d382236cad1c9ccf",
+      "source": "",
+      "category": "image_topic",
+      "question": "Which one is the correct caption of this image?\nA. a stop sign on the corner of a street of apartments\nB. Old Double Decker bus driving through heavy traffic\nC. Cooked snack item in bread on plate with condiment.\nD. A gray chair and a black chair sit in a room near a lamp.\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "4236",
+      "image_sha256": "55dcd2b6bd07cc92ad6a2a4bb2d4982af17b67e806835e81e6ff77d0fe556da0",
+      "source": "",
+      "category": "ocr",
+      "question": "Which formula has the same calculation result with the formula in the figure?\nA. a^2 – 2*a*b - b^2\nB. a^2 – 2*a*b + b^2\nC. a^2 + 2*a*b + b^2\nD. a^2 – 2*a*b + b^2\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1363",
+      "image_sha256": "6cbc65048959ad25193188351ae838f240a8b4665bba4be2d8b4ce077dc3874f",
+      "source": "",
+      "category": "physical_relation",
+      "question": "Which is right?\nA. The orange is on the right\nB. The orange is next to the apple\nC. The apple is on the left\nD. All above are not right\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "751",
+      "image_sha256": "9a152bdf336b3102d7cd042ec0513265575177d3d1aaeff988e07a03ee5b7907",
+      "source": "",
+      "category": "attribute_recognition",
+      "question": "what is the color of this object?\nA. red\nB. blue\nC. yellow\nD. green\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1807",
+      "image_sha256": "4c79ec4ff5586922696a097bda1a1953bd7cec50a64c5ca03cf67a7063e1f592",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "Where is it located?\nA. Nanjing\nB. Xi'an\nC. Shanghai\nD. Beijing\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "800",
+      "image_sha256": "ee3101516d5ad51daf86ed01e0b9525617b8e3e3fdc9f8f4183b9b1b6dffeade",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "What's the profession of the people in this picture?\nA. baker\nB. butcher\nC. carpenter\nD. doctor\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2149",
+      "image_sha256": "d2b09566756a4893ae666778f5eb858b2a937914573f4fc437185458a9732ad3",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "Which Python code can generate the content of the image?\nA. print \"My name is %s and weight is %d kg!\" % ('Laura', 21)\nB. print \"My name is %s and weight is %d kg!\" % ('Zara', 21)\nC. print \"My name is %s and weight is %d kg!\" % ('Zara', 11)\nD. print \"My name is %s and weight is %d g!\" % ('Zara', 21)\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1278",
+      "image_sha256": "a275c084f75bed5a33f02ff70738c2df41e451d17efed75c4d3066c4b4d9c027",
+      "source": "",
+      "category": "physical_property_reasoning",
+      "question": "The diagram below is a model of two solutions. Each green ball represents one particle of solute.\nWhich solution has a higher concentration of green particles?\nA. Solution B\nB. neither; their concentrations are the same\nC. Solution A\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "415",
+      "image_sha256": "961d4d185547364884bec4f90de725181b9e6620b65104a2d6e1886c3162672c",
+      "source": "",
+      "category": "image_emotion",
+      "question": "Which emotion is being depicted in this image?\nA. happiness\nB. sadness\nC. anger\nD. loneliness\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "2741",
+      "image_sha256": "5e9fc56fd3e6e6e3be2c984acfad1b4e656f594801293ed9714fa6e7c56b8f8e",
+      "source": "",
+      "category": "object_localization",
+      "question": "How many giraffes are in this photo?\nA. four\nB. zero\nC. one\nD. two\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "992",
+      "image_sha256": "264bba3e5706f3390f57e5264578310c8ccc96c8cf77a2ec0a7120d55c2ffe68",
+      "source": "",
+      "category": "function_reasoning",
+      "question": "What's the function of the demonstrated object?\nA. Cut the grass\nB. Measure the temperature\nC. burnish\nD. Brushing\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "4215",
+      "image_sha256": "17a34e94530437d322a67f7c98dbfb2acbdcf15e6938ae5789beedabe5498414",
+      "source": "",
+      "category": "ocr",
+      "question": "Which operation of fractions is represented by this formula?\nA. Subtract\nB. Multiply\nC. Devide\nD. Add\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "259",
+      "image_sha256": "353e33e5bc034c88e4e121821bea71063afb0c1eac14bcf12219d1baebb9e7f9",
+      "source": "",
+      "category": "image_scene",
+      "question": "Which one is the correct caption of this image?\nA. a woman a sign and a tan teddy bear\nB. An old building with a steeple and two clocks is surrounded by gray clouds.\nC. a girl in shorts and shoes kicking a soccer ball in a stadium\nD. A yellow and blue fire hydrant sitting on a sidewalk.\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1620",
+      "image_sha256": "f5750e080f8a9237c40cf315e1ac5a2aee219991529a3e698c47d2d7d0da5c52",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. shoveling snow\nB. pushing car\nC. snowboarding\nD. biking through snow\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1609",
+      "image_sha256": "e404c1a2355834330475ff30ff95280cc632281059e8c42c2dbfec82c930eb4a",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. barbequing\nB. making sushi\nC. cooking sausages\nD. making tea\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "148",
+      "image_sha256": "dc7cbcbfff92b18a45eb27cdbd173bd52ec95dc99d3542b9e8f33395200d4381",
+      "source": "",
+      "category": "nature_relation",
+      "question": "What the nature relations of these animals\nA. predation\nB. mutualism\nC. parasitism\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1981",
+      "image_sha256": "728c89e9e1e10bbb8eae67ed88063ced877fb5d57dfbea3d5d7cb82bd2b5d2c7",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "What's the profession of the people in this picture?\nA. police\nB. mason\nC. plumber\nD. pilot\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1698",
+      "image_sha256": "c8aa37e5b607b657ef5a7aed93c4422a20170253f7ade9b1b0a90703348aa0c6",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "Who is the person in this image?\nA. Jay Chou\nB. Steve Jobs\nC. Bear Grylls\nD. Kanye West\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "3504",
+      "image_sha256": "63ec671a7c2f0708dec7f44a19bb11e60eec33a7f732a2c31ea475b250381530",
+      "source": "",
+      "category": "image_topic",
+      "question": "Based on the image, what activity is likely being undertaken based on the items on the table?\nA. The person is setting up a study area.\nB. The person is preparing to cook or create a dish following a recipe.\nC. The person is arranging items for a photoshoot.\nD. The person is organizing a bookshelf.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1357",
+      "image_sha256": "9bd73fe6c5e20733df66459ee07b949be9cf8856e943e5f7335e660bfabaaf0c",
+      "source": "",
+      "category": "attribute_comparison",
+      "question": "In this picture, are the two parrots the same color?\nA. Can't judge\nB. same\nC. Not the same\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "319",
+      "image_sha256": "c8aa10c877b5661bc18547101f28d880269f15910b217d32d28f943ec4efb0f5",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "Based on the image, what emotions might the image of the older gentleman sitting on a bench evoke in viewers?\nA. The image might evoke feelings of nostalgia, relaxation, or contemplation for some viewers.\nB. The image might evoke feelings of excitement and adventure.\nC. The image might evoke feelings of fear and uncertainty.\nD. The image might evoke feelings of anger and frustration.\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "4003",
+      "image_sha256": "ba68e50fc9dbaec2f6bd4b38a1ec9f88a224f0a6616c1651c3eebb75ba4c6211",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "What's the profession of the people in this picture?\nA. fireman\nB. hairdresser\nC. judge\nD. farmer\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1596",
+      "image_sha256": "62cbf7e385492749770327b543d049f047ca750f95bef169a70ad8c2962e63ca",
+      "source": "",
+      "category": "image_style",
+      "question": "What style is this image?\nA. late renaissance\nB. HDR\nC. graphite\nD. pencil\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "4278",
+      "image_sha256": "a64a70a6b9ce9f8f8fa143dc69a551375a9a595576bdab5ed289e2c09d098093",
+      "source": "",
+      "category": "image_scene",
+      "question": "Which of the following captions best describes this image?\nA. A group of people riding bicycles on a trail.\nB. A woman taking a walk in a park.\nC. A person riding a motorcycle on a highway.\nD. A person driving a car on a road.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1967",
+      "image_sha256": "1707375ca87f0deefef0c76538cccf4b0228a318bdba8b88706b8f35e19cc3b8",
+      "source": "",
+      "category": "image_emotion",
+      "question": "Which mood does this image convey?\nA. Angry\nB. Sad\nC. Anxious\nD. Happy\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "573",
+      "image_sha256": "27e6968e508bae3937c8ec3c3491e1c4084a18c06efccee24eb9f17bc214a280",
+      "source": "",
+      "category": "physical_property_reasoning",
+      "question": "The picture shows a scene of a chemical experiment. Please select the raw materials that may be used in this experiment.\nA. Water and sodium.\nB. Concentrated sulfuric acid and sucrose.\nC. Diluted hydrochloric acid.\nD. Concentrated sulfuric acid and water.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "2145",
+      "image_sha256": "454ccf09d4f77da7920e2e5f2c1cb028bf100f4bb7db29e1754b90c6186d5fd1",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "Which Python code can generate the content of the image?\nA. import re\ndef double(matched):\nvalue = int(matched.group('value'))\nreturn str(value * 2)\ns = 'B23G4HFD567'\nprint(re.sub('(?P<value>\\d+)', double, s))\nB. import re\ndef double(matched):\nvalue = int(matched.group('value'))\nreturn str(value * 2)\ns = 'A23G4HFD567'\nprint(re.sub('(?P<value>\\d+)', double, s))\nC. import re\ndef double(matched):\nvalue = int(matched.group('value'))\nreturn str(value * 3)\ns = 'A23G4HFD567'\nprint(re.sub('(?P<value>\\d+)', double, s))\nD. import re\ndef double(matched):\nvalue = int(matched.group('value'))\nreturn str(value * 2)\ns = 'A23G4HFD568'\nprint(re.sub('(?P<value>\\d+)', double, s))\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3137",
+      "image_sha256": "066ba1cb911b64587b898429e0e5dfa5af4105cc7b1eb385183dfa2af86377de",
+      "source": "",
+      "category": "object_localization",
+      "question": "How many bananas are there in the image?\nA. 4\nB. 5\nC. 3\nD. 6\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "4050",
+      "image_sha256": "a6dd7d163173a0671e2a56151cb0ad29c38b12e1bce40f4e3b45d637c7c663e3",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "what landmark is this? and where is it?\nA. The Eiffel Tower in Paris, France\nB. St. Basil’s Cathedral in Moscow, Russia\nC. Blue Domed Church in Santorini, Greece\nD. The Statue of Liberty in New York, USA\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "4051",
+      "image_sha256": "3bacf7d5fed69bb4db2ee8231ce8522e2fa6c97bdaeee796e49845b52bfaf497",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "what landmark is this? and where is it?\nA. The Eiffel Tower in Paris, France\nB. St. Basil’s Cathedral in Moscow, Russia\nC. Blue Domed Church in Santorini, Greece\nD. The Statue of Liberty in New York, USA\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3799",
+      "image_sha256": "647733f57b2dc68e2ca0454d1408416aa0ad753ca2e7a2a4e9dade21cba898bd",
+      "source": "",
+      "category": "attribute_comparison",
+      "question": "Which of the following statements match the image?\nA. A triangle is to the left of an ellipse.\nB. A green cross is to the right of a red shape.\nC. A green triangle is to the left of a yellow ellipse.\nD. A triangle is to the right of an ellipse.\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "2906",
+      "image_sha256": "50277fc863c20a581151a77b164c4418e924f2fc0b6ca997b4d5bf063f7e9486",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "What is the name of this university\nA. University of Hong Kong\nB. The Chinese University of Hong Kong\nC. National University of Singapore\nD. Nanyang Technological University\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1668",
+      "image_sha256": "97531d558ae01dac162b359e763945126210ff269374d4db71c76a08cb4516e5",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "What is the object in this picture?\nA. electric blanket\nB. quilt\nC. Bed sheet\nD. pillow\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "131",
+      "image_sha256": "64e976cf34982c66769e871da4ee620c80d1b2d2ff91fe918e9ca2385eb1e3dd",
+      "source": "",
+      "category": "physical_property_reasoning",
+      "question": "A tropical coral reef is a type of ecosystem in the ocean. Tropical coral reefs are found in warm, shallow water near the equator. They have many large formations called corals. Corals may look like rocks or plants, but they are actually structures made up of living animals and can grow over time.\nCorals provide shelter for fish, crabs, eels, and many other organisms. These coral reef organisms are prey for larger animals, such as sea turtles, sharks, and dolphins. Most of these organisms need tropical coral reefs in order to survive and reproduce.\n\nFigure 1: a tropical coral reef.\n\nFigure 2: several types of corals.\nWhich of the following is a characteristic of tropical coral reefs?\nA. They have many large rocks called corals.\nB. They are usually found in the deep ocean.\nC. They have warm, salty water.\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1771",
+      "image_sha256": "f12fa54dbd457718ad82f677b91c72edeb12e86f7b3a36df2c14b53285a76681",
+      "source": "",
+      "category": "attribute_comparison",
+      "question": "Which of the following statements match the image?\nA. A blue ellipse is below a red ellipse.\nB. A red rectangle is below a blue ellipse.\nC. A cross is above an ellipse.\nD. A red shape is above an ellipse.\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3633",
+      "image_sha256": "7f87715afc91f8f067fa93faf4d6d5322332b85112056ca39a21b9a79e6aec73",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. skateboarding\nB. parkour\nC. riding scooter\nD. pushing cart\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1446",
+      "image_sha256": "d5b1651bc058de599b2060fbe816c5561fd4db4a39291ecd17679b73c39b3f82",
+      "source": "",
+      "category": "image_scene",
+      "question": "Which one is the correct caption of this image?\nA. A blender, lime, salt, and tequila on a counter.\nB. A close up of a bicycle  parked on a train platform.\nC. Cows are walking through tall grass near many trees.\nD. Beautiful silhouette of a woman holding a surfboard at a beach.\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2202",
+      "image_sha256": "d5cd88b7913f068aede9781bf468f3583399136c6d49cd0b3080b8efb4d8467c",
+      "source": "",
+      "category": "ocr",
+      "question": "Which special day is associated with this poster?\nA. Mother's Day\nB. Earth Day.\nC. Children's Day.\nD. Father's Day.\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "4058",
+      "image_sha256": "e65ffb1801f74c759efeaf7b11da08c15bc9a67dd7dd9760ae377db25e48202a",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "what landmark is this? and where is it?\nA. The Burj al Arab Hotel in Dubai\nB. Tower of Pisa, Italy\nC. Mecca in Saudi Arabia\nD. Big Ben in London\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "3635",
+      "image_sha256": "05228f8e05516fabc6df55746fa2ddf07d3fff89d1278b412f0444d4dbf7f1fe",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. pushing cart\nB. celebrating\nC. marching\nD. garbage collecting\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "3904",
+      "image_sha256": "7dc9952284e9fa226ce8d394a5436167e157b929daf1dabd1181178a57ccea72",
+      "source": "",
+      "category": "social_relation",
+      "question": "What can be the relationship between the two persons in this image?\nA. Mother and son\nB. Brother and sister\nC. Husband and wife\nD. Father and daughter\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2391",
+      "image_sha256": "4bbc655b3df82e9cde8f08c69779cd20b581a3d3dec7313ff00e02baef943488",
+      "source": "",
+      "category": "nature_relation",
+      "question": "Animals often behave in certain ways that can increase their reproductive success. Read the passage about a specific animal behavior. Then, follow the instructions below.\n\nBaboons are found in many parts of Africa, where they live in groups. Female baboons in a group can form social bonds, or close relationships, with other females. Most female baboons form social bonds, but some have stronger bonds than others. Females that have stronger social bonds spend more time grooming, or cleaning, each other.\nWhen a female has strong social bonds with other females, more of her offspring reach adulthood than the offspring of females with weak social bonds. This may be because having strong social bonds helps a female handle stress. When female baboons are stressed, the females that have strong social bonds spend more time together. This makes the females less stressed, which can also help their offspring.\nFigure: baboons grooming one another.\nWhy might forming strong social bonds with other females increase the reproductive success of a female baboon? Complete the claim below that answers this question and is best supported by the passage.\nForming strong social bonds with other females increases the chances that ().\nA. the female will spend more time grooming other baboons\nB. the female's offspring will be around other females\nC. the female's offspring will live longer\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "3818",
+      "image_sha256": "df816e96a01eaaf44bd5f9a2ae73ac335d889c48cd6f631e0291248d15f9032b",
+      "source": "",
+      "category": "function_reasoning",
+      "question": "What's the function of the demonstrated object?\nA. used as decorations\nB. touchscreens instead of a physical keyboard\nC. control the cursor on a computer screen and input text\nD. supply water\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2325",
+      "image_sha256": "d1f0c1250ef3f5fa7c79b4be82e2ac55b5b79feaaa4a9b0d6dd9060712468875",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Symbiotic relationship\nB. Predatory relationships\nC. Competitive relationships\nD. Parasitic relationships\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3000",
+      "image_sha256": "9ac7ad76af994134e3866ce9deab65e97579a01829f06559782549950884b49e",
+      "source": "",
+      "category": "attribute_recognition",
+      "question": "what is the shape of this object?\nA. square\nB. rectangle\nC. circle\nD. triangle\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2407",
+      "image_sha256": "ea07896065eafdf91b052cb5ccd8c9424653d6fd6e3f421c3567aad1c7c4f3d4",
+      "source": "",
+      "category": "nature_relation",
+      "question": "What the nature relations of these animals\nA. mutualism\nB. parasitism\nC. predation\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2657",
+      "image_sha256": "9fd22defc6ad45cbe3910920d67249b462945b3f175975554c608898d382573a",
+      "source": "",
+      "category": "image_style",
+      "question": "Which can be the associated text with this image posted on twitter\nA. St. Louis Sushi (ham wrapped around cream cheese and a pickle)\nB. Perfect Sushi Cake with Fresh Salmon and Avocado A sushi cake is a unique twist on traditional sushi that is perfect for special occasions or a fun meal with friends and family. #SushiCake #salmonavocado #avocado #avocadotoast #cake #recipe #dinner #food #FoodieBeauty\nC. I painted a picture of sushi. It's a colorful and tasty scene.\nD. look at this cute toy sushi set 🥹\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1855",
+      "image_sha256": "41941bdab4c6d90248a48d53957fb306641df6031693b52c126b32479d211ab1",
+      "source": "",
+      "category": "image_scene",
+      "question": "What type of environment is depicted in the picture?\nA. forest\nB. home\nC. shopping mall\nD. street\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "1952",
+      "image_sha256": "4d9e76ead0444e48617539b305794843970aa063bf5d2f35510ab62cd4362120",
+      "source": "",
+      "category": "image_emotion",
+      "question": "Which mood does this image convey?\nA. Angry\nB. Sad\nC. Anxious\nD. Happy\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "73",
+      "image_sha256": "a71013ce114847436dd9ead5f04b5b0c5890c5b60ea1cf1f60bcfa88704a6bb8",
+      "source": "",
+      "category": "image_quality",
+      "question": "Which image is more brightful?\nA. The first image\nB. The second image\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1079",
+      "image_sha256": "4d6b5bf9637b020d6621741108cded269e88a2b1e257010b7bd7c5282ed44737",
+      "source": "",
+      "category": "spatial_relationship",
+      "question": "What direction is France in the Mediterranean Sea?\nA. east\nB. south\nC. west\nD. north\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "684",
+      "image_sha256": "ac5bd5576000d80ecb76dc0c11d14bc2f4a5ec22c6754bc376d1dc93f0acec80",
+      "source": "",
+      "category": "image_scene",
+      "question": "What kind of weather is depicted in the picture?\nA. sunny\nB. rainy\nC. windy\nD. snowy\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3627",
+      "image_sha256": "142f387860f4cce18994be2580e59cef496b35e09e907184a9135754eb5f90cb",
+      "source": "",
+      "category": "image_style",
+      "question": "Which style is represented in this image?\nA. HDR\nB. comic\nC. pencil\nD. photography\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "4014",
+      "image_sha256": "d0aea93c4ffa4074e577644c5516b58352314832908185d121def9cadcf8a193",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "What's the profession of the people in this picture?\nA. teacher\nB. athlete\nC. tailor\nD. driver\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "635",
+      "image_sha256": "2fce1dc20f931045f3a33572d6ddca8efacff98c5ebf82acdacc2dff613c16dc",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "Where is it?\nA. Pari\nB. London\nC. Shanghai\nD. Milan\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "4361",
+      "image_sha256": "828f76b103878c5e865d4d5163215b3c83cfa369778133af404dd0a33e556446",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Competitive relationships\nB. Parasitic relationships\nC. Symbiotic relationship\nD. Predatory relationships\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "2462",
+      "image_sha256": "0c5ccdfa1e5e5f608a1c7252b7bf378380aa95030e2937a5da62b38c96888501",
+      "source": "",
+      "category": "future_prediction",
+      "question": "What will happen next?\nA. both the man and the sculpture are gonna fall\nB. the sculpture is gonna fall\nC. the man is gonna drag the sculpture back\nD. both A,B, and C\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "2387",
+      "image_sha256": "3a79f378a8a29a9153241791b69fd36a864325ee45441fc438454862c571ca96",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "Think about the name of the United States of America. As the name shows, the country has both a united national government and a collection of state governments. In the following questions, you will learn about the relationship between the national government and state governments. You will also learn about how state and local governments work.\nMany countries have both a national government and state governments. However, these countries divide power differently between the national and state governments. The table below describes three different systems for dividing power. Look at the table. Then answer the question below.\nThe United States has a federal system. Based on these definitions, which of these statements would most likely be made by a person who lives under a federal system?\nA. I only pay attention to state politics since the national government has almost no power.\nB. My national government officials decide most issues that come up.\nC. Both my state and national government officials have power over important issues.\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1860",
+      "image_sha256": "ac5bd5576000d80ecb76dc0c11d14bc2f4a5ec22c6754bc376d1dc93f0acec80",
+      "source": "",
+      "category": "image_scene",
+      "question": "What kind of weather is depicted in the picture?\nA. snowy\nB. sunny\nC. rainy\nD. windy\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2941",
+      "image_sha256": "b941a54d5a8bb8a6da9579a5839d1d07f2b62e20e3340a580975e17acf9396e7",
+      "source": "",
+      "category": "image_scene",
+      "question": "What type of environment is depicted in the picture?\nA. street\nB. forest\nC. home\nD. shopping mall\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "441",
+      "image_sha256": "31a91473a153d0e0a490797f98b376f068b723a65a55cd457a455df922e098c5",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. somersaulting\nB. swimming butterfly stroke\nC. springboard diving\nD. swimming breast stroke\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "459",
+      "image_sha256": "40fe1844e15c6f21f7a2e7a84133e57b090340010fa5f4f8246d2293d4f3571e",
+      "source": "",
+      "category": "object_localization",
+      "question": "Approximately what proportion of the picture is occupied by the elephant in the image?\nA. 0.8\nB. 1\nC. 0.5\nD. 0.3\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3130",
+      "image_sha256": "82d259d8dacb60866e2101d572cd5b4e1879f34e642969e9b645b20dc168ff07",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "what is this?\nA. bread stick\nB. cheese stick\nC. spring roll\nD. mozerella cheese stick\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "3898",
+      "image_sha256": "4fb21dde6138e0e57e5e46a09968fa94dad752c42d86f87a55531fe8ffabf349",
+      "source": "",
+      "category": "image_scene",
+      "question": "Can you identify the season in which the picture was taken?\nA. summer\nB. fall\nC. winter\nD. spring\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "1333",
+      "image_sha256": "1679448647082ca11bb39f6c25dd24836acc4b7cb1b28d70173c72aead641a81",
+      "source": "",
+      "category": "attribute_comparison",
+      "question": "Are the two candy jars in the picture the same shape?\nA. Can't judge\nB. same\nC. Not the same\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "194",
+      "image_sha256": "9e35f066be8899a305f94e5a0ba84526d9d51004d1625869752b252cd0fe1867",
+      "source": "",
+      "category": "future_prediction",
+      "question": "What will happen next?\nA. the car is gonna drive through\nB. the car is gonna crash into the fence\nC. the car is gonna drive backwards\nD. both A,B, and C\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3594",
+      "image_sha256": "ff67199d5521f84b91f4362832b8b4a2a4f7c5af285ec0c6e8a1273da2d62793",
+      "source": "",
+      "category": "celebrity_recognition",
+      "question": "Which can be the associated text with this image posted on twitter\nA. 夏天 所有季节中最闪耀的季节 阳光明媚，万物清明 泰山向人们展现的初夏之景 处处充满着诗情画意\nB. Giant logs and stripped trees on Rialto Beach in the Olympic National Park.  #beach #wawx #blackandwhite \n@yourtake\nC. Madison Falls in Olympic National Park, WA [OC] [3024x4032] #nature\nD. Located in Bome County, Nyingchi City, Tibet of China, the Yigong Iron Mountain is always surrounded by clouds and mist during summer.\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "894",
+      "image_sha256": "e429f37f2b90346ec0749c4aad5bb009d4838b6decabdf2c355866325cadfeee",
+      "source": "",
+      "category": "object_localization",
+      "question": "which direction is the dog looking at?\nA. up\nB. down\nC. left\nD. right\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "1567",
+      "image_sha256": "e3506045503496ac97a0d540203c9e5d7cf81279ef2dded1c14fcd34a520fffb",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "Which can be the associated text with this image posted on twitter\nA. WHAT. AN. ENDING. 😱😱😱\n\nNo. 3 \n@FSU_Softball\n scores the game winning run in the bottom of the seventh inning on a bloop single to defeat No. 9 Duke, 2-1, and win the \n@ACCsoftball\n AQ!\n\n#NCAASoftball x 🎥 ESPN2\nB. CROWN EM’ 👑\n\n3-seed \n@Utah_Softball\n defeats 1-seed UCLA to win the first-ever #Pac12SB Tourney Title!\nC. Admitted Transfer Students - New Student Academic Programs (NSAP) is here to help you prepare for the academic transition into UCLA. We look forward to meeting you, setting you up for a successful academic journey, and welcoming you to UCLA! Visit https://newstudents.ucla.edu\nD. Congrats Erich Osteen!  He decided to play football at UCLA.  About to sign UCLA's offer letter.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3387",
+      "image_sha256": "a71c536ca533949043103c2d08ae3eeed9f33666b41878284f17dddd9e7ddd10",
+      "source": "",
+      "category": "action_recognition",
+      "question": "What kind of human behavior does this picture describe?\nA. A woman is practicing tai chi in a park, moving fluidly and gracefully through the ancient Chinese martial art form.\nB. A group of coworkers are doing team-building exercises, playing games and solving puzzles while strengthening their collaboration skills.\nC. The two men tore together with force, with their faces hideous.\nD. A group of friends are dancing to music in a living room, swaying their hips and waving their arms in time with the beat.\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "3090",
+      "image_sha256": "5a4dd62d2d0c7b7162009ef650cd8c2460e21a1e87bc2a60e07ebd526610f494",
+      "source": "",
+      "category": "identity_reasoning",
+      "question": "What's the profession of the people on the right?\nA. dentist\nB. architect\nC. fashion designer\nD. accountant\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "212",
+      "image_sha256": "57a28be7b809bfba29f733f648273a045e6bd3d2eff92b29e8c8c1755bdaac8e",
+      "source": "",
+      "category": "future_prediction",
+      "question": "What will happen next?\nA. the man is gonna put down the weight\nB. the man is gonna lift up the weight\nC. the man is gonna fall\nD. both A,B, and C\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "4375",
+      "image_sha256": "614b7d3eccdd5e1fbc0d35d7fe55cca96f944370447385d85ecfe98ebd9cd790",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Competitive relationships\nB. Parasitic relationships\nC. Symbiotic relationship\nD. Predatory relationships\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "2323",
+      "image_sha256": "97532f480972cfc7237bee45787775c4e49cdce6d2f054421a0d2e738515b34f",
+      "source": "",
+      "category": "nature_relation",
+      "question": "In nature, what's the relationship between these two creatures?\nA. Symbiotic relationship\nB. Predatory relationships\nC. Competitive relationships\nD. Parasitic relationships\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "4315",
+      "image_sha256": "032e4cb4010b79ef356b6acbd426b627782a2c7a8b5028cdd734ba139a614ede",
+      "source": "",
+      "category": "action_recognition",
+      "question": "What kind of human behavior does this picture describe?\nA. A man is practicing meditation in a park, sitting cross-legged and focusing on his breathing and inner thoughts.\nB. A musician is playing a piano in a concert hall, fingers gliding across the keys as he performs a classical piece.\nC. A family is having a barbecue in their backyard, grilling burgers and hot dogs and enjoying a warm summer day together.\nD. This is a family of four taking a photo, with their names on their foreheads and happy smiles on their faces\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "3888",
+      "image_sha256": "7a631ad0510ee00fe9efa7e8ef930fccc8219306e2004d86854a01558fc95f17",
+      "source": "",
+      "category": "image_scene",
+      "question": "What kind of weather is depicted in the picture?\nA. rainy\nB. windy\nC. snowy\nD. sunny\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "3615",
+      "image_sha256": "64d778c2904998d4b89de916c8a153f176c6cb37b0694e5f61527423170577ab",
+      "source": "",
+      "category": "image_emotion",
+      "question": "What feeling is shown in this image?\nA. distressed\nB. angry\nC. love\nD. engaged\nAnswer with the option letter only.",
+      "answers": [
+        "D"
+      ]
+    },
+    {
+      "id": "445",
+      "image_sha256": "3b6bb6f7bb4c00be8c2a02e899e1a5894f808b57ec23ced6c2863e87ba3749b9",
+      "source": "",
+      "category": "action_recognition",
+      "question": "Which action is performed in this image?\nA. catching or throwing baseball\nB. high kick\nC. gymnastics tumbling\nD. krumping\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2768",
+      "image_sha256": "48ca37caca53ca16b49769f84bd108b3d1742f7c784326791753409102257f24",
+      "source": "",
+      "category": "ocr",
+      "question": "Extract text from the image\nA. Mara Treats\nB. Laura Dee\nC. Sara Lee\nD. Tara Sweets\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "2106",
+      "image_sha256": "22471c2533fcb95ed7fb2461baf9fde08d0e6f3887afd610083f6c7e3ad40101",
+      "source": "",
+      "category": "image_style",
+      "question": "Which category does this image belong to?\nA. abstract painting\nB. MRI image\nC. icon\nD. microscopic image\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "4324",
+      "image_sha256": "523ed37141f182694d6b9239c0e83bf76cbca372666919bbdf5abaf5a0549b23",
+      "source": "",
+      "category": "action_recognition",
+      "question": "What kind of human behavior does this picture describe?\nA. A woman is jogging on a trail through a park, moving at a steady pace and breathing heavily as she exercises.\nB. Two people were chasing a bus, and the grandfather on the bus reached out to pull them on the bus\nC. A baker is kneading dough in a bakery, rolling and shaping it into loaves of bread while filling the room with delicious aromas.\nD. A chef is creating a gourmet meal in a restaurant kitchen, chopping, sautéing, and plating while striving for perfection.\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "1293",
+      "image_sha256": "4b0669e4ed97ffabf970e548f82a6c422d35b50161e8585775f8ce68e0958075",
+      "source": "",
+      "category": "image_topic",
+      "question": "Which rhetorical appeal is primarily used in this ad?\nA. logos (reason)\nB. ethos (character)\nC. pathos (emotion)\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    },
+    {
+      "id": "995",
+      "image_sha256": "98bb882a502be5757f0e2d7ea902633154fcdc3702f277b5dddcbe0198cf77c1",
+      "source": "",
+      "category": "function_reasoning",
+      "question": "What's the function of the demonstrated object?\nA. clean\nB. measurement\nC. Bulldozing\nD. Cutting platform\nAnswer with the option letter only.",
+      "answers": [
+        "C"
+      ]
+    },
+    {
+      "id": "4301",
+      "image_sha256": "7359f91a622fadb3b1f74f34f4ee038c44791de2ac749d0def5bbf53f78dfa4f",
+      "source": "",
+      "category": "spatial_relationship",
+      "question": "What direction is Chile in Uruguay?\nA. south\nB. west\nC. north\nD. east\nAnswer with the option letter only.",
+      "answers": [
+        "B"
+      ]
+    },
+    {
+      "id": "949",
+      "image_sha256": "dbd3506da6685c933f3dadffee8d4c8e58aa5580951d5f072e75d74bf15baf26",
+      "source": "",
+      "category": "structuralized_imagetext_understanding",
+      "question": "what python code is gonna generate the result as shown in the image?\nA. fruits = [\"apple\", \"banana\", \"cherry\"]\nfor x in fruits:\nif x == \"banana\":\ncontinue\nprint(x)\nB. class Person:\ndef __init__(self, name, age):\nself.name = name\nself.age = age\n\ndef __str__(self):\nreturn f\"{self.name}({self.age})\" \n\np1 = Person(\"John\", 36)\n\nprint(p1)\nC. class Person:\ndef __init__(self, name, age):\nself.name = name\nself.age = age\n\ndef myfunc(self):\nprint(\"Hello my name is \" + self.name)\n\np1 = Person(\"John\", 36)\np1.myfunc()\nD. class Person:\ndef __init__(self, name, age):\nself.name = name\nself.age = age\n\ndef myfunc(self):\nprint(\"Hello my name is \" + self.name)\n\np1 = Person(\"John\", 36)\n\ndel p1.age\n\nprint(p1.age)\nAnswer with the option letter only.",
+      "answers": [
+        "A"
+      ]
+    }
+  ]
+}

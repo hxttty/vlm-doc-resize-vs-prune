@@ -1,0 +1,192 @@
+{
+  "913": {
+    "geoprune_pre_merger_50": {
+      "prediction": "$$(3x+y)(3x-y)=0$$",
+      "original_tokens": 80,
+      "kept_tokens": 40,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 112.24832153320312,
+      "prefill_wall_ms": 112.30736599998181,
+      "vit_ms": 42.42841720581055,
+      "llm_prefill_ms": 67.72223663330078,
+      "generation_wall_ms": 857.5633289999587,
+      "generated_tokens": 12,
+      "peak_vram_mib": 8491.63525390625,
+      "preprocess_ms": 4.786412999919776,
+      "orig_tokens": 80,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.863580741000078
+  },
+  "890": {
+    "geoprune_pre_merger_50": {
+      "prediction": "9.3 g",
+      "original_tokens": 108,
+      "kept_tokens": 54,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 100.1800308227539,
+      "prefill_wall_ms": 100.24072100009107,
+      "vit_ms": 30.028799057006836,
+      "llm_prefill_ms": 68.0663070678711,
+      "generation_wall_ms": 349.2955909999864,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8498.19189453125,
+      "preprocess_ms": 5.32258600003388,
+      "orig_tokens": 108,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 0.3561960539999518
+  },
+  "759": {
+    "geoprune_pre_merger_50": {
+      "prediction": "1.00",
+      "original_tokens": 490,
+      "kept_tokens": 245,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 137.69052124023438,
+      "prefill_wall_ms": 137.7600230000553,
+      "vit_ms": 65.44895935058594,
+      "llm_prefill_ms": 70.01497650146484,
+      "generation_wall_ms": 388.6975340000163,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8571.853515625,
+      "preprocess_ms": 13.721723000003294,
+      "orig_tokens": 490,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.40562556899999436
+  },
+  "828": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Viceroy King Box and Viceroy Lights King Box",
+      "original_tokens": 744,
+      "kept_tokens": 372,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 177.12403869628906,
+      "prefill_wall_ms": 177.1998540000368,
+      "vit_ms": 93.63241577148438,
+      "llm_prefill_ms": 81.17453002929688,
+      "generation_wall_ms": 923.8970190000373,
+      "generated_tokens": 12,
+      "peak_vram_mib": 8622.77783203125,
+      "preprocess_ms": 19.529649999981302,
+      "orig_tokens": 744,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.9476328869999406
+  },
+  "517": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Ardasley, New York",
+      "original_tokens": 3024,
+      "kept_tokens": 1512,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 846.7028198242188,
+      "prefill_wall_ms": 846.7886780000526,
+      "vit_ms": 587.8886108398438,
+      "llm_prefill_ms": 255.5545654296875,
+      "generation_wall_ms": 1221.8974800000524,
+      "generated_tokens": 6,
+      "peak_vram_mib": 9079.900390625,
+      "preprocess_ms": 66.92277900003774,
+      "orig_tokens": 3024,
+      "score": 0.0
+    },
+    "_evaluation_seconds": 1.3019010330000356
+  },
+  "459": {
+    "geoprune_pre_merger_50": {
+      "prediction": "2016",
+      "original_tokens": 192,
+      "kept_tokens": 96,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 101.62879943847656,
+      "prefill_wall_ms": 101.69232500004455,
+      "vit_ms": 31.8525447845459,
+      "llm_prefill_ms": 67.67718505859375,
+      "generation_wall_ms": 357.2337980000384,
+      "generated_tokens": 4,
+      "peak_vram_mib": 8512.10498046875,
+      "preprocess_ms": 6.952995000006013,
+      "orig_tokens": 192,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.36704936199998883
+  },
+  "389": {
+    "geoprune_pre_merger_50": {
+      "prediction": "nikos kazantzakis",
+      "original_tokens": 1024,
+      "kept_tokens": 512,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 252.71078491210938,
+      "prefill_wall_ms": 252.79103000002578,
+      "vit_ms": 140.86245727539062,
+      "llm_prefill_ms": 109.43385314941406,
+      "generation_wall_ms": 574.0451350000058,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8678.9150390625,
+      "preprocess_ms": 17.068196999957763,
+      "orig_tokens": 1024,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.5980453109999644
+  },
+  "163": {
+    "geoprune_pre_merger_50": {
+      "prediction": "seem",
+      "original_tokens": 68,
+      "kept_tokens": 34,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 102.96412658691406,
+      "prefill_wall_ms": 103.02625499991791,
+      "vit_ms": 30.607263565063477,
+      "llm_prefill_ms": 70.19213104248047,
+      "generation_wall_ms": 230.25965299996187,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8488.2060546875,
+      "preprocess_ms": 4.011318000038955,
+      "orig_tokens": 68,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.23525931200003924
+  },
+  "432": {
+    "geoprune_pre_merger_50": {
+      "prediction": "Bottom Right",
+      "original_tokens": 154,
+      "kept_tokens": 77,
+      "kept_ratio": 0.5,
+      "model_ttft_ms": 102.6304931640625,
+      "prefill_wall_ms": 102.69431099993653,
+      "vit_ms": 31.58835220336914,
+      "llm_prefill_ms": 68.90393829345703,
+      "generation_wall_ms": 229.38059899991003,
+      "generated_tokens": 2,
+      "peak_vram_mib": 8504.48681640625,
+      "preprocess_ms": 6.272670999919683,
+      "orig_tokens": 154,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.2374532100000124
+  },
+  "604": {
+    "geoprune_pre_merger_50": {
+      "prediction": "99750",
+      "original_tokens": 425,
+      "kept_tokens": 213,
+      "kept_ratio": 0.5011764705882353,
+      "model_ttft_ms": 129.02630615234375,
+      "prefill_wall_ms": 129.09669900000154,
+      "vit_ms": 54.933502197265625,
+      "llm_prefill_ms": 71.80595397949219,
+      "generation_wall_ms": 450.5605680000144,
+      "generated_tokens": 5,
+      "peak_vram_mib": 8558.82177734375,
+      "preprocess_ms": 11.527677999993102,
+      "orig_tokens": 425,
+      "score": 1.0
+    },
+    "_evaluation_seconds": 0.4650995540000622
+  }
+}
